@@ -8,3 +8,8 @@ tips.txt
 quickstatements.csv
 cache/
 vendor/
+
+# ai-memory store: local working memory, not source.  Never commit it.
+*.sqlite
+*.sqlite-*
+*.sqlite.d/
