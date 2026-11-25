@@ -1,0 +1,50 @@
+#!/bin/sh
+# index-web -- serve the BioHackrXiv index site locally.
+#
+#   index-web                                   http://127.0.0.1:4000
+#   PORT=8080 HOST=0.0.0.0 index-web            elsewhere
+#   BHXIV_INDEX_WORKDIR=/tmp/index index-web    build in a different directory
+#
+# The site in the store is read only and Jekyll writes both _site/ and
+# .jekyll-cache/, so the tree is copied into a working directory first, the same
+# way the preview service does it.
+set -eu
+
+site=@SITE@
+workdir=${BHXIV_INDEX_WORKDIR:-${XDG_STATE_HOME:-$HOME/.local/state}/bhxiv-index/site}
+host=${HOST:-127.0.0.1}
+port=${PORT:-4000}
+config=${BHXIV_INDEX_CONFIG:-_config.yml,_config.guix.yml}
+
+# Jekyll requires the plugins of a Gemfile it finds, and this one pins the minima
+# theme to a git revision -- which cannot be resolved without network access and
+# is not the theme the Guix profile provides.  So bundler is told to stay out of
+# the way; the profile's gems are the ones that load.
+export JEKYLL_NO_BUNDLER_REQUIRE=true
+
+mkdir -p "$workdir"
+# Files copied out of the store are read only, so a second start-up cannot
+# overwrite them without this.
+chmod -R u+w "$workdir"
+cp -Rf "$site/." "$workdir/"
+
+# jekyll-include-cache is a third gem Guix does not have, and _layouts/base.html
+# uses its {% include_cached %}.  Rather than ship a stub in the repository --
+# where it would shadow the real gem -- it is written into the working copy for
+# local serving only, as the plain {% include %} it is a cache in front of.
+mkdir -p "$workdir/_plugins"
+cat > "$workdir/_plugins/include_cached_for_guix.rb" <<'RUBY'
+# Local build only: jekyll-include-cache is not packaged in Guix.
+module Jekyll
+  module IncludeCacheFallback
+    def self.registered?
+      false
+    end
+  end
+end
+Liquid::Template.register_tag("include_cached", Jekyll::Tags::IncludeTag)
+RUBY
+
+echo "index-web: serving $workdir on http://$host:$port/ (config: $config)" >&2
+cd "$workdir"
+exec jekyll serve --host "$host" --port "$port" --config "$config" --watch

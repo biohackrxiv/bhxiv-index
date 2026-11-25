@@ -1,0 +1,15 @@
+# Overrides for a local build with the gems Guix has.
+#
+# _config.yml lists three plugins.  jekyll-feed is packaged in Guix, while
+# jekyll-paginate and jekyll/mastodon_webfinger are not, and Jekyll refuses to
+# build when a plugin it is told about is missing.  So this file narrows the
+# plugin list and turns pagination off: the home page then lists every preprint
+# on one page (see _layouts/home.html, which falls back to site.posts when
+# site.paginate is not set) instead of seven at a time.
+#
+# Used by scripts/index-web, never by the published site: GitHub Pages builds
+# with the Gemfile, where all three plugins are present.
+plugins:
+  - jekyll-feed
+
+paginate: false
