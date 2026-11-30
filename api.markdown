@@ -55,3 +55,37 @@ new version of the preprint is posted. Besides the fields of the list, it has:
 
 Fields without a value are `null` or an empty list, except `versions` and `concept`, which are
 left out.
+
+## List of authors
+
+[`/api/v1/listAuthors.json`](/api/v1/listAuthors.json) lists the authors that have an
+[ORCID](https://orcid.org/) identifier in at least one preprint, each with their preprints. Authors
+without an ORCID are not in this list.
+
+```json
+{
+  "api_version": "1",
+  "count": 827,
+  "authors": [
+    {
+      "orcid": "0000-0002-1509-4981",
+      "name": "Matúš Kalaš",
+      "preprints": [
+        {
+          "id": "79kje",
+          "doi": "10.37044/osf.io/79kje",
+          "title": "An evaluation of EDAM coverage in the Tools Ecosystem and prototype integration of Galaxy and WorkflowHub systems"
+        }
+      ]
+    }
+  ]
+}
+```
+
+* `orcid`: the ORCID identifier, without `https://orcid.org/`
+* `name`: the name of the author; when the preprints spell it differently, the spelling used most
+  often (and on a tie, the one of the latest preprint)
+* `preprints`: the `id`, `doi` and `title` of the preprints of the author, as in the list of
+  preprints and in the same order (oldest first)
+
+The authors are sorted by name, as written (so by first name), without case and accents.

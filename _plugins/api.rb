@@ -2,6 +2,7 @@
 #
 #   /api/v1/listArticles.json      all preprints: id, DOI, title, date of the earliest version
 #   /api/v1/articles/<id>.json     all metadata of one preprint
+#   /api/v1/listAuthors.json       authors with an ORCID, each with their preprints
 #
 # <id> is the OSF identifier without the version suffix (`92bc5` for 10.37044/osf.io/92bc5_v2),
 # so the URL of a preprint does not change when a new version is posted. See api.markdown.
@@ -31,6 +32,7 @@ require 'json'
 module BioHackrXivApi
   API_DIR = 'api/v1'.freeze
   DOI_PATTERN = %r{\A10\.37044/osf\.io/([a-z0-9]+?)(?:_v(\d+))?\z}.freeze
+  ORCID_PATTERN = /\d{4}-\d{4}-\d{4}-\d{3}[\dX]/.freeze
 
   class Generator < Jekyll::Generator
     safe true
@@ -40,6 +42,7 @@ module BioHackrXivApi
       @base = site.config['url'].to_s + site.config['baseurl'].to_s
       @figures = site.data['figures'] || {}
       articles = []
+      authors = {}
       seen = {}
       site.posts.docs.sort_by { |post| [earliest_date(post), post.data['doi'].to_s] }.each do |post|
         doi = post.data['doi'].to_s.strip.downcase
@@ -55,10 +58,14 @@ module BioHackrXivApi
         seen[id] = post.relative_path
         article = article(post, id, doi)
         articles << article.slice('id', 'doi', 'title', 'date', 'url')
+        collect_authors(authors, post, article)
         site.pages << json_page(site, "#{API_DIR}/articles", "#{id}.json", article)
       end
       list = { 'api_version' => '1', 'count' => articles.size, 'articles' => articles }
       site.pages << json_page(site, API_DIR, 'listArticles.json', list)
+      author_list = authors_json(authors)
+      list = { 'api_version' => '1', 'count' => author_list.size, 'authors' => author_list }
+      site.pages << json_page(site, API_DIR, 'listAuthors.json', list)
     end
 
     private
@@ -123,6 +130,30 @@ module BioHackrXivApi
           { 'type' => type, 'doi' => target } if target
         end
       end
+    end
+
+    # Authors with an ORCID, keyed by ORCID: the names used for them, and their preprints in the
+    # order of listArticles.json (oldest first). Authors without an ORCID are left out.
+    def collect_authors(authors, post, article)
+      preprint = article.slice('id', 'doi', 'title')
+      Array(post.data['authors']).each do |author|
+        next unless author.is_a?(Hash)
+        orcid = author['orcid'].to_s[ORCID_PATTERN]
+        next unless orcid
+        entry = authors[orcid] ||= { 'names' => [], 'preprints' => [] }
+        entry['names'] << author['name'].to_s.strip
+        entry['preprints'] << preprint unless entry['preprints'].include?(preprint)
+      end
+    end
+
+    # One name per ORCID: the one used most often, and on a tie the one of the latest preprint.
+    def authors_json(authors)
+      list = authors.map do |orcid, entry|
+        names = entry['names']
+        name = names.uniq.max_by { |n| [names.count(n), names.rindex(n)] }
+        { 'orcid' => orcid, 'name' => name, 'preprints' => entry['preprints'] }
+      end
+      list.sort_by { |author| [author['name'].unicode_normalize(:nfkd).downcase, author['orcid']] }
     end
 
     def figures(osf_id)
