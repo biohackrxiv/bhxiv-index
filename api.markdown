@@ -48,5 +48,10 @@ new version of the preprint is posted. Besides the fields of the list, it has:
 * `identifiers`: the `europepmc`, `openalex` and `wikidata` identifiers (`null` when unknown)
 * `git`: the source repository of the preprint
 * `image` and `figures`: the image shown on the home page and the figures with their captions
+* `versions`: only for preprints with more than one version, oldest first: per version the
+  `version` number, `doi`, `date` and `europepmc` ID, plus the fields that differ from the
+  latest version (such as an older `title`, or an `openalex` ID when that version has its own work)
+* `concept`: only when known, the DOI without version suffix and its identifiers
 
-Fields without a value are `null` or an empty list.
+Fields without a value are `null` or an empty list, except `versions` and `concept`, which are
+left out.
