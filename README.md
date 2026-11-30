@@ -171,13 +171,12 @@ minute before running the script again.
 ### QuickStatements for Wikidata
 
 `scripts/createQuickstatements.py` creates [QuickStatements](https://quickstatements.toolforge.org/)
-(version 2, CSV) that add the identifiers from the posts to Wikidata, for the posts that have a
-`wikidata:` line:
+(version 2, CSV) that add the identifiers from the posts, and BioHackrXiv as the venue, to Wikidata,
+for the posts that have a `wikidata:` line:
 
-* `openalex:` as OpenAlex ID ([P10283](https://www.wikidata.org/wiki/Property:P10283)), and
+* `openalex:` as OpenAlex ID ([P10283](https://www.wikidata.org/wiki/Property:P10283)),
 * `europepmc:`, without the `PPR` prefix, as Europe PMC preprint ID
-  ([P13529](https://www.wikidata.org/wiki/Property:P13529)).
-
+  ([P13529](https://www.wikidata.org/wiki/Property:P13529)), and
 * "published in" ([P1433](https://www.wikidata.org/wiki/Property:P1433)) BioHackrXiv, for items that
   do not have that value yet (other P1433 values, such as a meeting, are left alone).
 
