@@ -1,0 +1,15 @@
+---
+layout: post
+title:  "Public SPARQL endpoints for small data using Oxigraph and Cloudflare Workers"
+date:   2026-12-01
+tags: BioHackEU26
+doi: 10.37044/osf.io/743cj_v1
+authors:
+  - name: Jerven Bolleman
+    orcid: 0000-0002-7449-1266
+  - name: Nishad Thalhath
+    orcid: 0000-0001-9845-9714
+---
+
+SPARQL is a query language used to query linked data, RDF and ontologies by users and LLMs.Some projects cannot afford to maintain such infrastructure and depend in general on free resources such as those provided by GitHub and others.We now add a new capability to host a SPARQL endpoint in Cloudflare Workers.This new capability depends on an existing SPARQL engine called Oxigraph, which is compiled into WASM and wrapped in this project to provide some nice-to-have features.
+
