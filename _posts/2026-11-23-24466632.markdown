@@ -24,6 +24,7 @@ authors:
 git: https://github.com/biohackrxiv/bhxiv-gen-pdf
 description: "As part of the one week Biohackathion 2019 in Fukuoka (福岡) Japan, we formed a working group on logic programming for the biomedical sciences."
 zenodo: 24497647
+openalex: W3130274004
 concept:
   doi: 10.5281/zenodo.24466632
   zenodo: 24466632
