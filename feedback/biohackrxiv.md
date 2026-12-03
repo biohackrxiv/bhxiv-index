@@ -1,6 +1,6 @@
 # Author metadata of BioHackrXiv preprints: possible problems
 
-Generated on 2026-11-25 by `make checkAuthors` in the [BioHackrXiv index](https://index.biohackrxiv.org), for the BioHackrXiv team. For each of the 175 preprints in the index, the authors on the page of the preprint in the index are compared with the first page of the PDF of its latest version, and, for 110 preprints, with the `authors:` in the YAML header of its Markdown source (paper.md). Names are compared without case, accents and punctuation. In the name differences, what is only in the index (or the PDF, compared with the Markdown) is shown as <del class="name-diff">removed</del>, and what the PDF (or the Markdown) has instead as <ins class="name-diff">added</ins>.
+Generated on 2026-12-03 by `make checkAuthors` in the [BioHackrXiv index](https://index.biohackrxiv.org), for the BioHackrXiv team. For each of the 177 preprints in the index, the authors on the page of the preprint in the index are compared with the first page of the PDF of its latest version, and, for 111 preprints, with the `authors:` in the YAML header of its Markdown source (paper.md). Names are compared without case, accents and punctuation. In the name differences, what is only in the index (or the PDF, compared with the Markdown) is shown as <del class="name-diff">removed</del>, and what the PDF (or the Markdown) has instead as <ins class="name-diff">added</ins>.
 
 ## ORCIDs that are not valid
 
@@ -158,7 +158,7 @@ Some of these are the same person with a very different spelling of the name.
 
 The first or the family name differs between the index and the PDF, which can be a typing error in either.
 
-11 preprints.
+12 preprints.
 
 * [SnpReportR: A Tool for Clinical Reporting of RNAseq Expression and Variants](https://index.biohackrxiv.org/2021/06/29/5j7cm.html) (5j7cm)
   * Sam<ins class="name-diff">uel</ins> Hokin (index: "Sam Hokin", PDF: "Samuel Hokin")
@@ -186,12 +186,14 @@ The first or the family name differs between the index and the PDF, which can be
   * Art<del class="name-diff">u</del>r Manukyan (index: "Artur Manukyan", PDF: "Artr Manukyan")
 * [Eurobioc2026 BiocContainer Report](https://index.biohackrxiv.org/2026/06/15/acxky.html) (acxky_v1)
   * <del class="name-diff">MichaelB.</del> <ins class="name-diff">Michael B.</ins> Stadler (index: "MichaelB. Stadler", PDF: "Michael B. Stadler")
+* [The 2026 Baylor College of Medicine Structural Variant Hackathon](https://index.biohackrxiv.org/2026/12/03/z6pmg.html) (z6pmg_v1)
+  * <ins class="name-diff">MD</ins> Shakhaowat Hossain (index: "Shakhaowat Hossain", PDF: "MD Shakhaowat Hossain")
 
 ## Names with other middle names or initials
 
 The first and family names are the same, but the index and the PDF differ in middle names, initials or accents. These are listed for completeness.
 
-43 preprints.
+44 preprints.
 
 * [Global analysis of human SARS-CoV-2 infection and host-virus interaction](https://index.biohackrxiv.org/2020/05/14/b4zkp.html) (b4zkp)
   * Mariana <ins class="name-diff">G.</ins> Ferrarini (index: "Mariana Ferrarini", PDF: "Mariana G. Ferrarini")
@@ -277,7 +279,7 @@ The first and family names are the same, but the index and the PDF differ in mid
   * Renato <del class="name-diff">Juacaba</del> <ins class="name-diff">C. Juaçaba</ins> Neto (index: "Renato Juacaba Neto", PDF: "Renato C. Juaçaba Neto")
 * [Addressing Background Genomic and Environmental Effects on Health through Accelerated Computing and Machine Learning: Results from the 2025 Hackathon at Carnegie Mellon University](https://index.biohackrxiv.org/2025/06/04/3a8cn.html) (3a8cn_v1)
   * Nicholas <ins class="name-diff">P.</ins> Cooley (index: "Nicholas Cooley", PDF: "Nicholas P. Cooley")
-* [Software Quality Indicators: extraction, categorisation and recommendations from canonical sources](https://index.biohackrxiv.org/2025/06/11/tp3g.html) (etp3g_v1)
+* [Software Quality Indicators: extraction, categorisation and recommendations from canonical sources](https://index.biohackrxiv.org/2025/06/11/etp3g.html) (etp3g_v1)
   * Fotis <del class="name-diff">E.</del> Psomopoulos (index: "Fotis E. Psomopoulos", PDF: "Fotis Psomopoulos")
 * [Oncomatch- Optimizing Oncology Combination Therapy Prediction](https://index.biohackrxiv.org/2025/06/30/vtq5f.html) (vtq5f_v1)
   * Shelby <ins class="name-diff">R.</ins> Kroeger (index: "Shelby Kroeger", PDF: "Shelby R. Kroeger")
@@ -294,6 +296,8 @@ The first and family names are the same, but the index and the PDF differ in mid
   * Shreyan <del class="name-diff">Balaji</del> Nalwad (index: "Shreyan Balaji Nalwad", PDF: "Shreyan Nalwad")
 * [DBCLS BioHackathon 2026 report: Open, Reproducible Extraction of Data-Entity References from the Biomedical Literature – with Entry-Level Resolution via Identifiers.org / TogoID](https://index.biohackrxiv.org/2026/09/20/p87z6.html) (p87z6_v1)
   * Vijay <ins class="name-diff">Venkatesh</ins> Subramoniam (index: "Vijay Subramoniam", PDF: "Vijay Venkatesh Subramoniam")
+* [The 2026 Baylor College of Medicine Structural Variant Hackathon](https://index.biohackrxiv.org/2026/12/03/z6pmg.html) (z6pmg_v1)
+  * Susanne <ins class="name-diff">P.</ins> Pfeifer (index: "Susanne Pfeifer", PDF: "Susanne P. Pfeifer")
 
 ## Authors in a different order
 

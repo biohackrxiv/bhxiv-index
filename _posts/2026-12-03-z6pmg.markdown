@@ -8,90 +8,156 @@ authors:
   - name: Liedewei Van de Vondel
     orcid: 0000-0003-2214-5908
   - name: Ilaha Huseynli
+    orcid: 0009-0008-6275-0233
   - name: Gerald McCollam
+    orcid: 0000-0001-5963-0769
   - name: Vy Dang
+    orcid: 0009-0009-6825-967X
   - name: Fangfei Guo
+    orcid: 0000-0003-1356-3622
   - name: Mahrukh Saddiquee
+    orcid: 0009-0001-5953-9460
   - name: Numrah Fadra
   - name: Abrar Abir
+    orcid: 0000-0002-2375-4134
   - name: Miguel Angel Trejo Acosta
   - name: Amit Shenoy
+    orcid: 0009-0005-6354-4253
   - name: Bishnu Adhikari
+    orcid: 0000-0003-3423-7340
   - name: Daniel P. Agustinho
+    orcid: 0000-0003-2242-4798
   - name: Elbay Aliyev
+    orcid: 0000-0002-6469-1854
   - name: Hiba Ben Aribi
+    orcid: 0000-0001-9547-8725
   - name: Garrison Arner
   - name: Akshay Kumar Avvaru
+    orcid: 0000-0003-4698-9363
   - name: Muteeba Azhar
+    orcid: 0009-0006-8152-9855
   - name: Don A. Baldwin
+    orcid: 0000-0002-1853-9253
   - name: Nilabja Bhattacharjee
+    orcid: 0009-0007-7752-6990
   - name: Anna Sokolova
+    orcid: 0009-0000-5733-9994
   - name: Jennifer Lu
+    orcid: 0000-0001-9167-2002
   - name: Keri Callegari
+    orcid: 0000-0003-1433-6659
   - name: Maria Fernanda Cardenas
   - name: Steven Chen
+    orcid: 0009-0002-8669-6178
   - name: Nikhil Damle
+    orcid: 0009-0006-6976-0157
   - name: Harriet Dashnow
+    orcid: 0000-0001-8433-6270
   - name: Eric. T. Dawson
+    orcid: 0000-0001-5448-1653
   - name: German Demidov
+    orcid: 0000-0001-9075-4276
   - name: Neda Ghohabi Esfahani
+    orcid: 0000-0003-0539-4603
   - name: Oluwaseun Akinsulire
+    orcid: 0009-0007-7589-866X
   - name: Joseph Fass
+    orcid: 0000-0001-9410-6647
   - name: Qichen Fu
+    orcid: 0000-0003-3291-3157
   - name: Gavin Monahan
+    orcid: 0000-0001-5062-5963
   - name: Muiz M. Hamza
   - name: Shakhaowat Hossain
+    orcid: 0000-0003-3366-8720
   - name: Kobe Howcroft
+    orcid: 0009-0008-6971-3531
   - name: Ayman Hussein
   - name: Ahyeon Hwang
+    orcid: 0000-0002-4686-3077
   - name: Alisa Iakupova
+    orcid: 0000-0002-9452-4010
   - name: Bharati Jadhav
   - name: Senthilkumar Kailasam
+    orcid: 0000-0002-2816-8222
   - name: Linh Nguyen
+    orcid: 0000-0003-0568-6139
   - name: Divya Kalra
+    orcid: 0000-0001-6580-3785
   - name: Taimoor Khan
+    orcid: 0000-0003-4357-1041
   - name: Daniil A. Khlebnikov
+    orcid: 0009-0009-1965-1202
   - name: Natalie Kokroko
     orcid: 0009-0007-5548-9287
   - name: Garth Kong
+    orcid: 0000-0001-5262-5406
   - name: Jędrzej Kubica
+    orcid: 0000-0001-7037-3900
   - name: Chantera Lazard
     orcid: 0009-0006-1367-3812
   - name: Alexander W. Lehr
+    orcid: 0009-0004-8708-4741
   - name: Yunjia Liu
+    orcid: 0009-0008-3584-9879
   - name: Suhasini Lulla
+    orcid: 0000-0002-7739-2589
   - name: Lynn Ly
+    orcid: 0000-0001-6321-8996
   - name: Medhat Mahmoud
+    orcid: 0000-0002-2553-4231
   - name: Sina Majidian
+    orcid: 0000-0001-5345-6982
   - name: Tuneer R. Mallick
+    orcid: 0009-0009-3302-6710
   - name: Cecilia Mathó
+    orcid: 0000-0002-5935-8731
   - name: Rajarshi Mondal
   - name: Katrina Newcomer
+    orcid: 0009-0001-8419-1005
   - name: Phuc Nguyen
   - name: Michael Olufemi
+    orcid: 0000-0003-4525-3995
   - name: Carlo Pecoraro
     orcid: 0000-0002-2145-6205
   - name: Ryan King Perez
+    orcid: 0009-0009-8107-7344
   - name: Susanne Pfeifer
+    orcid: 0000-0003-1378-2913
   - name: Francesco Picchi
+    orcid: 0009-0002-7500-3049
   - name: Felix Quintana
+    orcid: 0009-0006-4701-2967
   - name: Suraj Nario Ramchand
+    orcid: 0000-0002-3195-1111
   - name: Priti Rooj
+    orcid: 0009-0007-5269-7865
   - name: Ammara Saleem
+    orcid: 0009-0004-3754-8907
   - name: Arijita Sarkar
+    orcid: 0000-0002-3807-5708
   - name: Andrew Scouten
     orcid: 0009-0004-6418-7158
   - name: Anukrati Sharma
+    orcid: 0009-0000-2005-3204
   - name: Abdul Shiwoku
   - name: Tamana Sisodiya
+    orcid: 0009-0004-4831-8971
   - name: Martín E. García Solá
+    orcid: 0000-0002-0229-8870
   - name: Gobikrishnan Subramaniam
+    orcid: 0009-0001-4118-7591
   - name: Sriram Sudarsanam
+    orcid: 0009-0006-7562-3685
   - name: Nhat Quang Tran
   - name: Jordi Valls-Margarit
+    orcid: 0000-0002-0766-0349
   - name: Dang Khoi Vu
+    orcid: 0009-0003-8871-5309
   - name: Jingyue Wu
+    orcid: 0000-0001-8523-2676
   - name: Xia Wu
+    orcid: 0009-0006-9852-812X
   - name: Aisha Yousaf
   - name: Xinchang Zheng
   - name: Fritz J Sedlazeck
