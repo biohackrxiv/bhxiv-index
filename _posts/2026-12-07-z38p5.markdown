@@ -8,16 +8,28 @@ authors:
   - name: Landfried Kraatz
     orcid: 0009-0009-5215-825X
   - name: Tamana Sisodiya
+    orcid: 0009-0004-4831-8971
   - name: Sampsa Penna
+    orcid: 0009-0002-9647-3111
   - name: Huma Jamil
+    orcid: 0009-0002-7630-0985
   - name: Theodoros Katzalis
+    orcid: 0009-0003-0926-4395
   - name: Qwin Saikia
+    orcid: 0009-0000-0138-4550
   - name: Josef Augustín
+    orcid: 0009-0002-7609-2530
   - name: Sven Twardziok
     orcid: 0000-0002-0326-5704
   - name: Fotis E. Psomopoulos
     orcid: 0000-0002-0222-4273
 description: "The increasing adoption of artificial intelligence (AI) agents offers new opportunities to simplifyaccess to complex computational infrastructures, including…"
+git: https://github.com/Project-24-Elixir-Biohackathon-2026/Project-24-Elixir-Biohackathon-2026
+openalex: W7247707693
+concept:
+  doi: 10.37044/osf.io/z38p5
+  openalex: W7247761096
+europepmc: PPR1386844
 ---
 
 The increasing adoption of artificial intelligence (AI) agents offers new opportunities to simplifyaccess to complex computational infrastructures, including Secure Processing Environments(SPEs) designed for processing sensitive biomedical data. However, integrating autonomousor semi-autonomous agents into such environments introduces security challenges related todata access, authorization, workflow execution, and the potential misuse of computationalresources. The purpose of this project was to evaluate the viability of an AI agent for accessingan SPE. An agent was installed as a frontend for a hypothetical SPE implementing thestandard GA4GH APIs (DRS, TRS, WES), and during the hackathon the agent was tested.As an output of this testing, a collection of 19 threat models was built, and mitigationswere developed: canary guards, leak controls and customised system prompts. Furthermore,an evaluation loop was built to validate the feasibility and mitigation of the threat models.During testing about a quarter of attacks succeeded.

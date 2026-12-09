@@ -1,6 +1,6 @@
 # Author metadata of BioHackrXiv preprints: possible problems
 
-Generated on 2026-12-03 by `make checkAuthors` in the [BioHackrXiv index](https://index.biohackrxiv.org), for the BioHackrXiv team. For each of the 177 preprints in the index, the authors on the page of the preprint in the index are compared with the first page of the PDF of its latest version, and, for 111 preprints, with the `authors:` in the YAML header of its Markdown source (paper.md). Names are compared without case, accents and punctuation. In the name differences, what is only in the index (or the PDF, compared with the Markdown) is shown as <del class="name-diff">removed</del>, and what the PDF (or the Markdown) has instead as <ins class="name-diff">added</ins>.
+Generated on 2026-12-09 by `make checkAuthors` in the [BioHackrXiv index](https://index.biohackrxiv.org), for the BioHackrXiv team. For each of the 179 preprints in the index, the authors on the page of the preprint in the index are compared with the first page of the PDF of its latest version, and, for 112 preprints, with the `authors:` in the YAML header of its Markdown source (paper.md). Names are compared without case, accents and punctuation. In the name differences, what is only in the index (or the PDF, compared with the Markdown) is shown as <del class="name-diff">removed</del>, and what the PDF (or the Markdown) has instead as <ins class="name-diff">added</ins>.
 
 ## ORCIDs that are not valid
 
@@ -54,7 +54,7 @@ The PDF or the Markdown source has an ORCID for an author who has none in the in
 
 Some of these are the same person with a very different spelling of the name.
 
-33 preprints.
+35 preprints.
 
 * [Data validation and schema interoperability](https://index.biohackrxiv.org/2020/04/07/8qdse.html) (8qdse)
   * not in the PDF: Leyla Jael Castro
@@ -153,12 +153,16 @@ Some of these are the same person with a very different spelling of the name.
 * [Bioconductor Spatial Data and Image Analysis Hackathon](https://index.biohackrxiv.org/2026/06/14/9ej32.html) (9ej32_v1)
   * not in the PDF: Pere Moles-Seró
   * only in the PDF: Pere Moles-Ser
+* [Evaluating and Securing AI Workflows for Sensitive Data](https://index.biohackrxiv.org/2026/12/07/z38p5.html) (z38p5_v1)
+  * only in the PDF: Yasin Miran
+* [BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism](https://index.biohackrxiv.org/2026/12/08/4nya5.html) (4nya5_v1)
+  * only in the PDF: Niccolò Bianchi; Martin Engst; Anastasiia Okhtienko; Anshika Chowdhary; Liese van Ommeren; Sajal Paudyal; Sebastian Beier; Marvin Martens; Kumar Saurabh Singh; Denise Slenter; Justin J. J. van der Hooft; Marnix H. Medema
 
 ## Names that differ
 
 The first or the family name differs between the index and the PDF, which can be a typing error in either.
 
-12 preprints.
+13 preprints.
 
 * [SnpReportR: A Tool for Clinical Reporting of RNAseq Expression and Variants](https://index.biohackrxiv.org/2021/06/29/5j7cm.html) (5j7cm)
   * Sam<ins class="name-diff">uel</ins> Hokin (index: "Sam Hokin", PDF: "Samuel Hokin")
@@ -188,12 +192,14 @@ The first or the family name differs between the index and the PDF, which can be
   * <del class="name-diff">MichaelB.</del> <ins class="name-diff">Michael B.</ins> Stadler (index: "MichaelB. Stadler", PDF: "Michael B. Stadler")
 * [The 2026 Baylor College of Medicine Structural Variant Hackathon](https://index.biohackrxiv.org/2026/12/03/z6pmg.html) (z6pmg_v1)
   * <ins class="name-diff">MD</ins> Shakhaowat Hossain (index: "Shakhaowat Hossain", PDF: "MD Shakhaowat Hossain")
+* [Evaluating and Securing AI Workflows for Sensitive Data](https://index.biohackrxiv.org/2026/12/07/z38p5.html) (z38p5_v1)
+  * Tam<del class="name-diff">ana</del><ins class="name-diff">my</ins> Sisodiya (index: "Tamana Sisodiya", PDF: "Tammy Sisodiya")
 
 ## Names with other middle names or initials
 
 The first and family names are the same, but the index and the PDF differ in middle names, initials or accents. These are listed for completeness.
 
-44 preprints.
+45 preprints.
 
 * [Global analysis of human SARS-CoV-2 infection and host-virus interaction](https://index.biohackrxiv.org/2020/05/14/b4zkp.html) (b4zkp)
   * Mariana <ins class="name-diff">G.</ins> Ferrarini (index: "Mariana Ferrarini", PDF: "Mariana G. Ferrarini")
@@ -298,6 +304,8 @@ The first and family names are the same, but the index and the PDF differ in mid
   * Vijay <ins class="name-diff">Venkatesh</ins> Subramoniam (index: "Vijay Subramoniam", PDF: "Vijay Venkatesh Subramoniam")
 * [The 2026 Baylor College of Medicine Structural Variant Hackathon](https://index.biohackrxiv.org/2026/12/03/z6pmg.html) (z6pmg_v1)
   * Susanne <ins class="name-diff">P.</ins> Pfeifer (index: "Susanne Pfeifer", PDF: "Susanne P. Pfeifer")
+* [Evaluating and Securing AI Workflows for Sensitive Data](https://index.biohackrxiv.org/2026/12/07/z38p5.html) (z38p5_v1)
+  * Sven <ins class="name-diff">O</ins> Twardziok (index: "Sven Twardziok", PDF: "Sven O Twardziok")
 
 ## Authors in a different order
 

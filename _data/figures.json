@@ -112,6 +112,76 @@
       }
     ]
   },
+  "4nya5_v1": {
+    "commit": "4256c407909bc75b415ebd25d0de4e6944fe548b",
+    "figures": [
+      {
+        "caption": "Questionnaire to eleven respondents (20 November 2026): what they use (entry point) and what they want to find (goal). Ribbon width is the number of respondents that ticked both, the number in brackets the respondents that ticked the item.",
+        "file": "assets/images/figures/4nya5_v1/survey_entry_exit.png",
+        "label": "figureSurvey"
+      },
+      {
+        "caption": "Bioinformatics tools named by the eleven respondents, grouped by use. A dot marks a respondent that named the tool.",
+        "file": "assets/images/figures/4nya5_v1/survey_tools.png",
+        "label": "figureTools"
+      },
+      {
+        "caption": "Distinct terms of the specification per ontology, split by use case (PMN: PlantCyc inferred, BGC: gene clusters, MET: metabolomics, PO: paired omics, UN: unsupervised predictions, TX: transcriptomics, COM: shared by all). The bars count terms, not requirements: one requirement can have several candidate terms, and a term that is used by several use cases is counted once in each, so the bars of a use case add up to more than its number of requirements (for example MET: 31 requirements in Figure \\ref{figureCoverage}A, 59 distinct terms) and the bars of an ontology can be longer than its number of distinct terms. The legend gives the number of requirements and of distinct terms of each use case; MS is the PSI-MS ontology.",
+        "file": "assets/images/figures/4nya5_v1/ontology_terms_per_ontology.png",
+        "label": "figureOntologies"
+      },
+      {
+        "caption": "Coverage of the requirements. (A) Requirements by use case: covered (a primary term with an exact fit), partial (a primary term with a partial fit, or a stand-in) or a gap. (B) Candidate terms (rows of the term table) by ontology and fit; the local terms of `lodp:` have no fit.",
+        "file": "assets/images/figures/4nya5_v1/ontology_coverage.png",
+        "label": "figureCoverage"
+      },
+      {
+        "caption": "Expertise of the 11 participants (dots; self-declared) and the working groups they joined (T terms, P pilots, R results). Italic grey names: remote participants.",
+        "file": "assets/images/figures/4nya5_v1/participants_expertise.png",
+        "label": "figureParticipants"
+      },
+      {
+        "caption": "Classes borrowed from ECO, SO and EDAM (A) before and (B) after the alignment to SULO. SULO classes are the orange nodes.",
+        "file": "assets/images/figures/4nya5_v1/sulo_shared_before_after.png",
+        "label": "figureSULO"
+      },
+      {
+        "caption": "Pathway co-expression claim for α-tomatine biosynthesis.",
+        "file": "assets/images/figures/4nya5_v1/TX_coexpress_example.png",
+        "label": "figureTXcoexpression"
+      },
+      {
+        "caption": "Coverage of the NPClassifier classification at its three levels (pathway, superclass and class) among the 2,974 PlantMetWiki metabolites that have an InChIKey (100%). A metabolite is covered at a level if NPClassifier returned exactly one class at that level; the grey bar shows the metabolites for which an InChIKey could be translated to a SMILES, which NPClassifier needs.",
+        "file": "assets/images/figures/4nya5_v1/npclassifier_coverage_styled.png",
+        "label": "figureNPC"
+      },
+      {
+        "caption": "The detail view of one claim of the pilots, a metabolite annotation of feature 1004 of the dataset MTBLS14270 with a DreaMS similarity of 0.5881. The cards are colored by role (claim, evidence, data), the rows by the status of their term, and the labels at the right of each row give the requirements of the term table that the property serves. The legend at the bottom right explains the colors and marks.",
+        "file": "assets/images/figures/4nya5_v1/viewer_detail_view.png",
+        "label": "figureDetail"
+      },
+      {
+        "caption": "The global view with the score panel. The claims are placed around PlantMetWiki (pathways in the inner rings, grouped by category), and the panel at the right shows the DreaMS similarity of the 1,798 claims that carry it (range 0.438 to 0.972, median 0.65) with the cut-off of the top 100 (0.843); these claims are circled in the global view and listed below.",
+        "file": "assets/images/figures/4nya5_v1/viewer_score_panel.png",
+        "label": "figureScore"
+      },
+      {
+        "caption": "Graph view of the tier query `genes-in-same-bgc` (the lowest gene tier): the genes (`?component`) of a plantiSMASH biosynthetic gene cluster (`obo:SO_0002357`) that has two or more genes. Green: variables returned by the query; yellow: a class; orange: a literal; the other nodes are variables, expressions and filters. Redrawn from the graph that the query page generates, with the cluster size and the component type shown as separate variables.",
+        "file": "assets/images/figures/4nya5_v1/sparql_graph_genes-in-same-bgc.png",
+        "label": "figureQueryLocal"
+      },
+      {
+        "caption": "Graph view of the tier query `metabolite-similar-to-pathway-metabolite-idsm`, which calls a federated service. A detected metabolite (given by its SMILES) is searched in the IDSM Sachem service for similar ChEBI compounds (similarity of at least 0.9); the ChEBI identifier is then matched to the metabolites of PlantMetWiki, which gives the pathways. The two frames are the two endpoints. Colors as in Figure \\ref{figureQueryLocal}; simplified from the generated graph (the string functions that build the identifiers are shown as one dotted link).",
+        "file": "assets/images/figures/4nya5_v1/sparql_graph_idsm-federated.png",
+        "label": "figureQueryFederated"
+      },
+      {
+        "caption": "From evidence to score, shown for a gene. Each tier is a query (federated services included); tiers that are not independent share a family and only the strongest counts; the families are combined with a noisy-OR into a score that ranks the components. Weights are drafts.",
+        "file": "assets/images/figures/4nya5_v1/scoring_schema.png",
+        "label": "figureScoring"
+      }
+    ]
+  },
   "4sgdq_v1": {
     "commit": "63ef16b768de09e6f7a749b9c16bdfdcb6793093",
     "figures": [
@@ -980,7 +1050,7 @@
     ]
   },
   "qjbxc": {
-    "commit": "a5a0a3a8ab905b3c7c5e6bb4e9e892aaeed0ea71",
+    "commit": "48e6ed9ca6065607bb1fb7c74f92a099a476b5db",
     "figures": [
       {
         "caption": "Workflow of the Galaxy tool metadata extractor pipeline. Tool wrappers are parsed from different repositories and additional metadata is retrieved from bio.tools, Bioconda, and the main public Galaxy servers. Upon filtering and manual curation of the data for specific scientific communities, the data is transformed into interactive web tables and a tool usage statistics-based word cloud, that can be integrated into any website.",
@@ -1010,58 +1080,6 @@
       {
         "caption": "Illustration of the GA4GH VRS RDF schema as ShEx shapes.",
         "file": "assets/images/figures/qy4td_v1/ga4gh_vrs_schema_shex.png"
-      }
-    ]
-  },
-  "s6bph_v1": {
-    "commit": "247e0fe80a16a2c4ec1062db1e36ff855a7b9edc",
-    "figures": [
-      {
-        "caption": "Comparison of Zarr, bioimaging and single-cell/spatial omics packages across scverse and Bioconductor ecosystems that interface with SpatialData objects on disk (*\"Database-icon\" by Zahra Ibrahem is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/?ref=openverse.)*",
-        "file": "assets/images/figures/s6bph_v1/r-interop.png"
-      },
-      {
-        "caption": "**a)** Left: SpatialData object representation in R. Middle: Spatial plot of cell centroids from Xenium breast cancer tissue section colored by cell type assignment; black = bounding box query. Right: Image cropped to bounding box, including transcripts falling within another bounding box query, colored by in nucleus (pink) or not (hidden). The full-resolution image is ~25x35k pixels, and there are ~42M molecules; the visualization takes about 3 seconds, realizing only a small low-resolution array and a few thousand points into memory. **b)** Schematic of the anndataR roundtrip testing approach. An AnnData object containing a specific element for testing is generated in Python and saved to disk. This file is then re-read in R and saved to a new file. In the final step, the R output is read by Python and compared to the Python output. The reverse process where data is generated in R is also tested. **c)** Output of the `plot.ome_zarr()` method in the romeo R package. The top image applied a Z-stack operation to merge all channels and the bottom image shows all channels within separate panels. Image from a Breast cancer imaging mass cytometry (IMC) dataset .",
-        "file": "assets/images/figures/s6bph_v1/1.png"
-      },
-      {
-        "caption": "Annotation of the invasive tumor of a breast cancer tissue in a Jupyter Widget using anybioimage.",
-        "file": "assets/images/figures/s6bph_v1/2.png"
-      },
-      {
-        "caption": "Gallery of spatialdata-plot examples with copy-able code. Visium breast cancer dataset (right) was visualized .",
-        "file": "assets/images/figures/s6bph_v1/3.png"
-      },
-      {
-        "caption": "Benchmark results for multiscale, chunked point representations on 10M points across five query types (Q1–Q4), comparing spatial first, gene first, and baseline (unindexed) parquet layouts.",
-        "file": "assets/images/figures/s6bph_v1/4.png",
-        "label": "vis-figure"
-      },
-      {
-        "caption": "SpatialData.js labels layer with interactive element picking and tooltip display, using Xenium Human Pancreas dataset .",
-        "file": "assets/images/figures/s6bph_v1/5.png"
-      },
-      {
-        "caption": "Overview of the cloud-based IO architecture for SpatialData, supporting remote object stores via UPath and fsspec.",
-        "file": "assets/images/figures/s6bph_v1/6.png"
-      },
-      {
-        "caption": "Schematic of Prototype 1 for bidirectional element-table linking in SpatialData.",
-        "file": "assets/images/figures/s6bph_v1/7.png"
-      },
-      {
-        "caption": "Schematic of Prototype 1 for soft-linking external files within SpatialData via LazyContainer.",
-        "file": "assets/images/figures/s6bph_v1/8.png"
-      },
-      {
-        "caption": "**a)** OME-Zarr test cases for each transformation stored in ome\\_zarr\\_transformations\\_conformance. **b)** Transformations from an OME-Zarr implementation tested on given coordinates.",
-        "file": "assets/images/figures/s6bph_v1/9.png",
-        "label": "omezarr-figure"
-      },
-      {
-        "caption": "**a)** Field of view images of CosMx datasets before stitching. **b)** Proposed `fuse_spatialdata_images` function fusing image elements that are backed by dask arrays or in memory. **c)** napari view of the stitched image elements. The demo uses a subset of a CosMx example dataset .",
-        "file": "assets/images/figures/s6bph_v1/10.png",
-        "label": "multis-figure"
       }
     ]
   },
@@ -1127,15 +1145,6 @@
       {
         "caption": "Pathway diagram with GPML generated by txt2gpml",
         "file": "assets/images/figures/spf3q/Figure2.png"
-      }
-    ]
-  },
-  "u3fnh_v1": {
-    "commit": "848669669b5ebf0ca5a4523d40738f9365f1266e",
-    "figures": [
-      {
-        "caption": "Screenshot of the SciLifeLab Serve website.",
-        "file": "assets/images/figures/u3fnh_v1/SciLifeLabServe.png"
       }
     ]
   },

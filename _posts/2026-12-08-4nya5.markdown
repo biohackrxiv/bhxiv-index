@@ -7,7 +7,37 @@ doi: 10.37044/osf.io/4nya5_v1
 authors:
   - name: Elena Del Pup
     orcid: 0000-0002-9472-918X
+  - name: Elena Del Pup
+    orcid: 0000-0002-9472-918X
+  - name: Niccolò Bianchi
+    orcid: 0009-0000-4202-7154
+  - name: Martin Engst
+    orcid: 0009-0004-5043-1420
+  - name: Anastasiia Okhtienko
+    orcid: 0009-0003-5886-811X
+  - name: Anshika Chowdhary
+  - name: Liese van Ommeren
+  - name: Sajal Paudyal
+  - name: Sebastian Beier
+    orcid: 0000-0002-2177-8781
+  - name: Marvin Martens
+    orcid: 0000-0003-2230-0840
+  - name: Kumar Saurabh Singh
+    orcid: 0000-0001-8352-5897
+  - name: Denise Slenter
+    orcid: 0000-0001-8449-1318
+  - name: Justin J. J. van der Hooft
+    orcid: 0000-0002-9340-5511
+  - name: Marnix H. Medema
+    orcid: 0000-0002-2191-2821
 description: "Plant specialized metabolites are a major source of innovative pharmaceuticals, novel foods, and biobased natural products."
+git: https://github.com/pathway-lod/developing-open-standards
+image: /assets/images/figures/4nya5_v1/ontology_coverage.png
+openalex: W7248832095
+concept:
+  doi: 10.37044/osf.io/4nya5
+  openalex: W7248874934
+europepmc: PPR1387805
 ---
 
 Plant specialized metabolites are a major source of innovative pharmaceuticals, novel foods, and biobased natural products. However, reconstructing their plant specialized metabolic pathways, across enzymes, metabolites, and reactions, relies on bioinformatics pipelines that use different omics data, scores and formats. As a result, pathway predictions are hard to compare, reuse, and integrate for a joint view of plant metabolism. During BioHackathon Europe 2026, we laid the groundwork for a community-supported minimum information guideline of multi omics evidence for pathway reconstruction. We established a semantic model for multi omics experimental results and predictions: a typed evidence statement, provenance (tool, version, input data) and how strongly it is anchored in the experimentally-validated PlantMetWiki knowledge graph. We collected 119 modelling requirements across omics use cases and matched them to terms of existing ontologies. Gap terms were marked for requests to the maintainers of the existing ontologies and included in a local vocabulary. The model was expressed as RDF with SHACL shapes and applied to five pilot datasets (112,686 triples, 5,498 claims). A validation workflow was developed for metabolomics, paired omics, and transcriptomics data. We built a browser-based viewer that validates, visualizes, and scores the claims, and a browsable set of SPARQL queries that define evidence tiers and rank reactions, metabolites, and genes accordingly. These outcomes will enable scalable community annotation of pathways following minimum information guidelines interoperable with existing standards, improved integration of multi-omics data with an open-source validation schema, and an evidence-based scoring method for the prioritization of novel pathway components.
