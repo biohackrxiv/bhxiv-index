@@ -1,11 +1,16 @@
 meetings:
 
+- Nordic_Biobank_Hackathon:
+  tag: Nordic_Biobank_Hackathon
+  title: "Nordic Hackathon for Federation of Biobank Data"
+  year: 2026
+  url: https://nordic-conference-on-future-health.org/hackathon/
+
 - BCM_SV_8:
   tag: BCM_SV_8
   title: "8th Annual Structural Variant Hackathon at Baylor College of Medicine"
   year: 2026
   url: https://fritzsedlazeck.github.io/blog/2026/hackathon-2026/
-
 
 - CytoData26:
   tag: CytoData26
