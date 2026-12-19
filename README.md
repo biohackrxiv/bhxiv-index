@@ -546,16 +546,22 @@ four sections:
   from the same OSF problem.
 
 The report is rewritten from scratch on every run, so edits to it are lost. After reviewing, apply
-the accepted fixes to the posts by hand, or generate a patch for section C with
-`scripts/makeMissingSpacesPatch.py`, which inserts the spaces of all section C findings into a
-unified diff (`missing-spaces-C.patch`, apply with `git apply missing-spaces-C.patch`). It masks
-the same regions as the report, and never changes the dotted names in `DOTTED_ALLOW` (for example
-"de.NBI"). Then run the first command again to confirm that section C is empty. An optional
-argument is the minimum number of times each part of
-a split must occur in the corpus (default 2):
+the accepted fixes to the posts by hand, or generate a patch with `scripts/makeMissingSpacesPatch.py`,
+which inserts the spaces of the section A, B1 and C findings into a unified diff
+(`missing-spaces.patch`, apply with `git apply missing-spaces.patch`). It masks the same regions as
+the report, and never changes the dotted names in `DOTTED_ALLOW` (for example
+"de.NBI"). Which sections are patched can be chosen positionally or with
+`--sections` (`B` is a synonym of `B1`); section B2
+is never patched, as those are usually brand names; use `--only` to patch selected tokens of any
+section, and `--skip` to leave tokens out. Then run the first command again to confirm that the
+sections are empty. The optional argument of the first command is the minimum number of times each
+part of a split must occur in the corpus (default 2):
 
 ```shell
 make findMissingSpaces
 make findMissingSpaces ARGS=3
 make makeMissingSpacesPatch
+make makeMissingSpacesPatch ARGS="--sections=A,C"
+make makeMissingSpacesPatch ARGS="--only=biocypher,biohackathoneurope"
+make makeMissingSpacesPatch ARGS="--skip=mztab,parao C"
 ```
