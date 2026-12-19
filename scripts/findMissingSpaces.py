@@ -57,6 +57,7 @@ ALLOW = {
     'runtime', 'runtimes', 'insdc', 'namespace', 'namespaces',
     'triplestore', 'triplestores', 'underperform', 'underperforms',
     'underperforming', 'underutilized', 'workspace', 'workspaces',
+    'workgroup', 'workgroups', 'workgoups',
 }
 
 TOKEN_RE = re.compile(r'[A-Za-zÀ-ÿﬁﬂ]+')
