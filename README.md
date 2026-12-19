@@ -218,25 +218,31 @@ make doiQuickstatements ARGS="--qid 10.37044/osf.io/km9ux=Q123456 10.37044/osf.i
 ```
 
 The item is resolved per DOI, in this order: the `--qid DOI=QID` option, the `wikidata:` line of the
-matching post, and a SPARQL lookup of the DOI (P356). When no item has the DOI, the output creates a
-new item with `LAST` commands: the title as English label, and the full statement set, which extends
+matching post, and a SPARQL lookup of the DOI (P356). When no item has the DOI, the output starts
+with the `CREATE` command and creates a new item with `LAST` commands: the title as English label
+and with P1476, and the full statement set, which extends
 the one of `createQuickstatements` with instance of preprint
 ([P31](https://www.wikidata.org/wiki/Property:P31) [Q580922](https://www.wikidata.org/wiki/Q580922)),
 title ([P1476](https://www.wikidata.org/wiki/Property:P1476)), publication date
-([P577](https://www.wikidata.org/wiki/Property:P577)), and the authors: P50 where the ORCID of the
-post resolves to a Wikidata item (via
+([P577](https://www.wikidata.org/wiki/Property:P577)), and the authors: P50 with the name from the
+metadata as "object named as" ([P1932](https://www.wikidata.org/wiki/Property:P1932)) qualifier,
+where the ORCID of the post resolves to a Wikidata item (via
 [P496](https://www.wikidata.org/wiki/Property:P496)), otherwise the author name string
-([P2093](https://www.wikidata.org/wiki/Property:P2093)). For an existing item, only the missing
+([P2093](https://www.wikidata.org/wiki/Property:P2093)), with an "ORCID iD" (P496) qualifier when
+the metadata has the ORCID. For an existing item, only the missing
 statements of that set are created; a different existing value (for example a title) is reported and
 left alone, and P31 is only added when the item has no classification at all.
 
 The metadata comes from the matching post in `_posts/`; what the post does not have is filled from
 the DOI itself, as CSL JSON from doi.org, and referenced with the `https://doi.org/` URL instead of
 the post page. The output (default `quickstatements-doi.tsv`) is pasted into QuickStatements as V1
-commands. The Wikidata SPARQL endpoint can rate-limit aggressively; when that happens, the script
-waits a minute and retries (up to five times per query), so a run can take a few minutes. The ORCID
-lookups go to the next-generation endpoint (`query-next.wikidata.org`), which is not rate-limited
-that way.
+commands. The DOI (P356) queries run against the scholarly next-generation SPARQL endpoint
+(`query-scholarly-next.wikidata.org`) first, and against the general one
+(`query-next.wikidata.org`) when the first gives no hit, because the data is still split
+inconsistently over the endpoints; on rate-limiting, the retries alternate with the classic
+endpoint (`query.wikidata.org`), waiting a minute between attempts (up to three rounds per query),
+so a run can take a few minutes. The ORCID lookups start at the general next-generation endpoint,
+with the classic one as the alternate.
 
 ### PDF cache
 

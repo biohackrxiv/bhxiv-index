@@ -16,10 +16,11 @@ set are added: DOI (P356), instance of preprint (P31, Q580922), published
 in BioHackrXiv (P1433, Q115450084), title (P1476), publication date (P577),
 OpenAlex ID (P10283), Europe PMC preprint ID (P13529), and the authors:
 P50 where the ORCID of the post resolves to a Wikidata item (via P496),
-otherwise the author name string (P2093). Statements that are already there
+with the name from the metadata as "object named as" (P1932) qualifier,
+otherwise the author name string (P2093), with the ORCID (P496) qualifier
+when the metadata has it. Statements that are already there
 are not touched; a statement with a different value is reported as a
-mismatch. New-item blocks put the title in the English label instead of
-P1476. Every row is referenced with reference URL (S854, the post page, or
+mismatch. New-item blocks put the title in the English label and in P1476. Every row is referenced with reference URL (S854, the post page, or
 the https://doi.org/ URL when the value comes from Crossref), retrieved
 (S813, today) and, for the post-based values, stated in (S248)
 BioHackrXiv (Q115450084).
@@ -65,15 +66,19 @@ import urllib.request
 from createQuickstatements import (API_URL, SITE_URL, STATED_IN, quote,
                                    read_post)
 from updateFromOSF import fetch_metadata
-from wikidata import (DOI_PREFIX, SPARQL_URL, USER_AGENT, normalize_doi,
-                      fetch_doi_to_wikidata)
+from wikidata import QUERY, SPARQL_URL, USER_AGENT, normalize_doi
 
 POSTS = os.path.join(os.path.dirname(__file__), '..', '_posts', '*.markdown')
 OUTPUT = 'quickstatements-doi.tsv'
 USER_AGENT_QS = 'bhxiv-index/doiQuickstatements-0.1'
-# the next-generation SPARQL endpoint, used for the ORCID lookups, which
-# are not tied to the BioHackrXiv DOI prefix of the classic endpoint query
+# the Wikidata data is still split inconsistently over the next-generation
+# SPARQL endpoints, so the P356 queries run against the scholarly one first
+# and the general one when the first gives no hit; the ORCID lookups run
+# against the general one; on rate-limiting, the endpoints alternate
 NEXT_SPARQL_URL = 'https://query-next.wikidata.org/sparql'
+SCHOLARLY_SPARQL_URL = 'https://query-scholarly-next.wikidata.org/sparql'
+DOI_ENDPOINTS = [SCHOLARLY_SPARQL_URL, NEXT_SPARQL_URL, SPARQL_URL]
+ORCID_ENDPOINTS = [NEXT_SPARQL_URL, SPARQL_URL]
 
 DOI_PROP = 'P356'
 INSTANCE_OF = 'P31'
@@ -84,32 +89,45 @@ PUB_DATE = 'P577'
 AUTHOR = 'P50'
 AUTHOR_STRING = 'P2093'
 ORCID_PROP = 'P496'
+NAMED_AS = 'P1932'
 CLAIM_PROPS = [DOI_PROP, INSTANCE_OF, PUBLISHED_IN, TITLE, PUB_DATE, AUTHOR,
                AUTHOR_STRING]
 # post front matter key -> Wikidata property
 ID_PROPERTIES = {'openalex': 'P10283', 'europepmc': 'P13529'}
 
 
-def sparql(query, url=SPARQL_URL):
-    """Return the bindings of a SPARQL query against Wikidata. When the
-    endpoint rate-limits the request (HTTP 429), the query is retried,
-    currently once per minute, at most five times."""
+def sparql(query, urls):
+    """Return the bindings of a SPARQL query, running it against the given
+    endpoints in turn. An endpoint that answers without bindings makes the
+    next endpoint be tried, because the data is still split inconsistently
+    over the endpoints; when an endpoint rate-limits the request
+    (HTTP 429), the query is retried on the next endpoint after a minute,
+    up to three rounds over the endpoints."""
     params = urllib.parse.urlencode({'query': query})
     headers = {'User-Agent': USER_AGENT_QS,
                'Accept': 'application/sparql-results+json'}
-    for attempt in range(5):
-        request = urllib.request.Request(url + '?' + params,
-                                         headers=headers)
+    bindings = []
+    empty = 0
+    for attempt in range(3 * len(urls)):
+        url = urls[attempt % len(urls)]
         try:
+            request = urllib.request.Request(url + '?' + params,
+                                             headers=headers)
             with urllib.request.urlopen(request, timeout=120) as response:
-                return json.load(response)['results']['bindings']
+                bindings = json.load(response)['results']['bindings']
+            if bindings:
+                return bindings
+            empty += 1
+            if empty >= len(urls):
+                return []
         except urllib.error.HTTPError as error:
-            if error.code != 429 or attempt == 4:
+            if error.code != 429 or attempt == 3 * len(urls) - 1:
                 raise
-            print('The Wikidata SPARQL endpoint is rate-limiting; '
-                  'retrying after a minute...')
+            empty = 0
+            print('%s is rate-limiting; retrying after a minute on the '
+                  'next endpoint...' % urllib.parse.urlsplit(url).netloc)
             time.sleep(65)
-    raise RuntimeError('unreachable')
+    return bindings
 
 
 def read_authors(path):
@@ -163,7 +181,7 @@ def fetch_item_for_doi(doi):
     query = ('SELECT ?item WHERE { ?item wdt:%s ?doi . '
              'FILTER(LCASE(STR(?doi)) = "%s") }' % (DOI_PROP, doi.lower()))
     qids = sorted(str(b['item']['value']).rsplit('/', 1)[-1]
-                  for b in sparql(query))
+                  for b in sparql(query, DOI_ENDPOINTS))
     return qids[0] if qids else None
 
 
@@ -171,28 +189,23 @@ def fetch_items_for_dois(dois):
     """Return {doi: QID} of the items that have one of the DOIs (P356).
 
     The BioHackrXiv DOIs (prefix 10.37044/) all come from one SPARQL query,
-    as in scripts/wikidata.py; the Wikidata SPARQL endpoint can rate-limit
-    aggressively, so other DOI prefixes are looked up one query per DOI.
-    If several items have the same DOI, the lowest QID is used."""
+    as in scripts/wikidata.py, so that the P356 queries do not multiply
+    with the number of DOIs; the other DOI prefixes are looked up one
+    query per DOI. DOIs without an item in the table are looked up per
+    DOI as well, because the data is split inconsistently over the
+    endpoints. The P356 queries run against the scholarly next-generation
+    endpoint first, then the general next-generation one when the first
+    gives no hit, and on rate-limiting the retries alternate with the
+    classic endpoint. If several items have the same DOI, the lowest QID
+    is used."""
     table = {}
-    prefix_dois = [doi for doi in dois if doi.startswith(DOI_PREFIX.lower())]
-    if prefix_dois:
-        # fetch_doi_to_wikidata does its own request, so it needs the same
-        # retry as sparql() when the endpoint rate-limits
-        for attempt in range(5):
-            try:
-                wd_table = fetch_doi_to_wikidata()
-                break
-            except urllib.error.HTTPError as error:
-                if error.code != 429 or attempt == 4:
-                    raise
-                print('The Wikidata SPARQL endpoint is rate-limiting; '
-                      'retrying after a minute...')
-                time.sleep(65)
-        table.update({doi: wd_table[doi] for doi in prefix_dois
-                      if doi in wd_table})
+    for binding in sparql(QUERY, DOI_ENDPOINTS):
+        doi = normalize_doi(str(binding['doi']['value']))
+        qid = str(binding['item']['value']).rsplit('/', 1)[-1]
+        if doi not in table or int(qid[1:]) < int(table[doi][1:]):
+            table[doi] = qid
     for doi in dois:
-        if doi in table or doi.startswith(DOI_PREFIX.lower()):
+        if doi in table:
             continue
         qid = fetch_item_for_doi(doi)
         if qid:
@@ -202,15 +215,15 @@ def fetch_items_for_dois(dois):
 
 def fetch_orcid_to_qid(orcids):
     """Return {orcid: QID} of the Wikidata items with these ORCIDs (P496).
-    The next-generation SPARQL endpoint is used, so the ORCID lookups do
-    not compete with the DOI lookups on the classic endpoint."""
+    The general next-generation endpoint is used first, with the classic
+    endpoint as the alternate when it rate-limits."""
     mapping = {}
     if not orcids:
         return mapping
     values = ' '.join('"%s"' % orcid for orcid in sorted(orcids))
     query = ('SELECT ?orcid ?item WHERE { VALUES ?orcid { %s } '
              '?item wdt:%s ?orcid . }' % (values, ORCID_PROP))
-    for binding in sparql(query, NEXT_SPARQL_URL):
+    for binding in sparql(query, ORCID_ENDPOINTS):
         orcid = str(binding['orcid']['value'])
         qid = str(binding['item']['value']).rsplit('/', 1)[-1]
         mapping.setdefault(orcid, qid)
@@ -283,7 +296,7 @@ def references(values, retrieved):
             ('s248', '' if values.get('crossref') else STATED_IN)]
 
 
-def v1_line(subject, pairs):
+def v1_line(subject, pairs=()):
     """A QuickStatements V1 command line: the subject, then the property
     and value pairs, tab-separated; empty values are left out."""
     fields = [subject]
@@ -301,8 +314,8 @@ def rows_for_item(qid, doi, values, existing, today):
     lines, mismatches = [], []
     retrieved = '+%sT00:00:00Z/11' % today.isoformat()
 
-    def add(prop, cell):
-        lines.append(v1_line(qid, [(prop, cell)]
+    def add(prop, cell, qualifiers=()):
+        lines.append(v1_line(qid, [(prop, cell)] + list(qualifiers)
                              + references(values, retrieved)))
 
     current = existing.get((qid, DOI_PROP), set())
@@ -358,16 +371,18 @@ def rows_for_item(qid, doi, values, existing, today):
         qid_author = values['orcid_to_qid'].get(orcid) if orcid else None
         if qid_author:
             if qid_author not in current_authors:
-                add(AUTHOR, qid_author)
+                add(AUTHOR, qid_author, [(NAMED_AS, quote(name))])
         elif name.lower() not in current_names:
-            add(AUTHOR_STRING, quote(name))
+            qualifiers = [(ORCID_PROP, quote(orcid))] if orcid else []
+            add(AUTHOR_STRING, quote(name), qualifiers)
     return lines, mismatches
 
 
 def rows_for_new_item(doi, values, today):
     """Return the V1 lines that create the new item (QuickStatements LAST):
-    the title as English label, then the full statement set, one statement
-    per line with its references, and the list of notes."""
+    the CREATE command, the title as English label and as P1476, then the
+    full statement set, one statement per line with its qualifiers and
+    references, and the list of notes."""
     notes = ['no Wikidata item has DOI %s: a new item is created (a freshly '
              'created item can take a while to show up in the SPARQL '
              'endpoint; use --qid %s=<QID> to force an existing item)'
@@ -379,18 +394,24 @@ def rows_for_new_item(doi, values, today):
     if values['title']:
         # the label: a label command takes no references
         lines.append(v1_line('LAST', [('Len', quote(values['title']))]))
-    statements = [(INSTANCE_OF, PREPRINT), (PUBLISHED_IN, STATED_IN),
-                  (DOI_PROP, quote(doi.upper()))]
+    statements = [(INSTANCE_OF, PREPRINT, ()), (PUBLISHED_IN, STATED_IN, ()),
+                  (DOI_PROP, quote(doi.upper()), ())]
+    if values.get('title'):
+        statements.append((TITLE, 'en:' + quote(values['title']), ()))
     if values.get('date'):
-        statements.append((PUB_DATE, '+%sT00:00:00Z/11' % values['date']))
+        statements.append(
+            (PUB_DATE, '+%sT00:00:00Z/11' % values['date'], ()))
     for name, orcid in values.get('authors', []):
         qid_author = values['orcid_to_qid'].get(orcid) if orcid else None
         if qid_author:
-            statements.append((AUTHOR, qid_author))
+            statements.append(
+                (AUTHOR, qid_author, [(NAMED_AS, quote(name))]))
         else:
-            statements.append((AUTHOR_STRING, quote(name)))
-    for prop, cell in statements:
-        lines.append(v1_line('LAST', [(prop, cell)] + refs))
+            qualifiers = [(ORCID_PROP, quote(orcid))] if orcid else ()
+            statements.append((AUTHOR_STRING, quote(name), qualifiers))
+    for prop, cell, qualifiers in statements:
+        lines.append(v1_line('LAST', [(prop, cell)] + list(qualifiers)
+                             + refs))
     return lines, notes
 
 
