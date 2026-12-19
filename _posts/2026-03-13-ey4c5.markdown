@@ -35,7 +35,7 @@ toolbox in Matlab. The outcome will facilitate constraint based modelling to exp
 gap between data users and data generators. It will also be more FAIR by being usable with non-proprietary software, and align with
 software best practices as collected by the ELIXIR Tools Platform. We will work towards increased reproducibility by also considering
 implementation of FROG analysis in R. Moreover, as a tool developed by the ELIXIR Systems Biology Community for the wider community,
-the long-term maintenance burden is spread across a wider membership.Two weeks before the BioHackathon, we discovered a new tool in R
+the long-term maintenance burden is spread across a wider membership. Two weeks before the BioHackathon, we discovered a new tool in R
 allowing the simulation of models, called cobrar (https://github.com/Waschina/cobrar). Which calls for an assessment of its current
 state and definition of new development areas.
 

@@ -56,7 +56,7 @@ Key Performance Indicators (KPIs) are increasingly requested by a diverse range 
 ecosystem. Funders want to measure the impact of projects and related services they fund, or research organisations
 want to track the service use for informed decision making. Service providers themselves are also interested in
 monitoring their services to gather feedback and improve service quality. KPIs are a simple, but powerful tool for
-these purposes.As part of the BioHackathon Europe 2025, we report on the activities of the METRICS project, which
+these purposes. As part of the BioHackathon Europe 2025, we report on the activities of the METRICS project, which
 addresses the need for consistent and transparent evaluation of services across ELIXIR and related initiatives
 using KPIs. The project brings together experts from multiple ELIXIR Nodes and scientific domains to identify,
 harmonise, and semantically model KPIs that reflect service quality, usage, sustainability, and impact. By exploring

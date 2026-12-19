@@ -30,7 +30,7 @@ description: "As part of the BioHackathon Germany 2025, we report here about the
 ---
 
 As part of the BioHackathon Germany 2025, we report here about the progress of Project 8 -Enhancing e!DAL-PGP: A Modern Data Submission Platform
-for Plant Science Research Dataduring the event.The increasing volume of data generated in plant research underscores the necessity for efficient
+for Plant Science Research Dataduring the event. The increasing volume of data generated in plant research underscores the necessity for efficient
 data management and sharing solutions. The de.NBI Service e!DAL-PGP (Arend et al., 2016, p. Arend2020) serves as a critical research data repository,
 facilitating the storage, management, and dissemination of plant research data. However, the current implementation faces significant
 challenges concerning the submission process and the provision of a submission tool for different operating systems, which complicate user

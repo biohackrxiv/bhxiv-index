@@ -47,12 +47,12 @@ the TogoMCP group set out to extend the server, refine the MIE files, add databa
 cases into reusable agent skills. In the first six days of the event we published eleven releases (v2.12.2 to v2.20.0) and grew the catalogue
 from 37 to 45 databases: Fanta.bio, WikiPathways, IDSM, PubCase Finder, LIPID MAPS, SwissLipids and MarpolBase, plus BH26Microbes, an
 experimental dataset of KEGG Orthology assignments for 57.6 million prokaryotic proteins built for the BioHackathon. Five of them are
-served from endpoints outside RDF Portal,and a sixth from a QLever engine inside it rather than Virtuoso, and they broke assumptions
+served from endpoints outside RDF Portal, and a sixth from a QLever engine inside it rather than Virtuoso, and they broke assumptions
 the rest of the corpus had taught, such as named-graph pinning, federation with `SERVICE`, literal typing, and even that a result set is
 complete. For the first time, MIE files were written by people other than the server's maintainer, one of them by the maintainer of the
 database it describes, and a second group member built TogoCX, a companion MCP server that returns database edges with instructions on how
 their claims may be stated. We made every worked example in the MIE corpus (now 420) assert its recorded result against the live endpoint
-in continuous integration.The first full comparison found drift that execution-only checks had missed, most seriously a NANDO release that
+in continuous integration. The first full comparison found drift that execution-only checks had missed, most seriously a NANDO release that
 made an example join silently miss about 88% of mapped diseases. Onboarding the new databases uncovered a series of quantified
 "silent wrong answers", queries that return plausible results rather than errors, including a category count inflated 3.1-fold by an
 upstream data defect and a gene enumeration that returns 10,000 of 18,080 rows without an error or awarning. We also added two PubCaseFinder
