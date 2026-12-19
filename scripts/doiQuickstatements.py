@@ -71,6 +71,9 @@ from wikidata import (DOI_PREFIX, SPARQL_URL, USER_AGENT, normalize_doi,
 POSTS = os.path.join(os.path.dirname(__file__), '..', '_posts', '*.markdown')
 OUTPUT = 'quickstatements-doi.tsv'
 USER_AGENT_QS = 'bhxiv-index/doiQuickstatements-0.1'
+# the next-generation SPARQL endpoint, used for the ORCID lookups, which
+# are not tied to the BioHackrXiv DOI prefix of the classic endpoint query
+NEXT_SPARQL_URL = 'https://query-next.wikidata.org/sparql'
 
 DOI_PROP = 'P356'
 INSTANCE_OF = 'P31'
@@ -87,7 +90,7 @@ CLAIM_PROPS = [DOI_PROP, INSTANCE_OF, PUBLISHED_IN, TITLE, PUB_DATE, AUTHOR,
 ID_PROPERTIES = {'openalex': 'P10283', 'europepmc': 'P13529'}
 
 
-def sparql(query):
+def sparql(query, url=SPARQL_URL):
     """Return the bindings of a SPARQL query against Wikidata. When the
     endpoint rate-limits the request (HTTP 429), the query is retried,
     currently once per minute, at most five times."""
@@ -95,7 +98,7 @@ def sparql(query):
     headers = {'User-Agent': USER_AGENT_QS,
                'Accept': 'application/sparql-results+json'}
     for attempt in range(5):
-        request = urllib.request.Request(SPARQL_URL + '?' + params,
+        request = urllib.request.Request(url + '?' + params,
                                          headers=headers)
         try:
             with urllib.request.urlopen(request, timeout=120) as response:
@@ -198,14 +201,16 @@ def fetch_items_for_dois(dois):
 
 
 def fetch_orcid_to_qid(orcids):
-    """Return {orcid: QID} of the Wikidata items with these ORCIDs (P496)."""
+    """Return {orcid: QID} of the Wikidata items with these ORCIDs (P496).
+    The next-generation SPARQL endpoint is used, so the ORCID lookups do
+    not compete with the DOI lookups on the classic endpoint."""
     mapping = {}
     if not orcids:
         return mapping
     values = ' '.join('"%s"' % orcid for orcid in sorted(orcids))
     query = ('SELECT ?orcid ?item WHERE { VALUES ?orcid { %s } '
              '?item wdt:%s ?orcid . }' % (values, ORCID_PROP))
-    for binding in sparql(query):
+    for binding in sparql(query, NEXT_SPARQL_URL):
         orcid = str(binding['orcid']['value'])
         qid = str(binding['item']['value']).rsplit('/', 1)[-1]
         mapping.setdefault(orcid, qid)

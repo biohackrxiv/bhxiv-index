@@ -234,7 +234,9 @@ The metadata comes from the matching post in `_posts/`; what the post does not h
 the DOI itself, as CSL JSON from doi.org, and referenced with the `https://doi.org/` URL instead of
 the post page. The output (default `quickstatements-doi.tsv`) is pasted into QuickStatements as V1
 commands. The Wikidata SPARQL endpoint can rate-limit aggressively; when that happens, the script
-waits a minute and retries (up to five times per query), so a run can take a few minutes.
+waits a minute and retries (up to five times per query), so a run can take a few minutes. The ORCID
+lookups go to the next-generation endpoint (`query-next.wikidata.org`), which is not rate-limited
+that way.
 
 ### PDF cache
 
