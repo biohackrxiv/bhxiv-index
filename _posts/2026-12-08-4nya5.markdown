@@ -7,8 +7,6 @@ doi: 10.37044/osf.io/4nya5_v1
 authors:
   - name: Elena Del Pup
     orcid: 0000-0002-9472-918X
-  - name: Elena Del Pup
-    orcid: 0000-0002-9472-918X
   - name: Niccolò Bianchi
     orcid: 0009-0000-4202-7154
   - name: Martin Engst
