@@ -44,6 +44,11 @@ layout: base
             {{ post.title | escape }}
           </a>
         </h3>
+        {%- for tag in post.tags -%}
+          {%- unless tag contains ':' -%}
+            <span class="post-meta"><i class="fa-solid fa-tag"></i> <a href="{{ 'tag/' | append: tag | relative_url }}"><code class="highligher-rouge">{{ tag }}</code></a></span><br /><br />
+          {%- endunless -%}
+        {%- endfor -%}
         {%- if site.show_excerpts -%}
           {{ post.excerpt | strip_html | normalize_whitespace }}
         {%- endif -%}
