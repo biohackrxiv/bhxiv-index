@@ -21,7 +21,7 @@ annotations of the liverwort *Marchantiapolymorpha*, maintained in MarpolBase, w
 GFF3 was written, and the resulting graph was loaded into Virtuoso and deployed to a production endpoint. Second, a prototype agent for preparing
 submissions to the DNA Data Bank of Japan (DDBJ), provisionally called *DFAST-Agent*, was assembled from a Model Context Protocol (MCP) server and a
 set of skills; submission files were successfully produced through an interactive terminal session, including operations on files held in Kura, DDBJ's
-authenticated object storage. Third, *Markit*, a tool for registering phylogenetic marker sequences, gained a webinterface that was deployed to a
+authenticated object storage. Third, *Markit*, a tool for registering phylogenetic marker sequences, gained a web interface that was deployed to a
 staging environment, alongside fixes to its command-line counterpart. Taken together, these threads probe the same question from two sides: how to
 make annotation data machine-actionable once it has been published, and how to lower the cost of publishing it in the first place.
 
