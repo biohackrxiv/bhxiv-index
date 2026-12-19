@@ -206,6 +206,36 @@ commands" in QuickStatements, choosing the CSV format. Run `make updateOpenAlex`
 used, not the SPARQL endpoint, because that one can be behind on recent edits, which would make a
 statement that was just added look missing.
 
+### QuickStatements for a DOI
+
+`scripts/doiQuickstatements.py` creates [QuickStatements](https://quickstatements.toolforge.org/)
+(version 1, one command per line) for one or more given DOIs, also for posts without a `wikidata:`
+line:
+
+```shell
+make doiQuickstatements ARGS="10.37044/osf.io/km9ux"
+make doiQuickstatements ARGS="--qid 10.37044/osf.io/km9ux=Q123456 10.37044/osf.io/km9ux"
+```
+
+The item is resolved per DOI, in this order: the `--qid DOI=QID` option, the `wikidata:` line of the
+matching post, and a SPARQL lookup of the DOI (P356). When no item has the DOI, the output creates a
+new item with `LAST` commands: the title as English label, and the full statement set, which extends
+the one of `createQuickstatements` with instance of preprint
+([P31](https://www.wikidata.org/wiki/Property:P31) [Q580922](https://www.wikidata.org/wiki/Q580922)),
+title ([P1476](https://www.wikidata.org/wiki/Property:P1476)), publication date
+([P577](https://www.wikidata.org/wiki/Property:P577)), and the authors: P50 where the ORCID of the
+post resolves to a Wikidata item (via
+[P496](https://www.wikidata.org/wiki/Property:P496)), otherwise the author name string
+([P2093](https://www.wikidata.org/wiki/Property:P2093)). For an existing item, only the missing
+statements of that set are created; a different existing value (for example a title) is reported and
+left alone, and P31 is only added when the item has no classification at all.
+
+The metadata comes from the matching post in `_posts/`; what the post does not have is filled from
+the DOI itself, as CSL JSON from doi.org, and referenced with the `https://doi.org/` URL instead of
+the post page. The output (default `quickstatements-doi.tsv`) is pasted into QuickStatements as V1
+commands. The Wikidata SPARQL endpoint can rate-limit aggressively; when that happens, the script
+waits a minute and retries (up to five times per query), so a run can take a few minutes.
+
 ### PDF cache
 
 `scripts/cachePdfs.py` downloads the PDF of each preprint into a local cache, `cache/pdfs/`, for

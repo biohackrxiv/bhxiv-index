@@ -25,6 +25,9 @@ updateWikidata:
 createQuickstatements:
 	python3 scripts/createQuickstatements.py $(ARGS)
 
+doiQuickstatements:
+	python3 scripts/doiQuickstatements.py $(ARGS)
+
 cachePdfs:
 	python3 scripts/cachePdfs.py $(ARGS)
 
@@ -61,4 +64,4 @@ findMissingSpaces:
 makeMissingSpacesPatch:
 	python3 scripts/makeMissingSpacesPatch.py $(ARGS)
 
-.PHONY: serve updateFromZenodo updateFromOSF updateOpenAlex openalexReport europepmcReport updateEuropePMC updateWikidata createQuickstatements cachePdfs extractPdfMetadata updateGit findMarkdown findFigures checkPdfFigures exportFigures setImage setDescription checkAuthors findMissingSpaces makeMissingSpacesPatch
+.PHONY: serve updateFromZenodo updateFromOSF updateOpenAlex openalexReport europepmcReport updateEuropePMC updateWikidata createQuickstatements doiQuickstatements cachePdfs extractPdfMetadata updateGit findMarkdown findFigures checkPdfFigures exportFigures setImage setDescription checkAuthors findMissingSpaces makeMissingSpacesPatch
