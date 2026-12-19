@@ -1,6 +1,6 @@
 # Author metadata of BioHackrXiv preprints: possible problems
 
-Generated on 2026-12-09 by `make checkAuthors` in the [BioHackrXiv index](https://index.biohackrxiv.org), for the BioHackrXiv team. For each of the 179 preprints in the index, the authors on the page of the preprint in the index are compared with the first page of the PDF of its latest version, and, for 112 preprints, with the `authors:` in the YAML header of its Markdown source (paper.md). Names are compared without case, accents and punctuation. In the name differences, what is only in the index (or the PDF, compared with the Markdown) is shown as <del class="name-diff">removed</del>, and what the PDF (or the Markdown) has instead as <ins class="name-diff">added</ins>.
+Generated on 2026-12-19 by `make checkAuthors` in the [BioHackrXiv index](https://index.biohackrxiv.org), for the BioHackrXiv team. For each of the 180 preprints in the index, the authors on the page of the preprint in the index are compared with the first page of the PDF of its latest version, and, for 112 preprints, with the `authors:` in the YAML header of its Markdown source (paper.md). Names are compared without case, accents and punctuation. In the name differences, what is only in the index (or the PDF, compared with the Markdown) is shown as <del class="name-diff">removed</del>, and what the PDF (or the Markdown) has instead as <ins class="name-diff">added</ins>.
 
 ## ORCIDs that are not valid
 
@@ -156,7 +156,7 @@ Some of these are the same person with a very different spelling of the name.
 * [Evaluating and Securing AI Workflows for Sensitive Data](https://index.biohackrxiv.org/2026/12/07/z38p5.html) (z38p5_v1)
   * only in the PDF: Yasin Miran
 * [BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism](https://index.biohackrxiv.org/2026/12/08/4nya5.html) (4nya5_v1)
-  * only in the PDF: Niccolò Bianchi; Martin Engst; Anastasiia Okhtienko; Anshika Chowdhary; Liese van Ommeren; Sajal Paudyal; Sebastian Beier; Marvin Martens; Kumar Saurabh Singh; Denise Slenter; Justin J. J. van der Hooft; Marnix H. Medema
+  * not in the PDF: Elena Del Pup
 
 ## Names that differ
 

@@ -1,6 +1,6 @@
 # BioHackrXiv preprints in Europe PMC: possible problems
 
-Generated on 2026-11-25 by `make europepmcReport` in the [BioHackrXiv index](https://index.biohackrxiv.org), from the Europe PMC records found with the query `PUBLISHER:"BioHackrXiv"`. The index lists 175 preprints; Europe PMC has 202 records for this query.
+Generated on 2026-12-19 by `make europepmcReport` in the [BioHackrXiv index](https://index.biohackrxiv.org), from the Europe PMC records found with the query `PUBLISHER:"BioHackrXiv"`. The index lists 180 preprints; Europe PMC has 212 records for this query.
 
 BioHackrXiv preprints are hosted by OSF. Each version of a preprint has its own DOI (`10.37044/osf.io/<id>_v1`, `_v2`, ...), and there is also a DOI without version suffix (`10.37044/osf.io/<id>`) that resolves to the latest version. Older preprints (before 2025) only have the DOI without suffix.
 
@@ -113,6 +113,26 @@ These records have the DOI without version suffix. That DOI resolves to the late
 * Preprint: "BioHackrXiv: Hacking for better PDFs" (BioHackrXiv preprint vxgka, DOI [10.37044/osf.io/vxgka_v1](https://doi.org/10.37044/osf.io/vxgka_v1); https://index.biohackrxiv.org/2026/10/13/vxgka.html)
   * Without suffix: [PPR1356561](https://europepmc.org/article/PPR/PPR1356561) (DOI 10.37044/osf.io/vxgka, first published 2026-10-13): "BioHackrXiv: Hacking for better PDFs"
   * Version: [PPR1341831](https://europepmc.org/article/PPR/PPR1341831) (DOI 10.37044/osf.io/vxgka_v1, first published 2026-10-13): "BioHackrXiv: Hacking for better PDFs"
+
+* Preprint: "Public SPARQL endpoints for small data using Oxigraph and Cloudflare Workers" (BioHackrXiv preprint 743cj, DOI [10.37044/osf.io/743cj_v1](https://doi.org/10.37044/osf.io/743cj_v1); https://index.biohackrxiv.org/2026/12/01/743cj.html)
+  * Without suffix: [PPR1382537](https://europepmc.org/article/PPR/PPR1382537) (DOI 10.37044/osf.io/743cj, first published 2026-12-01): "Public SPARQL endpoints for small data using Oxigraph and Cloudflare Workers"
+  * Version: [PPR1382538](https://europepmc.org/article/PPR/PPR1382538) (DOI 10.37044/osf.io/743cj_v1, first published 2026-12-01): "Public SPARQL endpoints for small data using Oxigraph and Cloudflare Workers"
+
+* Preprint: "The 2026 Baylor College of Medicine Structural Variant Hackathon" (BioHackrXiv preprint z6pmg, DOI [10.37044/osf.io/z6pmg_v1](https://doi.org/10.37044/osf.io/z6pmg_v1); https://index.biohackrxiv.org/2026/12/03/z6pmg.html)
+  * Without suffix: [PPR1384921](https://europepmc.org/article/PPR/PPR1384921) (DOI 10.37044/osf.io/z6pmg, first published 2026-12-03): "The 2026 Baylor College of Medicine Structural Variant Hackathon"
+  * Version: [PPR1384922](https://europepmc.org/article/PPR/PPR1384922) (DOI 10.37044/osf.io/z6pmg_v1, first published 2026-12-03): "The 2026 Baylor College of Medicine Structural Variant Hackathon"
+
+* Preprint: "Evaluating and Securing AI Workflows for Sensitive Data" (BioHackrXiv preprint z38p5, DOI [10.37044/osf.io/z38p5_v1](https://doi.org/10.37044/osf.io/z38p5_v1); https://index.biohackrxiv.org/2026/12/07/z38p5.html)
+  * Without suffix: [PPR1386843](https://europepmc.org/article/PPR/PPR1386843) (DOI 10.37044/osf.io/z38p5, first published 2026-12-07): "Evaluating and Securing AI Workflows for Sensitive Data"
+  * Version: [PPR1386844](https://europepmc.org/article/PPR/PPR1386844) (DOI 10.37044/osf.io/z38p5_v1, first published 2026-12-07): "Evaluating and Securing AI Workflows for Sensitive Data"
+
+* Preprint: "BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism" (BioHackrXiv preprint 4nya5, DOI [10.37044/osf.io/4nya5_v1](https://doi.org/10.37044/osf.io/4nya5_v1); https://index.biohackrxiv.org/2026/12/08/4nya5.html)
+  * Without suffix: [PPR1387804](https://europepmc.org/article/PPR/PPR1387804) (DOI 10.37044/osf.io/4nya5, first published 2026-12-08): "Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism"
+  * Version: [PPR1387805](https://europepmc.org/article/PPR/PPR1387805) (DOI 10.37044/osf.io/4nya5_v1, first published 2026-12-08): "Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism"
+
+* Preprint: "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services" (BioHackrXiv preprint 7g24f, DOI [10.37044/osf.io/7g24f_v1](https://doi.org/10.37044/osf.io/7g24f_v1); https://index.biohackrxiv.org/2026/12/16/7g24f.html)
+  * Without suffix: [PPR1395465](https://europepmc.org/article/PPR/PPR1395465) (DOI 10.37044/osf.io/7g24f, first published 2026-12-16): "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"
+  * Version: [PPR1395466](https://europepmc.org/article/PPR/PPR1395466) (DOI 10.37044/osf.io/7g24f_v1, first published 2026-12-16): "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"
 
 ## Versions not in Europe PMC
 

@@ -1,6 +1,6 @@
 # BioHackrXiv preprints in OpenAlex: possible problems
 
-Generated on 2026-11-25 by `make openalexReport` in the [BioHackrXiv index](https://index.biohackrxiv.org), from the OpenAlex works with a location in the source [BioHackrXiv (OSF Preprints)](https://openalex.org/sources/S4306402587). The index lists 175 preprints; OpenAlex has 188 works with a location in this source.
+Generated on 2026-12-19 by `make openalexReport` in the [BioHackrXiv index](https://index.biohackrxiv.org), from the OpenAlex works with a location in the source [BioHackrXiv (OSF Preprints)](https://openalex.org/sources/S4306402587). The index lists 180 preprints; OpenAlex has 187 works with a location in this source.
 
 BioHackrXiv preprints are hosted by OSF. Each version of a preprint has its own DOI (`10.37044/osf.io/<id>_v1`, `_v2`, ...), and there is also a DOI without version suffix (`10.37044/osf.io/<id>`). All versions of one preprint are the same work.
 
@@ -24,51 +24,25 @@ These works contain a location of a BioHackrXiv preprint, but the work itself is
 
 All versions of a preprint (and its DOI without version suffix, or its OSF page) are one work, but OpenAlex has more than one work of type `preprint` for these preprints. We would expect them to be merged into one work.
 
-In 9 of these cases, one of the works has no DOI and only the OSF page of the preprint (`https://osf.io/<id>`) as location, while another work has the DOI of the same preprint.
+* Preprint: "Public SPARQL endpoints for small data using Oxigraph and Cloudflare Workers" (BioHackrXiv preprint 743cj, DOI [10.37044/osf.io/743cj_v1](https://doi.org/10.37044/osf.io/743cj_v1); https://index.biohackrxiv.org/2026/12/01/743cj.html)
+  * [W7241943552](https://openalex.org/works/W7241943552) (type `preprint`, DOI 10.37044/osf.io/743cj_v1, 2026-12-01): "Public SPARQL endpoints for small data using Oxigraph and Cloudflare Workers"; locations: https://doi.org/10.37044/osf.io/743cj_v1
+  * [W7242016645](https://openalex.org/works/W7242016645) (type `preprint`, DOI 10.37044/osf.io/743cj, 2026-12-01): "Public SPARQL endpoints for small data using Oxigraph and Cloudflare Workers"; locations: https://doi.org/10.37044/osf.io/743cj, https://osf.io/743cj
 
-* Preprint: "BioHackEU24 report: Bioschemas for Mortals" (BioHackrXiv preprint dch6w, DOIs [10.37044/osf.io/dch6w_v1](https://doi.org/10.37044/osf.io/dch6w_v1), [10.37044/osf.io/dch6w_v2](https://doi.org/10.37044/osf.io/dch6w_v2); https://index.biohackrxiv.org/2025/02/03/dch6w.html)
-  * [W4406796082](https://openalex.org/works/W4406796082) (type `preprint`, DOI 10.37044/osf.io/dch6w, 2025-01-24): "BioHackEU24 report: Bioschemas for Mortals"; locations: https://doi.org/10.37044/osf.io/dch6w
-  * [W4407070450](https://openalex.org/works/W4407070450) (type `preprint`, DOI 10.37044/osf.io/dch6w_v2, 2025-01-24): "BioHackEU24 report: Bioschemas for Mortals"; locations: https://doi.org/10.37044/osf.io/dch6w_v1, https://doi.org/10.37044/osf.io/dch6w_v2
+* Preprint: "The 2026 Baylor College of Medicine Structural Variant Hackathon" (BioHackrXiv preprint z6pmg, DOI [10.37044/osf.io/z6pmg_v1](https://doi.org/10.37044/osf.io/z6pmg_v1); https://index.biohackrxiv.org/2026/12/03/z6pmg.html)
+  * [W7242484427](https://openalex.org/works/W7242484427) (type `preprint`, DOI 10.37044/osf.io/z6pmg_v1, 2026-12-03): "The 2026 Baylor College of Medicine Structural Variant Hackathon"; locations: https://doi.org/10.37044/osf.io/z6pmg_v1
+  * [W7242535422](https://openalex.org/works/W7242535422) (type `preprint`, DOI 10.37044/osf.io/z6pmg, 2026-12-03): "The 2026 Baylor College of Medicine Structural Variant Hackathon"; locations: https://doi.org/10.37044/osf.io/z6pmg, https://doi.org/10.5281/zenodo.24857446, https://doi.org/10.5281/zenodo.24857447, https://doi.org/10.5281/zenodo.24860039, https://doi.org/10.5281/zenodo.24860040, https://osf.io/z6pmg
 
-* Preprint: "2024 OME-NGFF workflows hackathon" (BioHackrXiv preprint 5uhwz, DOIs [10.37044/osf.io/5uhwz_v1](https://doi.org/10.37044/osf.io/5uhwz_v1), [10.37044/osf.io/5uhwz_v2](https://doi.org/10.37044/osf.io/5uhwz_v2); https://index.biohackrxiv.org/2025/03/14/5uhwz.html)
-  * [W4408312912](https://openalex.org/works/W4408312912) (type `preprint`, DOI 10.37044/osf.io/5uhwz_v1, 2025-03-11): "2024 OME-NGFF workflows hackathon"; locations: https://doi.org/10.37044/osf.io/5uhwz_v1, https://osf.io/5uhwz
-  * [W4408394219](https://openalex.org/works/W4408394219) (type `preprint`, DOI 10.37044/osf.io/5uhwz_v2, 2025-03-14): "2024 OME-NGFF workflows hackathon"; locations: https://doi.org/10.37044/osf.io/5uhwz_v2
+* Preprint: "Evaluating and Securing AI Workflows for Sensitive Data" (BioHackrXiv preprint z38p5, DOI [10.37044/osf.io/z38p5_v1](https://doi.org/10.37044/osf.io/z38p5_v1); https://index.biohackrxiv.org/2026/12/07/z38p5.html)
+  * [W7247707693](https://openalex.org/works/W7247707693) (type `preprint`, DOI 10.37044/osf.io/z38p5_v1, 2026-12-07): "Evaluating and Securing AI Workflows for Sensitive Data"; locations: https://doi.org/10.37044/osf.io/z38p5_v1
+  * [W7247761096](https://openalex.org/works/W7247761096) (type `preprint`, DOI 10.37044/osf.io/z38p5, 2026-12-07): "Evaluating and Securing AI Workflows for Sensitive Data"; locations: https://doi.org/10.37044/osf.io/z38p5, https://osf.io/z38p5
 
-* Preprint: "DBCLS BioHackathon 2025 report on the WikiBlitz" (BioHackrXiv preprint 7s6da, DOI [10.37044/osf.io/7s6da_v1](https://doi.org/10.37044/osf.io/7s6da_v1); https://index.biohackrxiv.org/2025/10/24/7s6da.html)
-  * [W4415526218](https://openalex.org/works/W4415526218) (type `preprint`, DOI 10.37044/osf.io/7s6da_v1, 2025-10-24): "DBCLS BioHackathon 2025 report on the WikiBlitz"; locations: https://doi.org/10.37044/osf.io/7s6da_v1
-  * [W7127246584](https://openalex.org/works/W7127246584) (type `preprint`, DOI no DOI, 2025-10-24): "DBCLS BioHackathon 2025 report on the WikiBlitz"; locations: https://osf.io/7s6da
+* Preprint: "BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism" (BioHackrXiv preprint 4nya5, DOI [10.37044/osf.io/4nya5_v1](https://doi.org/10.37044/osf.io/4nya5_v1); https://index.biohackrxiv.org/2026/12/08/4nya5.html)
+  * [W7248832095](https://openalex.org/works/W7248832095) (type `preprint`, DOI 10.37044/osf.io/4nya5_v1, 2026-12-08): "Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism"; locations: https://doi.org/10.37044/osf.io/4nya5_v1
+  * [W7248874934](https://openalex.org/works/W7248874934) (type `preprint`, DOI 10.37044/osf.io/4nya5, 2026-12-08): "Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism"; locations: https://doi.org/10.37044/osf.io/4nya5, https://osf.io/4nya5
 
-* Preprint: "BioHackEU25 report: Towards a Robust Validation Service for Data and Metadata in ARC RO-Crates" (BioHackrXiv preprint zah28, DOIs [10.37044/osf.io/zah28_v1](https://doi.org/10.37044/osf.io/zah28_v1), [10.37044/osf.io/zah28_v2](https://doi.org/10.37044/osf.io/zah28_v2), [10.37044/osf.io/zah28_v3](https://doi.org/10.37044/osf.io/zah28_v3); https://index.biohackrxiv.org/2025/12/16/zah28.html)
-  * [W7115578298](https://openalex.org/works/W7115578298) (type `preprint`, DOI 10.37044/osf.io/zah28_v3, 2025-12-16): "BioHackEU25 report: Towards a Robust Validation Service for Data and Metadata in ARC RO-Crates"; locations: https://doi.org/10.37044/osf.io/zah28_v1, https://doi.org/10.37044/osf.io/zah28_v2, https://doi.org/10.37044/osf.io/zah28_v3
-  * [W7159738101](https://openalex.org/works/W7159738101) (type `preprint`, DOI no DOI, 2026-04-29): "BioHackEU25 report: Towards a Robust Validation Service for Data and Metadata in ARC RO-Crates"; locations: https://osf.io/zah28
-
-* Preprint: "GA4GH VRS for the Semantic Web" (BioHackrXiv preprint qy4td, DOI [10.37044/osf.io/qy4td_v1](https://doi.org/10.37044/osf.io/qy4td_v1); https://index.biohackrxiv.org/2026/04/13/qy4td.html)
-  * [W7154150275](https://openalex.org/works/W7154150275) (type `preprint`, DOI 10.37044/osf.io/qy4td_v1, 2026-04-13): "GA4GH VRS for the Semantic Web"; locations: https://doi.org/10.37044/osf.io/qy4td_v1
-  * [W7154542667](https://openalex.org/works/W7154542667) (type `preprint`, DOI no DOI, 2026-04-12): "GA4GH VRS for the Semantic Web"; locations: https://osf.io/qy4td
-
-* Preprint: "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies" (BioHackrXiv preprint 64dfv, DOI [10.37044/osf.io/64dfv_v1](https://doi.org/10.37044/osf.io/64dfv_v1); https://index.biohackrxiv.org/2026/05/01/64dfv.html)
-  * [W7160004947](https://openalex.org/works/W7160004947) (type `preprint`, DOI no DOI, 2026-05-01): "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies"; locations: https://osf.io/64dfv
-  * [W7160328509](https://openalex.org/works/W7160328509) (type `preprint`, DOI 10.37044/osf.io/64dfv_v1, 2026-05-01): "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies"; locations: https://doi.org/10.37044/osf.io/64dfv_v1
-
-* Preprint: "Variant representation in RDF" (BioHackrXiv preprint jazsb, DOI [10.37044/osf.io/jazsb_v1](https://doi.org/10.37044/osf.io/jazsb_v1); https://index.biohackrxiv.org/2026/08/09/jazsb.html)
-  * [W7202038771](https://openalex.org/works/W7202038771) (type `preprint`, DOI 10.37044/osf.io/jazsb_v1, 2026-08-09): "Variant representation in RDF"; locations: https://doi.org/10.37044/osf.io/jazsb_v1
-  * [W7202239209](https://openalex.org/works/W7202239209) (type `preprint`, DOI no DOI, 2026-08-08): "Variant representation in RDF"; locations: https://osf.io/jazsb
-
-* Preprint: "DBCLS BioHackathon 2026 report: Variant representation in RDF for precision medicine" (BioHackrXiv preprint su8kx, DOI [10.37044/osf.io/su8kx_v1](https://doi.org/10.37044/osf.io/su8kx_v1); https://index.biohackrxiv.org/2026/09/18/su8kx.html)
-  * [W7213547146](https://openalex.org/works/W7213547146) (type `preprint`, DOI 10.37044/osf.io/su8kx_v1, 2026-09-18): "DBCLS BioHackathon 2026 report: Variant representation in RDF for precision medicine"; locations: https://doi.org/10.37044/osf.io/su8kx_v1
-  * [W7213833917](https://openalex.org/works/W7213833917) (type `preprint`, DOI no DOI, 2026-09-18): "DBCLS BioHackathon 2026 report: Variant representation in RDF for precision medicine"; locations: https://osf.io/su8kx
-
-* Preprint: "BioHackrXiv: Creating a federated publishing platform" (BioHackrXiv preprint jh3m7, DOI [10.37044/osf.io/jh3m7_v1](https://doi.org/10.37044/osf.io/jh3m7_v1); https://index.biohackrxiv.org/2026/09/22/jh3m7.html)
-  * [W7213975534](https://openalex.org/works/W7213975534) (type `preprint`, DOI 10.37044/osf.io/jh3m7_v1, 2026-09-22): "BioHackrXiv: Creating a federated publishing platform"; locations: https://doi.org/10.37044/osf.io/jh3m7_v1
-  * [W7214266087](https://openalex.org/works/W7214266087) (type `preprint`, DOI no DOI, 2026-09-22): "BioHackrXiv: Creating a federated publishing platform"; locations: https://osf.io/jh3m7
-
-* Preprint: "ZebraSeek integrates complementary facial and clinical evidence for rare disease prioritization" (BioHackrXiv preprint kxqb7, DOI [10.37044/osf.io/kxqb7_v1](https://doi.org/10.37044/osf.io/kxqb7_v1); https://index.biohackrxiv.org/2026/10/16/kxqb7.html)
-  * [W7222539813](https://openalex.org/works/W7222539813) (type `preprint`, DOI 10.37044/osf.io/kxqb7_v1, 2026-10-16): "ZebraSeek integrates complementary facial and clinical evidence for rare disease prioritization"; locations: https://doi.org/10.37044/osf.io/kxqb7_v1
-  * [W7222907300](https://openalex.org/works/W7222907300) (type `preprint`, DOI no DOI, 2026-10-16): "ZebraSeek integrates complementary facial and clinical evidence for rare disease prioritization"; locations: https://osf.io/kxqb7
-
-* Preprint: "DBCLS BioHackathon 2026 report: Mass spectrometry data analysis workflow and visualization towards trans-omics research" (BioHackrXiv preprint 76thg, DOI [10.37044/osf.io/76thg_v1](https://doi.org/10.37044/osf.io/76thg_v1); https://index.biohackrxiv.org/2026/10/21/76thg.html)
-  * [W7223150081](https://openalex.org/works/W7223150081) (type `preprint`, DOI 10.37044/osf.io/76thg_v1, 2026-10-21): "DBCLS BioHackathon 2026 report: Mass spectrometry data analysis workflow and visualization towards trans-omics research"; locations: https://doi.org/10.37044/osf.io/76thg_v1
-  * [W7223434024](https://openalex.org/works/W7223434024) (type `preprint`, DOI no DOI, 2026-10-21): "DBCLS BioHackathon 2026 report: Mass spectrometry data analysis workflow and visualization towards trans-omics research"; locations: https://osf.io/76thg
+* Preprint: "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services" (BioHackrXiv preprint 7g24f, DOI [10.37044/osf.io/7g24f_v1](https://doi.org/10.37044/osf.io/7g24f_v1); https://index.biohackrxiv.org/2026/12/16/7g24f.html)
+  * [W7252542218](https://openalex.org/works/W7252542218) (type `preprint`, DOI 10.37044/osf.io/7g24f_v1, 2026-12-16): "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"; locations: https://doi.org/10.37044/osf.io/7g24f_v1
+  * [W7252553352](https://openalex.org/works/W7252553352) (type `preprint`, DOI 10.37044/osf.io/7g24f, 2026-12-16): "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"; locations: https://doi.org/10.37044/osf.io/7g24f, https://osf.io/7g24f
 
 ## Works with a title that differs from the preprint
 
@@ -81,7 +55,7 @@ None found.
 These works have a location in the source BioHackrXiv (OSF Preprints), but the filter `locations.source.id:S4306402587` does not return them; they were found with their DOI (`/works/doi:...`).
 
 * Preprint: "SnpReportR: A Tool for Clinical Reporting of RNAseq Expression and Variants" (BioHackrXiv preprint 5j7cm, DOI [10.37044/osf.io/5j7cm](https://doi.org/10.37044/osf.io/5j7cm); https://index.biohackrxiv.org/2021/06/29/5j7cm.html)
-  * Work: [W6922110600](https://openalex.org/works/W6922110600) (type `preprint`, DOI 10.37044/osf.io/5j7cm, 2021-06-29): "SnpReportR: A Tool for Clinical Reporting of RNAseq Expression and Variants"
+  * Work: [W6885062755](https://openalex.org/works/W6885062755) (type `preprint`, DOI 10.37044/osf.io/5j7cm, 2021-06-29): "SnpReportR: A Tool for Clinical Reporting of RNAseq Expression and Variants"
 
 ## Preprints not in OpenAlex
 
