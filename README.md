@@ -546,11 +546,16 @@ four sections:
   from the same OSF problem.
 
 The report is rewritten from scratch on every run, so edits to it are lost. After reviewing, apply
-the accepted fixes to the posts by hand or with a separate script, and run this one again to
-confirm that section A is empty. An optional argument is the minimum number of times each part of
+the accepted fixes to the posts by hand, or generate a patch for section C with
+`scripts/makeMissingSpacesPatch.py`, which inserts the spaces of all section C findings into a
+unified diff (`missing-spaces-C.patch`, apply with `git apply missing-spaces-C.patch`). It masks
+the same regions as the report, and never changes the dotted names in `DOTTED_ALLOW` (for example
+"de.NBI"). Then run the first command again to confirm that section C is empty. An optional
+argument is the minimum number of times each part of
 a split must occur in the corpus (default 2):
 
 ```shell
 make findMissingSpaces
 make findMissingSpaces ARGS=3
+make makeMissingSpacesPatch
 ```

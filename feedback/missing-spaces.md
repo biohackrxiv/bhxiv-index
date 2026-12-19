@@ -503,8 +503,6 @@ check for BioHackathonEurope-like merges only)
 - "...DGA [2], demonstrating the importance of this issue.Usually, DUAs are negotiated individually between p..." (after .) — 2025-03-11-83apv.markdown
 - "...al signing, negotiated DUAs can be rendered as PDFs.In summary, we will simplify the process of creatin..." (after .) — 2025-03-11-83apv.markdown
 - "...ike land survey data or data from breeding programs.The project is a joint activity of the Leibniz IPK ..." (after .) — 2025-03-11-83apv.markdown
-- "...resources. The project is in line with ELIXIR-DE/de.NBI's objective to improve the accessibility of res..." (after .) — 2025-03-11-83apv.markdown
-- "...chnologies or query languages like SPARQL or Cypher.Key use cases included the BrAPI project, which aim..." (after .) — 2025-03-11-m7xr6.markdown
 - "...ntifying studies involving specific plant varieties.The RDF adapter use case focused on enhancing the P..." (after .) — 2025-03-11-m7xr6.markdown
 - "...g BioChatter to assist users unfamiliar with Cypher.The Stress Knowledge Map (SKM) use case integrated ..." (after .) — 2025-03-11-m7xr6.markdown
 - "..., enhancing data interoperability and accessibility.Challenges included the need for human-readable con..." (after .) — 2025-03-11-m7xr6.markdown
@@ -523,7 +521,6 @@ check for BioHackathonEurope-like merges only)
 - "... the metadata descriptor and the payload data files.For the metadata descriptor, validation will ensure..." (after .) — 2025-12-16-zah28.markdown
 - "...es, using and extending the RO-Crate validator tool.For the payload data files, validation targets the ..." (after .) — 2025-12-16-zah28.markdown
 - "...orks, complementing the crate’s metadata validation.The overall goal is to provide a powerful, holistic..." (after .) — 2025-12-16-zah28.markdown
-- "As part of the de.NBI BioHackathon 2023, we here report about our pro..." (after .) — 2025-12-19-cy65w.markdown
 - "... are a simple, but powerful tool for these purposes.As part of the BioHackathon Europe 2025, we report ..." (after .) — 2026-01-22-2jgk4.markdown
 - "...tion of learning paths in a machine readable manner.We demonstrated content federation via the mTeSS-X ..." (after .) — 2026-01-26-un6cd.markdown
 - "...r future deduplication of records across registries.To address the lack of machine-actionable trajector..." (after .) — 2026-01-26-un6cd.markdown
@@ -534,7 +531,6 @@ check for BioHackathonEurope-like merges only)
 - "... novice users while preserving full reproducibility.Here we report on the Snakemake Hackathon 2026, con..." (after .) — 2026-04-27-h6zqj.markdown
 - "... disruption, discussing how ELIXIR tools, platforms,core data resources, and modelling environments can..." (after , or ;) — 2026-05-20-zf2qj.markdown
 - "...orm for Plant Science Research Dataduring the event.The increasing volume of data generated in plant re..." (after .) — 2026-08-27-9mj78.markdown
-- "...cient data management and sharing solutions. The de.NBI Service e!DAL-PGP (Arend et al., 2016, p. Arend..." (after .) — 2026-08-27-9mj78.markdown
 - "...f them are served from endpoints outside RDF Portal,and a sixth from a QLever engine inside it rather t..." (after , or ;) — 2026-09-20-t25ng.markdown
 - "...against the live endpoint in continuous integration.The first full comparison found drift that executio..." (after .) — 2026-09-20-t25ng.markdown
 - "...sources such as those provided by GitHub and others.We now add a new capability to host a SPARQL endpoi..." (after .) — 2026-12-01-743cj.markdown

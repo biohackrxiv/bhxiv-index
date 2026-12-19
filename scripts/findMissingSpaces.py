@@ -186,6 +186,12 @@ def strip_code(text):
     return text
 
 
+# names with an internal dot that the punctuation rules must not split
+DOTTED_ALLOW = {
+    'de.NBI',      # the German ELIXIR Node
+    'Cypher.Key',  # property key of the Neo4j query language
+}
+
 PUNCT_RULES = [
     # missing space after a comma or semicolon between letters
     (re.compile(r'[A-Za-z][;,][A-Za-z]'), 'after , or ;'),
@@ -197,10 +203,18 @@ PUNCT_RULES = [
 
 
 def find_punct_issues(text):
-    """Return (rule label, context snippet) for each punctuation hit."""
+    """Return (rule label, context snippet) for each punctuation hit.
+
+    Hits inside the dotted names of DOTTED_ALLOW are left out.
+    """
+    allowed = [m.span() for name in DOTTED_ALLOW
+               for m in re.finditer(re.escape(name), text)]
     issues = []
     for pattern, label in PUNCT_RULES:
         for match in pattern.finditer(text):
+            span = (match.start(), match.end())
+            if any(start < span[1] and span[0] < end for start, end in allowed):
+                continue
             issues.append((label, context_snippet(text, match.group(0), width=50)))
     return issues
 

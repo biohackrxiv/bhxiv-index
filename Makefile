@@ -58,4 +58,7 @@ checkAuthors:
 findMissingSpaces:
 	python3 scripts/findMissingSpaces.py $(ARGS)
 
-.PHONY: serve updateFromZenodo updateFromOSF updateOpenAlex openalexReport europepmcReport updateEuropePMC updateWikidata createQuickstatements cachePdfs extractPdfMetadata updateGit findMarkdown findFigures checkPdfFigures exportFigures setImage setDescription checkAuthors findMissingSpaces
+makeMissingSpacesPatch:
+	python3 scripts/makeMissingSpacesPatch.py $(ARGS)
+
+.PHONY: serve updateFromZenodo updateFromOSF updateOpenAlex openalexReport europepmcReport updateEuropePMC updateWikidata createQuickstatements cachePdfs extractPdfMetadata updateGit findMarkdown findFigures checkPdfFigures exportFigures setImage setDescription checkAuthors findMissingSpaces makeMissingSpacesPatch
