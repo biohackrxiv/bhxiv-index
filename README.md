@@ -11,6 +11,11 @@ preprints on OSF the logical order is:
 1. **New posts.** `make updateFromOSF ARGS="<BH_CODE> <DOI>"`.
 2. **Short description.** `make setDescription` makes the `description:` from the abstract in the
    post.
+   1. `make findMissingSpaces` writes `feedback/missing-spaces.md` with the spaces that the OSF
+      source lost in the abstract; for a new post, Sections A (merged words) and C (after
+      punctuation) are the relevant ones.
+   2. `make makeMissingSpacesPatch ARGS="--sections=A,C"` writes the fixes of Sections A and C to
+      `missing-spaces.patch`, to review and apply with `git apply missing-spaces.patch`.
 3. **PDFs and their metadata.**
    1. `make cachePdfs` downloads the PDFs.
    2. `make extractPdfMetadata` reads the event and repository links from the PDFs.
@@ -39,6 +44,8 @@ Support for preprints on Zenodo is not complete yet. For now, the logical order 
    `description:`, so `make updateGit` is not needed.
 2. **Short description.** `make setDescription` only reports a `description:` that differs from
    the abstract, as for OSF posts.
+   1. `make findMissingSpaces` and
+   2. `make makeMissingSpacesPatch ARGS="--sections=A,C"`, both as for OSF preprints.
 3. **PDFs and their metadata.**
    1. `make cachePdfs` downloads the PDF of the latest version.
    2. `make extractPdfMetadata` reads the event and repository links from the PDF.
