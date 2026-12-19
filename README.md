@@ -521,3 +521,36 @@ make setDescription
 make setDescription ARGS=--update-changed
 ```
 
+### Missing spaces in the text of a preprint
+
+The metadata that OSF returns for the abstract sometimes lost the spaces between words, and those
+merged words ended up in the `description:` and the abstract of the posts (for example "toan" for
+"to an"). `scripts/findMissingSpaces.py` finds them and writes the proposals to
+`feedback/missing-spaces.md`, a report to review by hand. It never changes the posts.
+
+A token is only proposed when it is not a dictionary word (`/usr/share/dict/american-english`, plus
+a list of domain terms and brand names in the script), but it splits into dictionary words that
+each occur at least twice as separate words in the corpus of all posts. Splitting into suffixes and
+prefixes that only look like words ("-able", "de-", "meta-", ...) is not proposed. The report has
+four sections:
+
+* **A. Merged lowercase words**: the proposed split, with the file, whether it is in the
+  `description:` or the abstract, and the surrounding text. Mostly genuine; some fixes need the
+  space moved instead of inserted ("forwork flow" is "for workflow"), and an occasional whole word
+  was lost, not only the space ("orderunderstand" is "order to understand").
+* **B1. camelCase starting lowercase**: for example "increasingFAIR" for "increasing FAIR". Mostly
+  genuine, but package and tool names (for example `mzTab`, `paRao`) are also listed.
+* **B2. camelCase starting uppercase**: mostly brand names written as one word (PubMed, LinkML);
+  only the BioHackathonEurope-like merges need a fix, and those need a local dictionary of names.
+* **C. Missing space after punctuation**: for example "event.The" and "scientists,clinicians",
+  from the same OSF problem.
+
+The report is rewritten from scratch on every run, so edits to it are lost. After reviewing, apply
+the accepted fixes to the posts by hand or with a separate script, and run this one again to
+confirm that section A is empty. An optional argument is the minimum number of times each part of
+a split must occur in the corpus (default 2):
+
+```shell
+make findMissingSpaces
+make findMissingSpaces ARGS=3
+```
