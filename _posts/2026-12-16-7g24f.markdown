@@ -1,0 +1,29 @@
+---
+layout: post
+title:  "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"
+date:   2026-12-16
+tags: BioHackEU26
+doi: 10.37044/osf.io/7g24f_v1
+authors:
+  - name: Valentin Schneider-Lunitz
+    orcid: 0000-0002-3980-3789
+  - name: Pavel Nikonorov
+    orcid: 0000-0002-8471-2069
+  - name: Manabu Ishii
+    orcid: 0000-0002-5843-4712
+  - name: Francois Ancien
+    orcid: 0000-0002-0895-1746
+  - name: Abetare Shabani
+    orcid: 0000-0001-9476-9942
+  - name: Sveinung Gundersen
+    orcid: 0000-0001-9888-7954
+  - name: Jan Pavlíček
+    orcid: 0009-0006-5076-8087
+  - name: Sven Twardziok
+    orcid: 0000-0002-0326-5704
+  - name: Alexander Kanitz
+    orcid: 0000-0002-3468-0652
+---
+
+The ELIXIR On-Cloud TES network provides a GA4GH Task Execution Service (TES) environment for federated task execution across ELIXIR Nodes. Project 27 of BioHackathonEurope 2026 set out to use this network as an execution layer for research services, by deploying interactive life-science services through TES requests, similar to the services of the BioHackCloud. The minimal deliverable was a complete execution path: user request, task dispatch through the proTES gateway, execution on a federated Node, and interactive result delivery. We present a blueprint in which a TES task opens an outbound HTTPS tunnel toan external hub through which users reach the service. With it, JupyterLab, RStudio Serverand the OHDSI Atlas stack ran on a TESK test deployment, and a prototype Tool Portalstarts JupyterLab and RStudio after sign-in with Life Science Login. The services are described in the ELIXIR On-Cloud documentation. Supporting work covered releases of the network services, identity propagation by OAuth 2.0 token exchange, the GA4GH SDK, a schema forwork flow inputs and outputs, an Omnipy engine for TES, and federated learning with NVIDIA FLARE. The project adds a user-facing use case to the TES ecosystem and shows that TES deployments need an agreed contract for long-running tasks that serve users.
+
