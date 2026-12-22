@@ -1,0 +1,134 @@
+---
+layout: post
+title:  "The Inaugural Nordic Biomedical Federated Learning Hackathon"
+date:   2026-12-21
+tags: NordicBiobankHackathon
+doi: 10.37044/osf.io/ahmxr_v1
+authors:
+- name: Ahmet Akkoç
+  orcid: 0000-0001-5096-6282
+- name: Vitalii Babenko
+  orcid: 0000-0002-8433-3878
+- name: Pedro Gabriel Campana
+  orcid: 0009-0000-2746-9886
+- name: Maya Elizabeth Curry
+  orcid: 0009-0005-0558-5911
+- name: Thomas Hansen, MSc, PhD
+  orcid: 0000-0002-0563-7233
+- name: Aditya Khadkikar
+  orcid: 0009-0002-6433-4731
+- name: Sebastian Krog
+  orcid: 0000-0003-0023-8011
+- name: Mauricio Moldes Quaresma
+  orcid: 0000-0001-5455-7769
+- name: Enerson Poon
+  orcid: 0009-0006-3228-2948
+- name: Marlene Rietz
+  orcid: 0000-0002-6422-6215
+- name: Louie Rino Rogalla
+  orcid: 0009-0003-1346-7144
+- name: Vaibhav Bahel
+  orcid: 0000-0002-2572-8327
+- name: Alvaro Martinez Barrio
+  orcid: 0000-0001-5064-2093
+- name: Oumaima Boussouis
+  orcid: 0009-0005-6498-3805
+- name: Cecilie Boysen
+- name: Nolan Bruyat
+  orcid: 0009-0004-5972-5839
+- name: Alejandra Caballero
+  orcid: 0009-0003-0624-1454
+- name: Ioannis Christofilogiannis
+  orcid: 0009-0008-5906-0776
+- name: Marta Menta Czinkoczky
+  orcid: 0009-0001-4629-7415
+- name: Nawar Dalila, MSc, PhD
+  orcid: 0000-0001-6931-5287
+- name: Elise Delzant
+  orcid: 0009-0001-8700-1684
+- name: Friederike Dündar
+  orcid: 0000-0002-2301-112X
+- name: Anita Egebor
+- name: Udogwu Emiri
+  orcid: 0009-0009-1400-9333
+- name: Omur Fatmanur Erzurumluoglu
+  orcid: 0000-0002-3445-6546
+- name: Kalle Jan Gustav Falk
+  orcid: 0009-0007-5755-568X
+- name: Juan L. Rodriguez Flores
+  orcid: 0000-0002-0394-8062
+- name: Henrik Formoe
+  orcid: 0009-0000-0909-5139
+- name: Aryaman Gajrani
+  orcid: 0009-0009-3962-0016
+- name: Kevin Garwood
+- name: Victor Enrique Goitea
+- name: Espen Hagen
+  orcid: 0000-0002-1321-5970
+- name: Arvid Harder
+- name: Chris Hart
+- name: Lukas Heumos
+  orcid: 0000-0002-8937-3457
+- name: Morteza Homayounfar
+  orcid: 0009-0009-6270-8374
+- name: Rajarshi Mondal
+- name: Aditya Kumar Karna
+  orcid: 0009-0000-0365-5748
+- name: Rabindra Khadka
+  orcid: 0000-0003-3676-6131
+- name: Muhammad Haris Khan
+  orcid: 0009-0005-1112-0280
+- name: Maria Koromina
+  orcid: 0000-0001-8843-082X
+- name: Charles Lagor
+- name: Yan Li
+  orcid: 0009-0004-6076-1570
+- name: Allan Lind-Thomsen
+- name: Markus Marandi
+  orcid: 0009-0008-7866-6810
+- name: Mina P. Muas
+  orcid: 0000-0002-0250-1429
+- name: Mia-Louise Nielsen
+  orcid: 0000-0002-1562-8568
+- name: Shambhavi Pandey
+  orcid: 0009-0008-3103-332X
+- name: Mohit B. Panwar
+  orcid: 0009-0002-8866-8170
+- name: Pravesh Parekh
+  orcid: 0000-0002-1930-1167
+- name: Zillur Rahman
+  orcid: 0000-0002-7770-9830
+- name: Henrique Romão
+  orcid: 0009-0002-1783-424X
+- name: Moh Sallam
+  orcid: 0000-0002-4485-7626
+- name: Gaurang Sharma
+  orcid: 0000-0003-0563-1736
+- name: Maximilian Silchmüller
+  orcid: 0009-0008-1643-3050
+- name: Elakiya Sivakumar
+  orcid: 0009-0001-7641-0992
+- name: Shreya Srivastava
+  orcid: 0000-0002-5054-0879
+- name: Kumar Koushik Telaprolu
+  orcid: 0009-0006-5026-5201
+- name: Martin Thomsen
+  orcid: 0000-0002-7666-4693
+- name: Nikola Tom
+- name: Davor Vukadin
+  orcid: 0000-0003-3309-6718
+- name: Ryan Kele Waples
+  orcid: 0000-0003-0526-6425
+- name: Melissa M.L. Wong
+- name: Xiaoping Wu
+  orcid: 0000-0002-7844-1397
+- name: Ziyue Xu
+  orcid: 0000-0002-5728-6869
+- name: Yan Zhou
+  orcid: 0000-0001-5094-4809
+- name: Ben Busby
+---
+
+In September 2026, the Nordic Biobank × NVIDIA Federated Learning Hackathon convened 86 researchers from at least 16 countries to explore federated learning (FL)
+for biobank and health data. Because privacy and governance rules often restrict sharing individual-level data across institutions and borders, FL enables collaborative
+analysis by sharing only model parameters or aggregated results.
