@@ -127,6 +127,9 @@ authors:
 - name: Yan Zhou
   orcid: 0000-0001-5094-4809
 - name: Ben Busby
+description: "In September 2026, the Nordic Biobank × NVIDIA Federated Learning Hackathon convened 86 researchers from at least 16 countries to explore federated learning…"
+git: https://github.com/collaborativebioinformatics/Nordic_federation_hackathon_2026
+image: /assets/images/figures/ahmxr_v1/fig14.png
 ---
 
 In September 2026, the Nordic Biobank × NVIDIA Federated Learning Hackathon convened 86 researchers from at least 16 countries to explore federated learning (FL)

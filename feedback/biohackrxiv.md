@@ -1,6 +1,6 @@
 # Author metadata of BioHackrXiv preprints: possible problems
 
-Generated on 2026-12-19 by `make checkAuthors` in the [BioHackrXiv index](https://index.biohackrxiv.org), for the BioHackrXiv team. For each of the 180 preprints in the index, the authors on the page of the preprint in the index are compared with the first page of the PDF of its latest version, and, for 112 preprints, with the `authors:` in the YAML header of its Markdown source (paper.md). Names are compared without case, accents and punctuation. In the name differences, what is only in the index (or the PDF, compared with the Markdown) is shown as <del class="name-diff">removed</del>, and what the PDF (or the Markdown) has instead as <ins class="name-diff">added</ins>.
+Generated on 2026-12-22 by `make checkAuthors` in the [BioHackrXiv index](https://index.biohackrxiv.org), for the BioHackrXiv team. For each of the 181 preprints in the index, the authors on the page of the preprint in the index are compared with the first page of the PDF of its latest version, and, for 112 preprints, with the `authors:` in the YAML header of its Markdown source (paper.md). Names are compared without case, accents and punctuation. In the name differences, what is only in the index (or the PDF, compared with the Markdown) is shown as <del class="name-diff">removed</del>, and what the PDF (or the Markdown) has instead as <ins class="name-diff">added</ins>.
 
 ## ORCIDs that are not valid
 
@@ -155,8 +155,8 @@ Some of these are the same person with a very different spelling of the name.
   * only in the PDF: Pere Moles-Ser
 * [Evaluating and Securing AI Workflows for Sensitive Data](https://index.biohackrxiv.org/2026/12/07/z38p5.html) (z38p5_v1)
   * only in the PDF: Yasin Miran
-* [BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism](https://index.biohackrxiv.org/2026/12/08/4nya5.html) (4nya5_v1)
-  * not in the PDF: Elena Del Pup
+* [The Inaugural Nordic Biomedical Federated Learning Hackathon](https://index.biohackrxiv.org/2026/12/21/ahmxr.html) (ahmxr_v1)
+  * only in the PDF: Ahmet Akkoç; Vitalii Babenko; Pedro Gabriel Campana; Maya Elizabeth Curry; Thomas Hansen; MSc; PhD; Aditya Khadkikar; Sebastian Krog; Mauricio Moldes Quaresma; Enerson Poon; Marlene Rietz; Louie Rino Rogalla; Vaibhav Bahel; Alvaro Martinez Barrio; Oumaima Boussouis; Cecilie Boysen; Nolan Bruyat; Alejandra Caballero; Ioannis Christofilogiannis; Marta Menta Czinkoczky; Nawar Dalila; MSc; PhD; Elise Delzant; Friederike Dündar; Anita Egebor; Udogwu Emiri; Omur Fatmanur Erzurumluoglu; Kalle Jan Gustav Falk; Juan L. Rodriguez Flores; Henrik Formoe; Aryaman Gajrani; Kevin Garwood; Victor Enrique Goitea; Espen Hagen; Arvid Harder; Chris Hart; Lukas Heumos; Morteza Homayounfar; Rajarshi Mondal; Aditya Kumar Karna; Rabindra Khadka; Muhammad Haris Khan; Maria Koromina; Charles Lagor; Yan Li; Allan Lind-Thomsen; Markus Marandi; Mina P. Muas; Mia-Louise Nielsen; Shambhavi Pandey; Mohit B. Panwar; Pravesh Parekh; Zillur Rahman; Henrique Romão; Moh Sallam; Gaurang Sharma; Maximilian Silchmüller; Elakiya Sivakumar; Shreya Srivastava; Kumar Koushik Telaprolu; Martin Thomsen; Nikola Tom; Davor Vukadin; Ryan Kele Waples; Melissa M.L. Wong; Xiaoping Wu; Ziyue Xu; Yan Zhou; Ben Busby
 
 ## Names that differ
 
