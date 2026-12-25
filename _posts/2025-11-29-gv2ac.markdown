@@ -21,7 +21,7 @@ authors:
   - name: Phil Reed
     orcid: 0000-0002-4479-715X
     affiliation: 4
-  - name: Jerven Bollman
+  - name: Jerven Bolleman
     orcid: 0000-0002-7449-1266
     affiliation: 2
   - name: Finn Bacall
