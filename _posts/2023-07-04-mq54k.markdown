@@ -8,18 +8,36 @@ wikidata: Q120669334
 authors:
   - name: Kiyoko Flora Aoki-Kinoshita
     orcid: 0000-0002-6662-8015
+    affiliation: 1
   - name: Evan Bolton
     orcid: 0000-0002-5959-6190
+    affiliation: 2
   - name: Issaku Yamada
     orcid: 0000-0001-9504-189X
+    affiliation: 3
   - name: Akihiro Fujita
     orcid: 0000-0003-3748-7791
+    affiliation: 1
   - name: Masaaki Matsubara
     orcid: 0000-0001-6809-1568
+    affiliation: 3
   - name: Jerven Bolleman
     orcid: 0000-0002-7449-1266
+    affiliation: 4
   - name: Yasunori Yamamoto
     orcid: 0000-0002-6943-6887
+    affiliation: 5
+affiliations:
+  - index: 1
+    name: "Soka University"
+  - index: 2
+    name: "National Center for Biotechnolog Information (NCBI), PubChem"
+  - index: 3
+    name: "The Noguchi Institute"
+  - index: 4
+    name: "SIB Swiss Institute of Bioinformatics"
+  - index: 5
+    name: "Database Center for Life Science"
 europepmc: PPR686555
 openalex: W4383069427
 git: https://github.com/biohackathon-japan/bh23-glyco

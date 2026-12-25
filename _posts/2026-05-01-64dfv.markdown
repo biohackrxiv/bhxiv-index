@@ -7,36 +7,91 @@ doi: 10.37044/osf.io/64dfv_v1
 authors:
   - name: Christian Bonatto Minella
     orcid: 0000-0001-7696-7662
+    affiliation: 1
   - name: Meike Bünger
     orcid: 0009-0002-7664-0058
+    affiliation: 2
   - name: Robin Durník
     orcid: 0000-0002-4301-6761
+    affiliation: 3
   - name: Thomas Exner
     orcid: 0000-0002-1849-5246
+    affiliation: 4
   - name: Alessio Gamba
     orcid: 0000-0002-9031-7508
+    affiliation: 5
   - name: Jente Houweling
     orcid: 0009-0005-3680-0645
+    affiliation: 6, 7
   - name: Vassilios Ioannidis
     orcid: 0000-0002-4209-2578
+    affiliation: 7
   - name: Danyel Jennen
     orcid: 0000-0002-8618-2487
+    affiliation: 8
   - name: Luis Antonio Rico Guerrero
     orcid: 0000-0001-9845-3048
+    affiliation: 3
   - name: Iseult Lynch
     orcid: 0000-0003-4250-4584
+    affiliation: 10
   - name: Uko Maran
     orcid: 0000-0003-2506-0934
+    affiliation: 11
   - name: Kryštof Komanec
     orcid: 0000-0003-3856-1682
+    affiliation: 9
   - name: Rob Stierum
     orcid: 0000-0002-4409-1974
+    affiliation: 12
   - name: Marvin Martens
     orcid: 0000-0003-2230-0840
+    affiliation: 7
   - name: Sara Morsy
     orcid: 0000-0002-2477-1139
+    affiliation: 13
   - name: Egon Willighagen
     orcid: 0000-0001-7542-0286
+    affiliation: 7
+affiliations:
+  - index: 1
+    name: "FIZ Karlsruhe – Leibniz Institute for Information Infrastructure, Eggenstein-Leopoldshafen, DE"
+    ror: "0387prb75"
+  - index: 2
+    name: "Stichting Health-RI, Utrecht, NL"
+    ror: "02xcmp898"
+  - index: 3
+    name: "RECETOX, Faculty of Science, Masaryk University, Brno, CZ"
+    ror: "032hzqh22"
+  - index: 4
+    name: "Seven Past Nine GmbH, Schopfheim, DE"
+    ror: "023dg6y22"
+  - index: 5
+    name: "Liverpool John Moores University"
+  - index: 6
+    name: "RIVM, Bilthoven, Netherlands, NL"
+    ror: "01cesdt21"
+  - index: 7
+    name: "SIB Swiss Institute of Bioinformatics, Vital-IT, Lausanne, CH"
+    ror: "002n09z45"
+  - index: 8
+    name: "Dept of Translational Genomics, Maastricht University, Maastricht, NL"
+    ror: "02jz4aj89"
+  - index: 9
+    name: "Faculty of Information Technology, Czech Technical University in Prague, Praha, CZ"
+    ror: "03kqpb082"
+  - index: 10
+    name: "University of Birmingham, Birmingham, UK"
+    ror: "03angcq70"
+  - index: 11
+    name: "Institute of Chemistry, University of Tartu, Tartu, ET"
+    ror: "03z77qz90"
+  - index: 12
+    name: "The Netherlands Organisation for Applied Scientific Research (TNO), Utrecht, NL"
+    ror: "03angcq70"
+  - index: 13
+    name: "Faculty of Life Sciences, University of Bradford, Bradford, UK"
+    ror: "03angcq70"
 wikidata: Q139669483
 europepmc: PPR1185449
 git: https://github.com/TGX-UM/INTOXICOM_Workshop_2

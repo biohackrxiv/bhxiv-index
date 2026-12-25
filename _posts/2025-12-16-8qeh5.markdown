@@ -7,23 +7,46 @@ doi: 10.37044/osf.io/8qeh5_v1
 authors:
   - name: Jose Emilio Labra-Gayo
     orcid: 0000-0001-8907-5348
+    affiliation: 1
   - name: Yasunori Yamamoto
     orcid: 0000-0002-6943-6887
+    affiliation: 2
   - name: Akira R. Kinjo
     orcid: 0000-0002-4006-8208
+    affiliation: 5
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 3
   - name: Javier Millán Acosta
     orcid: 0000-0002-4166-7093
+    affiliation: 4
   - name: Shuichi Kawashima
     orcid: 0000-0001-7883-3756
+    affiliation: 2
   - name: Yoko Okabeppu
+    affiliation: 6
   - name: Julia Koblitz
     orcid: 0000-0002-7260-2129
+    affiliation: 3
   - name: Samuel Bustamante Larriet
     orcid: 0009-0005-8631-2682
+    affiliation: 1
   - name: Daniel Fernández-Álvarez
     orcid: 0000-0002-8666-7660
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "University of Oviedo, Spain"
+  - index: 2
+    name: "Database Center for Life Science, Joint Support-Center for Data Science Research, Research Organization of Information and Systems"
+  - index: 3
+    name: "Amsterdam University Medical Center"
+  - index: 4
+    name: "Maastricht University"
+  - index: 5
+    name: "Anima Machina G.K."
+  - index: 6
+    name: "OKBP inc."
 wikidata: Q137438800
 europepmc: PPR1134876
 openalex: W7115564966

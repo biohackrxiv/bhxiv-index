@@ -8,14 +8,30 @@ wikidata: Q120669123
 authors:
   - name: Alexander Pico
     orcid: 0000-0001-5706-2163
+    affiliation: 1
   - name: Hiromasa Ono
     orcid: 0000-0001-8675-963X
+    affiliation: 2
   - name: Ryo Nozu
     orcid: 0000-0002-1099-3152
+    affiliation: 3
   - name: Naoya Oec
     orcid: 0000-0002-7491-4994
+    affiliation: 4
   - name: Hidemasa Bono
     orcid: 0000-0003-4413-0651
+    affiliation: 5
+affiliations:
+  - index: 1
+    name: "Institute of Data Science and Biotechnology, Gladstone Institutes, UCSF, San Francisco, CA, USA"
+  - index: 2
+    name: "Database Center for Life Science, Joint Support-Center for Data Science Research, Research Organization of Information and Systems, kashiwa, Japan"
+  - index: 3
+    name: "Guraduate School of Integrated Science for Life, Hiroshima University, Higashi-Hiroshima, Japan"
+  - index: 4
+    name: "Dogrun. Inc, Shizuoka, Japan"
+  - index: 5
+    name: "Genome Editing Innovation Center, Hiroshima University, Higashi-Hiroshima, Japan"
 europepmc: PPR690659
 openalex: W4384039144
 git: https://github.com/biohackathon-japan/bh23-WikiPathways

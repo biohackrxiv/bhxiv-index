@@ -8,13 +8,35 @@ wikidata: Q125470384
 authors:
   - name: Claire Rioualen
     orcid: 0000-0002-7684-8679
+    affiliation: 1
   - name: Finn Bacall
+    affiliation: 2
   - name: Cristina Furlan
+    affiliation: 3
   - name: Matúš Kalaš
     orcid: 0000-0002-1509-4981
+    affiliation: 4
   - name: Brane Leskosek
+    affiliation: 5
   - name: Hervé Ménager
+    affiliation: 1, 6
   - name: Barbara Szomolay
+    affiliation: 7
+affiliations:
+  - index: 1
+    name: "Institut Français de Bioinformatique, CNRS UAR 3601, Évry, France"
+  - index: 2
+    name: "University of Manchester, United Kingdom"
+  - index: 3
+    name: "Laboratory of Systems and Synthetic Biology, Wageningen University and Research, Wageningen, Netherlands"
+  - index: 4
+    name: "ELIXIR Norway, and Department of Informatics, University of Bergen, Norway"
+  - index: 5
+    name: "University of Ljubljana, Faculty of Medicine, IBMI, Centre ELIXIR-SI, Slovenia"
+  - index: 6
+    name: "Institut Pasteur, Université Paris Cité, Bioinformatics and Biostatistics Hub, 75015, Paris, France"
+  - index: 7
+    name: "Division of Infection and Immunity & Systems Immunity Research Institute, Cardiff University School of Medicine, United Kingdom"
 europepmc: PPR834478
 openalex: W4394580966
 git: https://github.com/rioualen/BioHackEU23_preprint

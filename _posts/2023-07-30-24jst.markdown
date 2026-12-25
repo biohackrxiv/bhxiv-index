@@ -8,20 +8,41 @@ wikidata: Q123235524
 authors:
   - name: Ignacio Eguinoa
     orcid: 0000-0002-6190-122X
+    affiliation: 1
   - name: Marek Suchánek
     orcid: 0000-0001-7525-9218
+    affiliation: 2
   - name: Vojtěch Knaisl
     orcid: 0000-0003-0103-8468
+    affiliation: 2
   - name: Jan Slifka
     orcid: 0000-0002-4941-0575
+    affiliation: 2
   - name: Paul De Geest
     orcid: 0000-0002-8940-4946
+    affiliation: 1
   - name: David López
+    affiliation: 7
   - name: Bjorn Gruning
     orcid: 0000-0002-3079-6586
+    affiliation: 6
   - name: Simone Leo
   - name: Stian Soiland-Reyes
     orcid: 0000-0001-9842-9718
+    affiliation: 3, 4
+affiliations:
+  - index: 1
+    name: "VIB-UGent Center for Plant Systems Biology, BE"
+  - index: 2
+    name: "Czech Technical University in Prague, Prague, CZ"
+  - index: 3
+    name: "Department of Computer Science, The University of Manchester, Manchester, UK"
+  - index: 4
+    name: "Informatics Institute, University of Amsterdam, Amsterdam, NL"
+  - index: 6
+    name: "Albert-Ludwigs-Universität Freiburg, Galaxy Freiburg Team, Freiburg, DE"
+  - index: 7
+    name: "Department of Computer Science, University of Freiburg, Freiburg, DE"
 europepmc: PPR699684
 openalex: W4385386731
 git: https://github.com/ResearchObject/bh2022-ro-crate-galaxy-dsw

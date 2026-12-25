@@ -8,20 +8,43 @@ wikidata: Q124366691
 authors:
   - name: Stian Soiland-Reyes
     orcid: 0000-0001-9842-9718
+    affiliation: 1, 2
   - name: Leyla Jael Castro
     orcid: 0000-0003-3986-0510
+    affiliation: 3
   - name: Rohitha Ravinder
     orcid: 0009-0004-4484-6283
+    affiliation: 3
   - name: Claus Weiland
     orcid: 0000-0003-0351-6523
+    affiliation: 4
   - name: Jonas Grieb
     orcid: 0000-0002-8876-1722
+    affiliation: 4
   - name: Alexander Rogers
     orcid: 0000-0002-4283-6135
+    affiliation: 6
   - name: Christophe Blanchi
     orcid: 0000-0003-2277-5176
+    affiliation: 9
   - name: Herbert Van de Sompel
     orcid: 0000-0002-0715-6126
+    affiliation: 10
+affiliations:
+  - index: 1
+    name: "Department of Computer Science, The University of Manchester, Manchester, UK"
+  - index: 2
+    name: "Informatics Institute, University of Amsterdam, Amsterdam, NL"
+  - index: 3
+    name: "ZB MED Information Centre for life sciences, Cologne, DE"
+  - index: 4
+    name: "Senckenberg – Leibniz Institution for Biodiversity and Earth System Research, Frankfurt/M, DE"
+  - index: 6
+    name: "EMBL-EBI, Hinxton, UK"
+  - index: 9
+    name: "DONA foundation, Geneva, CH"
+  - index: 10
+    name: "DANS, The Hague, NL"
 europepmc: PPR785687
 openalex: W4390699475
 git: https://github.com/ResearchObject/bh2023-enabling-fair-digital-objects

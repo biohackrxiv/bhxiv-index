@@ -7,42 +7,103 @@ doi: 10.37044/osf.io/s6bph_v2
 authors:
   - name: Artur Manukyan
     orcid: 0000-0002-0441-9517
+    affiliation: 1
   - name: Luca Marconato
     orcid: 0000-0003-3198-1326
+    affiliation: 2, 3
   - name: Chris Barnes
     orcid: 0000-0002-1296-7310
+    affiliation: 5
   - name: Marvin Albert
     orcid: 0000-0003-2536-2545
+    affiliation: 4
   - name: Selman Özleyen
     orcid: 0009-0009-2596-7588
+    affiliation: 8
   - name: Francesca Drummer
+    affiliation: 8
   - name: Wouter-Michiel Vierdag
     orcid: 0000-0003-1666-5421
+    affiliation: 3
   - name: Luke Zappia
     orcid: 0000-0001-7744-8565
+    affiliation: 21
   - name: Hugo Gruson
     orcid: 0000-0002-4094-1476
+    affiliation: 3
   - name: Marco Varrone
+    affiliation: 20
   - name: Max Hess
+    affiliation: 9
   - name: Eric Moerth
     orcid: 0000-0003-1625-0146
+    affiliation: 15
   - name: Oliver Stegle
     orcid: 0000-0002-8818-7193
+    affiliation: 2, 3
   - name: Altuna Akalin
     orcid: 0000-0002-0468-0117
+    affiliation: 1
   - name: Yimin Zheng
+    affiliation: 16
   - name: HU TaoBo
     orcid: 0000-0001-5124-7167
+    affiliation: 10
   - name: Silvia Maria Macri
+    affiliation: 13, 14
   - name: Ahmet Sarıgün
     orcid: 0009-0003-2715-5344
+    affiliation: 1
   - name: Alexander Blume
+    affiliation: 1
   - name: Aaron Kollotzek
+    affiliation: 1
   - name: Helena Crowell
     orcid: 0000-0002-4801-1767
+    affiliation: 7
   - name: Lorenzo Cerrone
+    affiliation: 6
   - name: Sonja Stockhaus
+    affiliation: 19
   - name: Samir Moustafa
+    affiliation: 16, 17
+affiliations:
+  - index: 1
+    name: "Max Delbrück Center for Molecular Medicine, Berlin Institute for Molecular Systems Biology (MDC-BIMSB)"
+  - index: 2
+    name: "Computational Genomics and System Genetics, German Cancer Research Center (DKFZ), Heidelberg, Germany"
+  - index: 3
+    name: "Genome Biology Unit, European Molecular Biology Laboratory, Heidelberg, Germany"
+  - index: 4
+    name: "D-BSSE, ETH Zurich, Basel, Switzerland"
+  - index: 5
+    name: "German BioImaging - Gesellschaft für Mikroskopie und Bildanalyse e.V., Germany"
+  - index: 6
+    name: "BioVisionCenter, University of Zurich, Zurich, Switzerland"
+  - index: 7
+    name: "Centro Nacional de Análisis Genómico (CNAG), Barcelona, Spain"
+  - index: 8
+    name: "Institute of Computational Biology, Helmholtz Center Munich, Germany"
+  - index: 9
+    name: "Friedrich Miescher Institute for Biomedical Research, Basel, Switzerland"
+  - index: 10
+    name: "Science for Life Laboratory, Department of Biochemistry and Biophysics, Stockholm University, Stockholm, Sweden"
+  - index: 13
+    name: "Italian Institute of Technology"
+  - index: 14
+    name: "University of Bologna"
+  - index: 15
+    name: "HIDIVE Lab, Department of Biomedical Informatics, Harvard Medical School (HMS)"
+  - index: 16
+    name: "CeMM Research Center for Molecular Medicine of the Austrian Academy of Sciences"
+  - index: 17
+    name: "Faculty of Computer Science, University of Vienna"
+  - index: 19
+    name: "Computational Mass Spectrometry, TUM School of Life Sciences, Technical University of Munich"
+  - index: 20
+    name: "Department of Computational Biology, University of Lausanne, Lausanne, Switzerland"
+  - index: 21
+    name: "Data Intuitive BV, Belgium"
 europepmc: PPR1264462
 openalex: W7163805504
 git: https://github.com/scverse/2026_04_hackathon_padua/tree/main/BioHackArxiv

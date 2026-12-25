@@ -7,26 +7,62 @@ doi: 10.37044/osf.io/un6cd_v1
 authors:
   - name: Phil Reed
     orcid: 0000-0002-4479-715X
+    affiliation: 1
   - name: Nick Juty
     orcid: 0000-0002-2036-8350
+    affiliation: 1
   - name: Petra Steiner
     orcid: 0000-0001-8997-2620
+    affiliation: 2
   - name: Leyla Jael Castro
     orcid: 0000-0003-3986-0510
+    affiliation: 3
   - name: Charles Tapley Hoyt
     orcid: 0000-0003-4423-4370
+    affiliation: 4
   - name: Oliver Knodel
     orcid: 0000-0001-8174-7795
+    affiliation: 5
   - name: Martin Voigt
     orcid: 0000-0001-5556-838X
+    affiliation: 5
   - name: Roman Baum
     orcid: 0000-0001-5246-9351
+    affiliation: 6
   - name: Dilfuza Djamalova
     orcid: 0009-0004-7782-2894
+    affiliation: 7
   - name: Jacobo Miranda
     orcid: 0009-0005-0673-021X
+    affiliation: 8
   - name: Alban Gaignard
     orcid: 0000-0002-3597-8557
+    affiliation: 8
+affiliations:
+  - index: 1
+    name: "The University of Manchester"
+    ror: "027m9bs27"
+  - index: 2
+    name: "Technical University of Darmstadt"
+    ror: "05n911h24"
+  - index: 3
+    name: "ZB MED"
+    ror: "0259fwx54"
+  - index: 4
+    name: "RWTH Aachen University"
+    ror: "04xfq0f34"
+  - index: 5
+    name: "Helmholtz-Zentrum Dresden-Rossendorf"
+    ror: "01zy2cs03"
+  - index: 6
+    name: "University of Bonn"
+    ror: "041nas322"
+  - index: 7
+    name: "Forschungszentrum Jülich"
+    ror: "02nv7yv05"
+  - index: 8
+    name: "European Molecular Biology Laboratory"
+    ror: "03mstc592"
 europepmc: PPR1147340
 wikidata: Q137969694
 openalex: W7125701914

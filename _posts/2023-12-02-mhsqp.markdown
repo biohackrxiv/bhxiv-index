@@ -8,18 +8,36 @@ wikidata: Q123631001
 authors:
   - name: Yojana Gadiya
     orcid: 0000-0002-7683-0452
+    affiliation: 1
   - name: Ammar Ammar
     orcid: 0000-0002-8399-8990
+    affiliation: 2
   - name: Egon Willighagen
     orcid: 0000-0001-7542-0286
+    affiliation: 2
   - name: Dominik Martinat
     orcid: 0000-0001-6611-7883
+    affiliation: 3
   - name: Ana Claudia Sima
     orcid: 0000-0003-3213-4495
+    affiliation: 4
   - name: Hasan Balci
     orcid: 0000-0001-8319-7758
+    affiliation: 5
   - name: Tooba Abbassi-Daloii
     orcid: 0000-0002-4904-3269
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Fraunhofer Institute for Translational Medicine and Pharmacology, Germany"
+  - index: 2
+    name: "Dept of Bioinformatics - BiGCaT, NUTRIM, FHML, Maastricht University"
+  - index: 3
+    name: "Dept of Physical Chemistry, Faculty of Science, Palacky University Olomouc, CZ"
+  - index: 4
+    name: "SIB Swiss Institute of Bioinformatics"
+  - index: 5
+    name: "Maastricht Centre for Systems Biology (MaCSBio), Maastricht University, The Netherlands"
 europepmc: PPR767904
 openalex: W4389272870
 git: https://github.com/BioDataFuse/biohackarvix-2023

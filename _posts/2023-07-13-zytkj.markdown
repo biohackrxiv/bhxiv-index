@@ -7,8 +7,18 @@ doi: 10.37044/osf.io/zytkj
 authors:
   - name: Kazuki Nakamae
     orcid: 0000-0002-4469-664X
+    affiliation: 1
   - name: Taro Kakuzaki
+    affiliation: 2
   - name: Kentaro Yamamoto
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "Genome Editing Innovation Center, Hiroshima University, Japan"
+  - index: 2
+    name: "Independent researcher"
+  - index: 3
+    name: "Genome Analytics Japan Inc., Japan"
 europepmc: PPR691411
 openalex: W4384204773
 git: https://github.com/biohackathon-japan/bh23-BE-MachineLearning

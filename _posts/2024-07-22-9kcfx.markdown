@@ -7,8 +7,13 @@ doi: 10.37044/osf.io/9kcfx
 authors:
   - name: Quentin John Groom
     orcid: 0000-0002-0596-5376
+    affiliation: 1
   - name: Maarten Trekels
     orcid: 0000-0001-8282-8765
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "Meise Botanic Garden, Nieuwelaan 38, 1860 Meise, Belgium"
 europepmc: PPR885246
 openalex: W4400883626
 git: https://github.com/qgroom/proj12_bcubed_hack

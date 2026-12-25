@@ -7,20 +7,47 @@ doi: 10.37044/osf.io/e5g6s_v1
 authors:
   - name: Toyofumi Fujiwara
     orcid: 0000-0002-0170-9172
+    affiliation: 1
   - name: George Devasia
+    affiliation: 2
   - name: Rutharra Ghayadthri Manisekaran
     orcid: 0009-0008-6310-9974
+    affiliation: 3
   - name: Vasanthan Jayakumar
     orcid: 0000-0002-6067-4184
+    affiliation: 4
   - name: Yosuke Kawai
     orcid: 0000-0003-0666-1224
+    affiliation: 1
   - name: Shuichi Kawashima
     orcid: 0000-0001-7883-3756
+    affiliation: 1
   - name: Yuko Kitano
+    affiliation: 5
   - name: Francis A. Tablizo
     orcid: 0009-0007-1392-3671
+    affiliation: 6
   - name: Shoichiro Takahashi
+    affiliation: 7
   - name: Piyakrit Wongboonchai
+    affiliation: 8
+affiliations:
+  - index: 1
+    name: "National Institute of Genetics, Japan"
+  - index: 2
+    name: "NTU Lee Kong Chian School of Medicine, Singapore"
+  - index: 3
+    name: "National Cancer Centre Singapore"
+  - index: 4
+    name: "School of Frontier Engineering, Kitasato University, Sagamihara, Japan"
+  - index: 5
+    name: "BITS.Co.,Ltd."
+  - index: 6
+    name: "Philippine Genome Center, University of the Philippines"
+  - index: 7
+    name: "Trinet Corporation, Japan"
+  - index: 8
+    name: "Genomic Medicine Centre, Department of Medical Sciences, Ministry of Public Health Thailand"
 europepmc: PPR1312527
 openalex: W7208754323
 git: https://github.com/PubCaseFinder/medhackasia2026-pan-asian-variant-review-network

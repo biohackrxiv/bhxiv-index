@@ -7,16 +7,33 @@ doi: 10.37044/osf.io/rtgk9
 authors:
   - name: Fotis E. Psomopoulos
     orcid: 0000-0002-0222-4273
+    affiliation: 1
   - name: Konstantinos A. Kyritsis
     orcid: 0000-0001-8035-341X
+    affiliation: 1
   - name: Ivan Topolsky
     orcid: 0000-0002-7561-0810
+    affiliation: 2
   - name: Bérénice Batut
     orcid: 0000-0001-9852-1987
+    affiliation: 3
   - name: Amy Heather Fitzpatrick
     orcid: 0000-0002-1883-0489
+    affiliation: 4
   - name: Gabriele Leoni
     orcid: 0000-0002-4899-5284
+    affiliation: 5
+affiliations:
+  - index: 1
+    name: "Institute of Applied Biosciences, Centre for Research and Technology Hellas, Thessaloniki, Greece"
+  - index: 2
+    name: "Computational Biology Group, SIB Swiss Institute of Bioinformatics, Basel,Switzerland"
+  - index: 3
+    name: "University of Freiburg, Germany"
+  - index: 4
+    name: "University College Dublin"
+  - index: 5
+    name: "European Commission, Joint Research Centre (JRC), Ispra, Italy"
 europepmc: PPR753125
 openalex: W4388303057
 git: https://github.com/fpsom/BH2022-Wastewater-Report

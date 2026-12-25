@@ -8,44 +8,87 @@ wikidata: Q132125060
 authors:
   - name: Sebastian Beier
     orcid: 0000-0002-2177-8781
+    affiliation: 3
   - name: Daniel Arend
     orcid: 0000-0002-2455-5938
+    affiliation: 1
   - name: Daniel Bauer
     orcid: 0000-0001-9447-460X
+    affiliation: 2
   - name: Marco Brandizi
     orcid: 0000-0002-5427-2496
+    affiliation: 4
   - name: Dominik Brilhaus
     orcid: 0000-0001-9021-3197
+    affiliation: 5
   - name: Eli Chadwick
     orcid: 0000-0002-0035-6475
+    affiliation: 6
   - name: Vera Clemens
     orcid: 0000-0002-9917-4443
+    affiliation: 7
   - name: Michael Robin Crusoe
     orcid: 0000-0002-2961-9670
+    affiliation: 8
   - name: Manuel Feser
     orcid: 0000-0001-6546-1818
+    affiliation: 1
   - name: Jonas Grieb
     orcid: 0000-0002-8876-1722
+    affiliation: 2
   - name: Xiaoming Hu
     orcid: 0000-0002-8318-3222
+    affiliation: 9
   - name: Abigail Miller
     orcid: 0000-0001-9228-2882
+    affiliation: 10
   - name: Timo Mühlhaus
     orcid: 0000-0003-3925-6778
+    affiliation: 11
   - name: Stuart Owen
     orcid: 0000-0003-2130-0865
+    affiliation: 6
   - name: Maja Rey
     orcid: 0000-0003-4724-3926
+    affiliation: 9
   - name: Gabriel Schneider
     orcid: 0000-0001-6573-3115
+    affiliation: 7
   - name: Julian Schneider
     orcid: 0000-0002-3322-8672
+    affiliation: 7
   - name: Kevin Schneider
     orcid: 0000-0002-2198-5262
+    affiliation: 11
   - name: Heinrich Lukas Weil
     orcid: 0000-0003-1945-6342
+    affiliation: 11
   - name: Florian Wetzels
     orcid: 0000-0002-5526-7138
+    affiliation: 11
+affiliations:
+  - index: 1
+    name: "Leibniz Institute for Plant Genetics and Crop Plant Research (IPK) Gatersleben, Germany"
+  - index: 2
+    name: "Senckenberg - Leibniz Institution for Biodiversity and Earth System Research, Frankfurt am Main, Germany"
+  - index: 3
+    name: "Institute of Bio- and Geosciences (IBG-4 Bioinformatics), Bioeconomy Science Center (BioSC), CEPLAS, Forschungszentrum Jülich GmbH, 52425 Jülich, Germany"
+  - index: 4
+    name: "Intelligent Data Ecosystems, Rothamsted Research, Harpenden, UK"
+  - index: 5
+    name: "Cluster of Excellence on Plant Sciences (CEPLAS) / Heinrich-Heine-University Düsseldorf, Germany"
+  - index: 6
+    name: "Department of Computer Science, The University of Manchester, United Kingdom"
+  - index: 7
+    name: "Knowledge Management Department, ZB MED – Information Centre for Life Sciences, 50931 Cologne, Germany"
+  - index: 8
+    name: "Mathematics of Complex Systems division, Visual and Data-Centric Computing department, Bioinformatics in Medicine group, Zuse Institute Berlin (ZIB), Berlin, Germany"
+  - index: 9
+    name: "Scientific Databases and Visualization, Heidelberg Institute for Theoretical Studies, 69118 Heidelberg, Germany"
+  - index: 10
+    name: "The Jackson Laboratory, Bar Harbor, ME, USA"
+  - index: 11
+    name: "Computational Systems Biology, Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau, Germany"
 europepmc: PPR973314
 git: https://github.com/sebeier/sebeier-bhe24-19_arc-isa-ro-crate-machine-actionability
 image: /assets/images/figures/x9d6b_v1/ARC_ontology.png

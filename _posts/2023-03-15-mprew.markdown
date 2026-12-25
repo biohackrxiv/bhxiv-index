@@ -7,10 +7,18 @@ doi: 10.37044/osf.io/mprew
 authors:
   - name: Keita Tamura
     orcid: 0000-0002-6198-4336
+    affiliation: 1
   - name: Hirokazu Chiba
     orcid: 0000-0003-4062-8903
+    affiliation: 2
   - name: Hiromasa Ono
     orcid: 0000-0001-8675-963X
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Hiroshima University, Higashihiroshima, Hiroshima, Japan"
+  - index: 2
+    name: "Database Center for Life Science, Joint Support-Center for Data Science Research, Research Organization of Information and Systems, Kashiwa, Chiba, Japan"
 europepmc: PPR631210
 openalex: W4324375444
 git: https://github.com/ktamura2021/rois-ds-joint-2022

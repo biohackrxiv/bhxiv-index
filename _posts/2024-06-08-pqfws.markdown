@@ -7,11 +7,25 @@ doi: 10.37044/osf.io/pqfws
 authors:
   - name: Elliot Samuel Shayle
     orcid: 0009-0008-2994-0887
+    affiliation: 1
   - name: Matteo Marcantonio
     orcid: 0000-0003-3896-2355
+    affiliation: 2
   - name: Rocco Labadessa
+    affiliation: 3
   - name: Chiara Richiardi
+    affiliation: 4
   - name: Saverio Vicario
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "Environmental Informatics, University of Marburg, Deutschhausstr. 12, 35032 - Marburg, Germany"
+  - index: 2
+    name: "Landlife Ecospatial Labs, Via Del Giontech, 1, Mezzocorna (TR), Italy"
+  - index: 3
+    name: "CNR - IIA, Via Orabona, 4, Bari, Italy"
+  - index: 4
+    name: "ENEA, Strada per Crescentino, 13, Saluggia (VC), Italy"
 europepmc: PPR864594
 openalex: W4399462481
 git: https://github.com/Samuel-Green/B-3-Hackathon-Project-6

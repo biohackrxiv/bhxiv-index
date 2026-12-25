@@ -8,27 +8,60 @@ wikidata: Q117355989
 authors:
   - name: Lucie Lamothe
     orcid: 0000-0002-4134-4040
+    affiliation: 1
   - name: Jennifer Rugaard Bregndahl Jensen
   - name: Hans Ienasescu
     orcid: 0000-0001-9727-2544
   - name: Ove Johan Ragnar Gustafsson
     orcid: 0000-0002-2977-5032
+    affiliation: 6
   - name: Alban Gaignard
     orcid: 0000-0002-3597-8557
+    affiliation: 11
   - name: Dmitry Repchevsky
     orcid: 0000-0001-6415-0532
+    affiliation: 8, 9
   - name: Radka Svobodová
     orcid: 0000-0002-3840-8760
+    affiliation: 4, 5
   - name: Tomáš Raček
     orcid: 0000-0002-0296-2452
+    affiliation: 4, 5
   - name: Matej Antol
     orcid: 0000-0002-1380-5647
+    affiliation: 12
   - name: Magnus Palmblad
     orcid: 0000-0002-5865-8994
+    affiliation: 3
   - name: Matúš Kalaš
     orcid: 0000-0002-1509-4981
+    affiliation: 10
   - name: Hervé MENAGER
     orcid: 0000-0002-7552-1009
+    affiliation: 1, 2
+affiliations:
+  - index: 1
+    name: "Institut Français de Bioinformatique, Evry, F-91000, France"
+  - index: 2
+    name: "Institut Pasteur, Université Paris Cité, Bioinformatics and Biostatistics Hub, F-75015 Paris, France"
+  - index: 3
+    name: "Leiden University Medical Center, Postbus 9600, 2300 RC Leiden, The Netherlands"
+  - index: 4
+    name: "CEITEC-Central European Institute of Technology, Masaryk University, Kamenice 5, 602 00, Brno, Czech Republic"
+  - index: 5
+    name: "National Centre for Biomolecular Research, Faculty of Science, Masaryk University, Kamenice 5, 625 00, Brno, Czech Republic"
+  - index: 6
+    name: "Australian BioCommons, University of Melbourne, Victoria, Australia"
+  - index: 8
+    name: "Spanish National Bioinformatics Institute (INB-ISCIII), Barcelona, Spain"
+  - index: 9
+    name: "Barcelona Supercomputing Center (BSC), Plaça Eusebi Güell, 1-3 Barcelona, Spain"
+  - index: 10
+    name: "Department of Informatics, University of Bergen, Norway"
+  - index: 11
+    name: "L’Institut du Thorax, University of Nantes/CNRS/INSERM, France"
+  - index: 12
+    name: "Institute of Computer Science, Masaryk University, Šumavská 15, 60200 Brno, Czech Republic"
 europepmc: PPR618029
 openalex: W4321101951
 git: https://github.com/bio-tools/biohackathon2022

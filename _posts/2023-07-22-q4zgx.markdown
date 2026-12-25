@@ -7,32 +7,64 @@ doi: 10.37044/osf.io/q4zgx
 authors:
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 1
   - name: Basel Alshaikhdeeb
     orcid: 0000-0002-7518-2676
+    affiliation: 2
   - name: Luca Bolzani
+    affiliation: 2
   - name: Muhammad Shoaib
     orcid: 0000-0002-4854-4635
+    affiliation: 2
   - name: Marcos Casado Barbero
     orcid: 0000-0002-7747-6256
+    affiliation: 4
   - name: Sergi Aguiló-Castillo
     orcid: 0000-0003-0830-5733
+    affiliation: 3
   - name: Davide Cirillo
     orcid: 0000-0003-4982-4716
+    affiliation: 3
   - name: Leyla Jael Castro
     orcid: 0000-0003-3986-0510
+    affiliation: 5
   - name: Ginger Tsueng
+    affiliation: 6
   - name: Matúš Kalaš
     orcid: 0000-0002-1509-4981
+    affiliation: 7
   - name: Magnus Palmblad
     orcid: 0000-0002-5865-8994
+    affiliation: 8
   - name: Danielle Welter
     orcid: 0000-0003-1058-2668
+    affiliation: 2
   - name: Soumyabrata Ghosh
     orcid: 0000-0002-9646-1439
+    affiliation: 2
   - name: Venkata Satagopam
     orcid: 0000-0002-6532-5880
+    affiliation: 2
   - name: Rahuman S. Malik Sheriff
     orcid: 0000-0003-0705-9809
+    affiliation: 4
+affiliations:
+  - index: 1
+    name: "Human Genetics, Leiden University Medical Center, Leiden, Netherlands"
+  - index: 2
+    name: "Luxembourg Center for Systems Biomedicine, University of Luxembourg, Luxembourg"
+  - index: 3
+    name: "Barcelona Supercomputing Center, Barcelona, Spain"
+  - index: 4
+    name: "European Molecular Biology Laboratory - European Bioinformatics Institute (EMBL-EBI), Hinxton CB10 1SD, UK"
+  - index: 5
+    name: "ZB MED Information Centre for Life Sciences, Cologne, Germany"
+  - index: 6
+    name: "Scripps Research Institute, La Jolla, CA 92037, US"
+  - index: 7
+    name: "Department of Informatics, University of Bergen, Norway"
+  - index: 8
+    name: "Center for Proteomics and Metabolomics, Leiden University Medical Center, Leiden, Netherlands"
 europepmc: PPR695850
 openalex: W4385144051
 git: https://github.com/LBolzani/synthetic-health-data-generator

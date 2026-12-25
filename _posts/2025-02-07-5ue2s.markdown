@@ -7,16 +7,36 @@ doi: 10.37044/osf.io/5ue2s_v1
 authors:
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 1
   - name: Yasunori Yamamoto
     orcid: 0000-0002-6943-6887
+    affiliation: 2
   - name: Shuya Ikeda
     orcid: 0000-0002-1357-5159
+    affiliation: 2
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 3
   - name: Erick Antezana
     orcid: 0000-0002-2497-8236
+    affiliation: 4
   - name: Julia Koblitz
     orcid: 0000-0002-7260-2129
+    affiliation: 5
+affiliations:
+  - index: 1
+    name: "Micelio BV"
+  - index: 2
+    name: "Database Center for Life Science (DBCLS), ROIS-DS"
+    ror: "018q2r417"
+  - index: 3
+    name: "Leiden University Medical Center (LUMC), Netherlands"
+    ror: "05xvt9f17"
+  - index: 4
+    name: "UN International Computing Centre (UNICC), Spain"
+  - index: 5
+    name: "Leibniz Institute DSMZ-German Collection of Microorganisms and Cell Cultures"
+    ror: "02tyer376"
 europepmc: PPR975700
 openalex: W4407207651
 wikidata: Q136612021

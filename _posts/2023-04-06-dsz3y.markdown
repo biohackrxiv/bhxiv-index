@@ -7,10 +7,18 @@ doi: 10.37044/osf.io/dsz3y
 authors:
   - name: Stefan Negru
     orcid: 0000-0002-6544-5022
+    affiliation: 1
   - name: Johan Viklund
     orcid: 0000-0003-1984-8522
+    affiliation: 5
   - name: Dimitrios Bampalikis
     orcid: 0000-0002-2078-3079
+    affiliation: 5
+affiliations:
+  - index: 1
+    name: "CSC – IT CENTER FOR SCIENCE, Espoo, Finland"
+  - index: 5
+    name: "National Bioinformatics Infrastructure Sweden (NBIS), Uppsala University, SciLifeLab, ICM - Department of Cell and Molecular Biology, Uppsala, Sweden."
 europepmc: PPR642147
 openalex: W4362672738
 git: https://github.com/neicnordic/sda-dashboard/tree/feature/biohackrxiv-papers/biohackrxiv-paper-2022/paper-20

@@ -1,0 +1,16 @@
+---
+layout: page
+title: Affiliations in BioHackrXiv preprints
+permalink: /feedback/affiliations.html
+sitemap: false
+---
+{%- comment -%}
+  The report itself is feedback/affiliations.md, written by hand after comparing
+  the output of scripts/updateAffiliations.py with the PDFs. This page shows it
+  as HTML, without its first line (the title, which the layout already shows).
+{%- endcomment -%}
+{%- capture report %}{% include_relative affiliations.md %}{% endcapture -%}
+{%- assign title_line = report | split: "
+" | first -%}
+<p class="post-meta">Also available as <a href="{{ '/feedback/affiliations.md' | relative_url }}">Markdown</a>.</p>
+{{ report | remove_first: title_line | markdownify }}

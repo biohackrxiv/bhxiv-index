@@ -7,16 +7,37 @@ doi: 10.37044/osf.io/xhkc3_v1
 authors:
   - name: Jędrzej Kubica
     orcid: 0000-0001-7037-3900
+    affiliation: 1
   - name: Hetvi Jethwani
     orcid: 0000-0003-1654-4988
+    affiliation: 2
   - name: Krzysztof H. Banecki
     orcid: 0000-0001-9573-0804
+    affiliation: 3, 4
   - name: Mauricio Moldes
     orcid: 0000-0001-5455-7769
+    affiliation: 5
   - name: Dariusz Plewczynski
     orcid: 0000-0002-3840-7610
+    affiliation: 3, 4
   - name: Ben Busby
     orcid: 0000-0001-5267-4988
+    affiliation: 6, 7
+affiliations:
+  - index: 1
+    name: "Univ. Grenoble Alpes, CNRS, UMR 5525, BCM, TIMC, 38000 Grenoble, France"
+  - index: 2
+    name: "EPSRC Centre for Doctoral Training in Statistics and Machine Learning, Imperial College London"
+  - index: 3
+    name: "Warsaw University of Technology, Faculty of Mathematics and Information Science, Laboratory of Bioinformatics and Computational Genomics, Warsaw, Poland"
+  - index: 4
+    name: "University of Warsaw, Centre of New Technologies, Laboratory of Functional and Structural Genomics, Warsaw, Poland"
+  - index: 5
+    name: "Center for Genomic Medicine, Copenhagen University Hospital, Rigshospitalet, 2100 Copenhagen, Denmark"
+  - index: 6
+    name: "NVIDIA, Inc."
+  - index: 7
+    name: "Carnegie Mellon University"
 europepmc: PPR1135242
 git: https://github.com/collaborativebioinformatics/HaploblocksBH25_manuscript
 image: /assets/images/figures/xhkc3_v1/haploblock_lengths.png

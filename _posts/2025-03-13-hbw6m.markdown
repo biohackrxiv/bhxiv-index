@@ -9,20 +9,45 @@ wikidata: Q133280308
 authors:
   - name: Leonid Kostrykin
     orcid: 0000-0003-1323-3762
+    affiliation: 1
   - name: Boris Depoortere
     orcid: 0009-0002-2539-116X
+    affiliation: 2
   - name: Diana Chiang
     orcid: 0000-0002-5857-1477
+    affiliation: 3
   - name: Sven Klumpe
     orcid: 0000-0002-8350-6503
+    affiliation: 4
   - name: Riccardo Massei
     orcid: 0000-0003-2104-9519
+    affiliation: 5
   - name: Matúš Kalaš
     orcid: 0000-0002-1509-4981
+    affiliation: 6
   - name: Anne Fouilloux
     orcid: 0000-0002-1784-2920
+    affiliation: 7
   - name: Beatriz Serrano-Solano
     orcid: 0000-0002-5862-6132
+    affiliation: 8
+affiliations:
+  - index: 1
+    name: "Biomedical Computer Vision Group, Heidelberg University, BioQuant, Heidelberg, ELIXIR Germany"
+  - index: 2
+    name: "Vlaams Instituut voor Biotechnologie, Data Core, Gent; ELIXIR Belgium"
+  - index: 3
+    name: "Department of Computer Science, University of Freiburg, Freiburg, Germany"
+  - index: 4
+    name: "Max Planck Institute of Biochemistry, Martinsried, Germany"
+  - index: 5
+    name: "Helmholtz-Zentrum für Umweltforschung UFZ, Leipzig, Germany"
+  - index: 6
+    name: "ELIXIR Norway, and Department of Informatics, University of Bergen, Norway"
+  - index: 7
+    name: "Simula Research Laboratory, Oslo, Norway"
+  - index: 8
+    name: "Euro-BioImaging ERIC Bio-Hub, European Molecular Biology Laboratory (EMBL), Heidelberg, Germany"
 openalex: W4408349956
 git: https://github.com/matuskalas/bh2024-preprint
 description: "Although image analysis tools are available within the Galaxy platform, they remain underutilised."

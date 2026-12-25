@@ -7,12 +7,26 @@ doi: 10.37044/osf.io/ywsmq_v1
 authors:
   - name: Guillaume Deflandre
     orcid: 0009-0008-1257-2416
+    affiliation: 1
   - name: Léopold Guyot
     orcid: 0009-0005-2217-3855
+    affiliation: 1
   - name: Rasmus Hindström
     orcid: 0009-0004-5731-178X
+    affiliation: 2
   - name: Claire Rioualen
     orcid: 0000-0002-7684-8679
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "Computational Biology and Bioinformatics, de Duve Institute, UCLouvain"
+    ror: "02495e989"
+  - index: 2
+    name: "Department of Computing, University of Turku, Turku, Finland"
+    ror: "05vghhr25"
+  - index: 3
+    name: "IFB-core, French Institute of Bioinformatics (IFB), CNRS, INSERM, INRAE, CEA, 94800 Villejuif, France"
+    ror: "045f7pv37"
 europepmc: PPR1256031
 openalex: W7165121153
 git: https://github.com/rioualen/EuroBioC26_hackathon_report

@@ -8,18 +8,50 @@ wikidata: Q130243386
 authors:
   - name: Tomoya Tanjo
     orcid: 0000-0002-4421-9659
+    affiliation: 1, 2
   - name: David Steinberg
     orcid: 0000-0001-6683-2270
+    affiliation: 5
   - name: Michael Robin Crusoe
     orcid: 0000-0002-2961-9670
+    affiliation: 7, 8
   - name: Arto Bendiken
     orcid: 0009-0002-0725-4874
+    affiliation: 9
   - name: Pitiporn Noisagul
+    affiliation: 4
   - name: Kentaro Yamamoto
+    affiliation: 3
   - name: Manabu Ishii
+    affiliation: 3
   - name: Naohisa Goto
+    affiliation: 6
   - name: Chihiro Higuchi
     orcid: 0000-0003-2808-2813
+    affiliation: 10, 11
+affiliations:
+  - index: 1
+    name: "Bioinformation and DDBJ Center, Japan"
+  - index: 2
+    name: "BioData Science Initiative, Japan"
+  - index: 3
+    name: "Genome Analytics Japan Inc., Japan"
+  - index: 4
+    name: "CMUTEAM, Chiang Mai University, Thailand"
+  - index: 5
+    name: "University of California, Santa Cruz"
+  - index: 6
+    name: "Osaka University, Japan"
+  - index: 7
+    name: "Freie Universität Berlin, Germany"
+  - index: 8
+    name: "ELIXIR Germany"
+  - index: 9
+    name: "ASIMOV by Haltia.AI, United Arab Emirates"
+  - index: 10
+    name: "National Institutes of Biomedical Innovation, Health and Nutrition (NIBIOHN), Japan"
+  - index: 11
+    name: "Tokyo Medical and Dental University (TMDU), Japan"
 europepmc: PPR904221
 openalex: W4402097515
 git: https://github.com/biohackathon-japan/bh24-everything-about-workflow-and-container

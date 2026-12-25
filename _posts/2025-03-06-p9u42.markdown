@@ -8,8 +8,17 @@ wikidata: Q133262111
 authors:
   - name: Egon Willighagen
     orcid: 0000-0001-7542-0286
+    affiliation: 1
   - name: Tazro Ohta
     orcid: 0000-0003-3777-5945
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Dept of Translational Genomics, NUTRIM, FHML, Maastricht University, Maastricht, NL"
+    ror: "02jz4aj89"
+  - index: 2
+    name: "Database Center for Life Science, Research Organization of Information and Systems, Japan"
+    ror: "018q2r417"
 europepmc: PPR988775
 openalex: W4408312856
 git: https://github.com/biohackrxiv/bhxiv-metadata/tree/main/doc/elixir_biohackathon2024

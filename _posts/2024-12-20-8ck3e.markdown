@@ -7,32 +7,90 @@ doi: 10.37044/osf.io/8ck3e
 authors:
   - name: Luca Marconato
     orcid: 0000-0003-3198-1326
+    affiliation: 1
   - name: Wouter-Michiel Vierdag
     orcid: 0000-0003-1666-5421
+    affiliation: 1, 16
   - name: Kevin Yamauchi
+    affiliation: 2, 3
   - name: Clarence Mah
+    affiliation: 19, 20
   - name: Helena Crowell
+    affiliation: 14
   - name: Quentin Blampey
+    affiliation: 17, 18
   - name: Benjamin Rombaut
     orcid: 0000-0002-4022-715X
+    affiliation: 8, 9, 10
   - name: Mark S Keller
     orcid: 0000-0003-3003-874X
+    affiliation: 4
   - name: Lotte Pollaris
+    affiliation: 8, 9, 10
   - name: Estella Yixing Dong
   - name: Sonja Stockhaus
+    affiliation: 7
   - name: Laurens Lehner
+    affiliation: 7
   - name: Chiara Schiller
+    affiliation: 11
   - name: Grzegorz Bokota
     orcid: 0000-0002-5470-1676
+    affiliation: 5
   - name: Tong LI
     orcid: 0000-0002-8240-4476
+    affiliation: 6
   - name: Miguel Ibarra
   - name: Artur Manukyan
     orcid: 0000-0002-0441-9517
+    affiliation: 21
   - name: Dario Righelli
     orcid: 0000-0003-1504-3583
+    affiliation: 15
   - name: Louise Deconick
   - name: Vincent J Carey
+    affiliation: 13, 4
+affiliations:
+  - index: 1
+    name: "Genome Biology Unit, European Molecular Biology Laboratory, Heidelberg, Germany"
+  - index: 2
+    name: "Department of Biosystems Science and Engineering, ETH Zurich"
+  - index: 3
+    name: "Swiss Institute of Bioinformatics"
+  - index: 4
+    name: "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA"
+  - index: 5
+    name: "Faculty of Mathematics, Informatics and Mechanics, University of Warsaw, Warsaw, Poland"
+  - index: 6
+    name: "Wellcome Sanger Institute, UK"
+  - index: 7
+    name: "Institute of Computational Biology, Helmholtz Munich, Germany"
+  - index: 8
+    name: "Department of Applied Mathematics, Computer Science and Statistics, Ghent University, Ghent, Belgium"
+  - index: 9
+    name: "Data Mining and Modelling for Biomedicine, VIB-UGent Center for Inflammation Research, Ghent, Belgium"
+  - index: 10
+    name: "VIB Center for AI and Computational Biology, Ghent, Belgium"
+  - index: 11
+    name: "Institute for Computational Biomedicine, Heidelberg, Germany"
+  - index: 13
+    name: "Bioconductor"
+  - index: 14
+    name: "CNAG, Barcelona, Spain"
+  - index: 15
+    name: "University of Naples “Federico II”"
+  - index: 16
+    name: "Heidelberg University"
+  - index: 17
+    name: "Paris-Saclay University, CentraleSupélec, Laboratory of Mathematics and Computer Science (MICS), Gif-sur-Yvette, France"
+  - index: 18
+    name: "Paris-Saclay University, Gustave Roussy, Villejuif, France"
+  - index: 19
+    name: "Sanford Stem Cell Institute UC San Diego, CA, USA"
+  - index: 20
+    name: "University of California San Diego, CA, USA"
+  - index: 21
+    name: "Max Delbrück Center for Molecular Medicine, Berlin Institute for Medical Systems Biology, Berlin, Germany"
 europepmc: PPR957732
 openalex: W4405647736
 git: https://github.com/scverse/spatialdata-basel-workshop-2024

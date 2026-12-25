@@ -8,23 +8,52 @@ wikidata: Q131538114
 authors:
   - name: Daniel Fernández Álvarez
     orcid: 0000-0002-8666-7660
+    affiliation: 1
   - name: Jerven Bolleman
     orcid: 0000-0002-7449-1266
+    affiliation: 2
   - name: Jose Emilio Labra-Gayo
     orcid: 0000-0001-8907-5348
+    affiliation: 1
   - name: Yasunori Yamamoto
     orcid: 0000-0002-6943-6887
+    affiliation: 3
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 4
   - name: Kozo Nishida
     orcid: 0000-0001-8501-7319
+    affiliation: 5
   - name: Hikaru Nagazumi
+    affiliation: 6
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 7
   - name: Gos Micklem
     orcid: 0000-0002-6883-6168
+    affiliation: 3, 8
   - name: Chunlei Wu
     orcid: 0000-0002-2629-6124
+    affiliation: 9
+affiliations:
+  - index: 1
+    name: "Weso Research Group, University of Oviedo, Spain."
+  - index: 2
+    name: "Swiss-Prot group, SIB Swiss Institute of Bioinformatics, Geneva, Switzerland."
+  - index: 3
+    name: "Database Center for Life Science (DBCLS), University of Tokyo Kashiwa-no-ha Campus Station Satellite 6F. 178-4-4 Wakashiba, Kashiwa-shi, Chiba, Japan."
+  - index: 4
+    name: "Department of Medical Informatics, University of Amsterdam, The Netherlands."
+  - index: 5
+    name: "Department of Biotechnology and Life Science, Tokyo University of Agriculture and Technology, 2-24-16 Nakacho, Koganei-shi, Tokyo, 184-8588, Japan."
+  - index: 6
+    name: "Waseda University, Tokyo, Japan."
+  - index: 7
+    name: "Department of Human Genetics, Leiden University Medical Center, 2333 ZA Leiden, The Netherlands."
+  - index: 8
+    name: "Department of Genetics, University of Cambridge, Cambridge CB2 3EH, United Kingdom."
+  - index: 9
+    name: "Department of Integrative Structural and Computational Biology, The Scripps Research Institute, La Jolla, California."
 europepmc: PPR952820
 openalex: W4405219458
 git: https://github.com/biohackathon-japan/bh24-using-discovered-schema

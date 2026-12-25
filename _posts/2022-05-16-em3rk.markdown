@@ -7,14 +7,30 @@ doi: 10.37044/osf.io/em3rk
 authors:
   - name: Nadja Pernat
     orcid: 0000-0003-2244-1002
+    affiliation: 1
   - name: Tom August
     orcid: 0000-0003-1116-3385
+    affiliation: 2
   - name: Quentin John Groom
     orcid: 0000-0002-0596-5376
+    affiliation: 3
   - name: Daniyar Memedemin
     orcid: 0000-0001-5233-5441
+    affiliation: 4
   - name: Lien Reyserhove
     orcid: 0000-0001-7484-9267
+    affiliation: 5
+affiliations:
+  - index: 1
+    name: "University of Münster, Institute for Landscape Ecology, Heisenbergstrasse 2, 48149 Germany"
+  - index: 2
+    name: "UK Centre of Ecology and Hydrology, Maclean Building, Crowmarsh Gifford, Wallingford OX10 8BB, UK"
+  - index: 3
+    name: "Meise Botanic Garden, Nieuwelaan 38, 1860 Meise, Belgium"
+  - index: 4
+    name: "“Ovidius” University of Constanta, Faculty of Natural and Agricultural Sciences, Romania"
+  - index: 5
+    name: "Instituut voor Natuur- en Bosonderzoek, Team Oscibio, Havenlaan 88, 1000 Brussel, Belgium"
 europepmc: PPR493397
 openalex: W4280559649
 git: https://github.com/npernat/interactions

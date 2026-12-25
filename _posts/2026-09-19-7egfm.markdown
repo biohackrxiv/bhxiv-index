@@ -7,16 +7,28 @@ doi: 10.37044/osf.io/7egfm_v1
 authors:
   - name: Hidemasa Bono
     orcid: 0000-0003-4413-0651
+    affiliation: 1
   - name: Naoya Oec
     orcid: 0000-0002-7491-4994
+    affiliation: 2
   - name: Haruka Tanimoto
     orcid: 0009-0000-9313-6318
+    affiliation: 1
   - name: Tomohiro Taguchi
     orcid: 0009-0006-4779-4188
+    affiliation: 1
   - name: Amane Kurata
     orcid: 0009-0001-2531-5506
+    affiliation: 1
   - name: Ryo Nozu
     orcid: 0000-0002-1099-3152
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "Hiroshima University"
+    ror: "03t78wx29"
+  - index: 2
+    name: "Dogrun Inc."
 europepmc: PPR1322764
 openalex: W7213635365
 git: https://github.com/biohackathon-japan/BH26-QPX

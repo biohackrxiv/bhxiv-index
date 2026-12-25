@@ -7,10 +7,20 @@ doi: 10.37044/osf.io/8ukwz
 authors:
   - name: Deepak Unni
     orcid: 0000-0002-3583-7340
+    affiliation: 1
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 2
   - name: Jose Emilio Labra-Gayo
     orcid: 0000-0001-8907-5348
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "SIB Swiss Institute of Bioinformatics, Switzerland"
+  - index: 2
+    name: "Micelio, Belgium"
+  - index: 3
+    name: "WESO Lab, University of Oviedo, Spain"
 europepmc: PPR693769
 openalex: W4384692425
 git: https://github.com/biohackathon-japan/bh23-linkml-validator-redesign

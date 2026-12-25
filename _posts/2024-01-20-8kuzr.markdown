@@ -7,12 +7,21 @@ doi: 10.37044/osf.io/8kuzr
 authors:
   - name: Nobutaka Mitsuhashi
     orcid: 0000-0003-3300-7308
+    affiliation: 1
   - name: Hirokazu Chiba
     orcid: 0000-0003-4062-8903
+    affiliation: 1
   - name: Yuki Moriya
     orcid: 0000-0001-8195-5893
+    affiliation: 1
   - name: Toyoyuki Takada
     orcid: 0000-0001-6796-2085
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Database Center for Life Science, Joint Support-Center for Data Science Research, Research Organization of Information and Systems"
+  - index: 2
+    name: "Integrated Bioresource Information Division, RIKEN BioResource Research Center"
 europepmc: PPR790328
 openalex: W4391053103
 git: https://github.com/biohackathon-japan/bh23-map-hs-var-mm

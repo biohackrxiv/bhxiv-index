@@ -8,16 +8,35 @@ wikidata: Q130637865
 authors:
   - name: José María Fernández
     orcid: 0000-0002-4806-5140
+    affiliation: 1
   - name: Paula Iborra
     orcid: 0000-0003-0504-3029
+    affiliation: 1
   - name: Sebastien Moretti
     orcid: 0000-0003-3947-488X
+    affiliation: 2
   - name: Arun Isaac
     orcid: 0000-0002-6810-8195
+    affiliation: 3
   - name: Paul De Geest
     orcid: 0000-0002-8940-4946
+    affiliation: 4
   - name: Stian Soiland-Reyes
     orcid: 0000-0001-9842-9718
+    affiliation: 5, 6
+affiliations:
+  - index: 1
+    name: "Barcelona Supercomputing Center (BSC), ELIXIR Spain, Barcelona, Spain"
+  - index: 2
+    name: "SIB Swiss Institute of Bioinformatics, Lausanne, VD, Switzerland"
+  - index: 3
+    name: "University College London, London, United Kingdom"
+  - index: 4
+    name: "ELIXIR@PSB, VIB-UGent Center for Plant Systems Biology, Ghent, Belgium"
+  - index: 5
+    name: "Department of Computer Science, The University of Manchester, Manchester, UK"
+  - index: 6
+    name: "Informatics Institute, University of Amsterdam, Amsterdam, NL"
 europepmc: PPR829714
 openalex: W4393259544
 git: https://github.com/elixir-europe/biohackathon-projects-2023/tree/main/10

@@ -8,61 +8,138 @@ europepmc: PPR1030665
 authors:
   - name: Siddharth Sabata
     orcid: 0009-0003-8909-4794
+    affiliation: 1
   - name: Jędrzej Kubica
     orcid: 0000-0001-7037-3900
+    affiliation: 2
   - name: Rishika Gupta
     orcid: 0000-0001-6246-3906
+    affiliation: 3
   - name: Lars Warren Ericson
     orcid: 0000-0001-8299-9361
+    affiliation: 4
   - name: Halimat Chisom Atanda
     orcid: 0000-0003-4785-468X
+    affiliation: 5
   - name: Gobikrishnan Subramaniam
     orcid: 0009-0001-4118-7591
+    affiliation: 6
   - name: Abraham G. Moller
+    affiliation: 7
   - name: Rachael Oluwakamiye Abolade
     orcid: 0000-0002-4855-3961
+    affiliation: 8
   - name: Arth Banka
     orcid: 0009-0005-8600-5340
+    affiliation: 1
   - name: Samuel Blechman
     orcid: 0009-0005-6878-6411
+    affiliation: 9
   - name: Rorry Brenner
+    affiliation: 10
   - name: Maria Chikina
+    affiliation: 9
   - name: Li Chuin Chong
     orcid: 0000-0002-3574-1365
+    affiliation: 11
   - name: Nicholas Cooley
     orcid: 0000-0002-6029-304X
+    affiliation: 9
   - name: Daniel Chang
     orcid: 0009-0002-4148-143X
+    affiliation: 1
   - name: Phil Greer
     orcid: 0000-0003-2266-4265
+    affiliation: 12
   - name: Anshika Gupta
+    affiliation: 9
   - name: Avish A. Jha
     orcid: 0000-0003-1479-0456
+    affiliation: 1
   - name: Emrah Kacar
+    affiliation: 13
   - name: Nanami Kubota
+    affiliation: 9
   - name: William Lu
+    affiliation: 1
   - name: Louison Luo
+    affiliation: 1
   - name: Tien Ly
     orcid: 0009-0006-6323-587X
+    affiliation: 14
   - name: Rajarshi Mondal
+    affiliation: 15
   - name: Ciara O’Donoghue
     orcid: 0000-0003-0728-6083
+    affiliation: 13
   - name: Aung Myat Phyo
     orcid: 0009-0009-2893-3631
+    affiliation: 16
   - name: Peng Qiu
+    affiliation: 1
   - name: Glenn Ross-Dolan
+    affiliation: 17
   - name: Ali Saadat
     orcid: 0000-0002-1479-1304
+    affiliation: 18
   - name: Shivank Sadasivan
+    affiliation: 1
   - name: Rebecca Satterwhite
+    affiliation: 9
   - name: Soham Shirolkar
+    affiliation: 19
   - name: Yuning Zheng
+    affiliation: 1
   - name: Huajin Wang
     orcid: 0000-0003-0121-4257
+    affiliation: 1
   - name: Melanie Gainey
     orcid: 0000-0002-4782-9647
+    affiliation: 1
   - name: Ben Busby
     orcid: 0000-0001-5267-4988
+    affiliation: 20
+affiliations:
+  - index: 1
+    name: "Carnegie Mellon University, Pittsburgh, Pennsylvania"
+  - index: 2
+    name: "Univ. Grenoble Alpes, CNRS, UMR 5525, TIMC / BCM, 38000 Grenoble, France"
+  - index: 3
+    name: "CiTIUS ~ Centro Singular de Investigación en Tecnoloxías Intelixentes, Santiago de Compostela, Spain"
+  - index: 4
+    name: "Catskills Research Company, Huntersville, North Carolina"
+  - index: 5
+    name: "Mater Research Institute-The University of Queensland, Queensland, Australia"
+  - index: 6
+    name: "Queen’s University Belfast, Belfast, United Kingdom"
+  - index: 7
+    name: "National Institute on Aging (NIA) Center for Alzheimer’s and Related Dementias(CARD), Bethesda, Maryland"
+  - index: 8
+    name: "Information Science Department, University of Arkansas at Little Rock, Pharmaceutical Science Department, University of Arkansas for Medical Sciences"
+  - index: 9
+    name: "University of Pittsburgh, Pittsburgh, Pennsylvania"
+  - index: 10
+    name: "Perforated AI, Pittsburgh, Pennsylvania"
+  - index: 11
+    name: "Institute for Experimental Virology, TWINCORE Centre for Experimental and Clinical Infection Research, a Medical School Hannover (MHH) and Helmholtz Centre for Infection Research (HZI) joint venture, Hannover, Germany"
+  - index: 12
+    name: "Ariel Precision Medicine, Pittsburgh, Pennsylvania"
+  - index: 13
+    name: "Complex Trait Genetics Lab, Smurfit Institute of Genetics, Trinity College Dublin, Ireland"
+  - index: 14
+    name: "Department of Computer Science, College of Science, San Jose State University, San Jose, California"
+  - index: 15
+    name: "Department of Bioinformatics, Pondicherry University, India"
+  - index: 16
+    name: "Family Genomics Research Group, Department of Biology, Maynooth University, Ireland"
+  - index: 17
+    name: "APC Microbiome Ireland, University College Cork, Ireland"
+  - index: 18
+    name: "School of Life Sciences, EPFL, Lausanne, Switzerland"
+  - index: 19
+    name: "University of South Florida, Tampa, Florida"
+  - index: 20
+    name: "DNAnexus, Current Address NVIDIA"
 europepmc: PPR1030665
 openalex: W4410978236
 git: https://github.com/huajinw/biohackathon2025_paper

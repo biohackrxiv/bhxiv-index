@@ -7,13 +7,29 @@ doi: 10.37044/osf.io/wr93q
 authors:
   - name: Hannah Dörpholz
     orcid: 0000-0002-0476-9699
+    affiliation: 1
   - name: Sami Saarenpää
     orcid: 0000-0003-4731-6857
+    affiliation: 2
   - name: Naveed Ishaque
     orcid: 0000-0002-8426-901X
+    affiliation: 4
   - name: Sara Carsanaro
     orcid: 0009-0002-8634-7138
+    affiliation: 5
   - name: Maja Križnik
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "Forschungszentrum Juelich, CEPLAS, BioSC, Institute of Bio- and Geosciences, IBG-4 Bioniformatics, 52428 Juelich, Germany"
+  - index: 2
+    name: "SciLifeLab, KTH Royal Institute of Technology, Solna, Sweden"
+  - index: 3
+    name: "National Institute of Biology, Slovenia"
+  - index: 4
+    name: "Berlin Institute of Health at Charité – Universitätsmedizin Berlin, Center of Digital Health, Germany"
+  - index: 5
+    name: "Department of Ecology and Evolution, University of Lausanne, 1015 Lausanne, Switzerland"
 europepmc: PPR902761
 openalex: W4401979617
 git: https://github.com/elixir-europe/biohackathon-projects-2023/tree/main/30

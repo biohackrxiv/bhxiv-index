@@ -8,30 +8,56 @@ wikidata: Q117715025
 authors:
   - name: Daniel Arend
     orcid: 0000-0002-2455-5938
+    affiliation: 1
   - name: Sebastian Beier
     orcid: 0000-0002-2177-8781
+    affiliation: 2
   - name: Dominik Brilhaus
     orcid: 0000-0001-9021-3197
+    affiliation: 3
   - name: Hannah Dörpholz
     orcid: 0000-0002-0476-9699
+    affiliation: 2
   - name: Manuel Feser
     orcid: 0000-0001-6546-1818
+    affiliation: 1
   - name: Kevin Frey
     orcid: 0000-0002-8510-6810
+    affiliation: 4
   - name: Patrick König
     orcid: 0000-0002-8948-6793
+    affiliation: 1
   - name: Oliver Maus
     orcid: 0000-0002-8241-5300
+    affiliation: 4
   - name: Dennis Psaroudakis
     orcid: 0000-0002-7521-798X
+    affiliation: 1
   - name: Cristina Martins Rodrigues
     orcid: 0000-0002-4849-1537
+    affiliation: 5
   - name: Andrea Schrader
     orcid: 0000-0002-3879-7057
+    affiliation: 6
   - name: Elisa Senger
     orcid: 0000-0001-9984-0971
+    affiliation: 2
   - name: Heinrich Lukas Weil
     orcid: 0000-0003-1945-6342
+    affiliation: 4
+affiliations:
+  - index: 1
+    name: "Leibniz Institute for Plant Genetics and Crop Plant Research (IPK) Gatersleben, Germany"
+  - index: 2
+    name: "Forschungszentrum Juelich, CEPLAS, BioSC, Institute of Bio- and Geosciences, IBG4 Bioniformatics, 52428 Juelich, Germany"
+  - index: 3
+    name: "Cluster of Excellence on Plant Sciences (CEPLAS) / Heinrich-Heine-University Düsseldorf, Germany"
+  - index: 4
+    name: "RPTU Kaiserslautern-Landau, Germany"
+  - index: 5
+    name: "Albert-Ludwigs-Universität Freiburg, Germany"
+  - index: 6
+    name: "Cluster of Excellence on Plant Sciences (CEPLAS) / University of Cologne, Germany"
 europepmc: PPR642148
 openalex: W4362671866
 git: https://github.com/arendd/biohackgermany22plant

@@ -7,32 +7,63 @@ doi: 10.37044/osf.io/vcyr7
 authors:
   - name: Ward Langeraert
     orcid: 0000-0002-5900-8109
+    affiliation: 1
   - name: Wissam Barhdadi
     orcid: 0000-0001-9304-3971
+    affiliation: 2
   - name: Dimitri Brosens
     orcid: 0000-0002-0846-9116
+    affiliation: 1
   - name: Rocìo Cortès
     orcid: 0009-0004-8440-958X
+    affiliation: 3
   - name: Peter Desmet
     orcid: 0000-0002-8442-8025
+    affiliation: 1
   - name: Michele Di Musciano
     orcid: 0000-0002-3130-7270
+    affiliation: 4
   - name: Chandra Earl
     orcid: 0000-0001-9850-882X
+    affiliation: 5
   - name: Sanne Govaert
     orcid: 0000-0002-8939-1305
+    affiliation: 1
   - name: Pieter Huybrechts
     orcid: 0000-0002-6658-6062
+    affiliation: 1
   - name: Matilde Martini
     orcid: 0009-0003-5612-925X
+    affiliation: 3
   - name: Arthur Vinícius Rodrigues
     orcid: 0000-0003-2656-558X
+    affiliation: 6
   - name: Annegreet Veeken
     orcid: 0000-0003-4291-5981
+    affiliation: 7
   - name: Mukhtar Muhammed Yahaya
     orcid: 0009-0008-9200-0863
+    affiliation: 8
   - name: Toon Van Daele
     orcid: 0000-0002-1362-853X
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "Research Institute for Nature and Forest (INBO), Havenlaan 88, 1000 Brussels, Belgium"
+  - index: 2
+    name: "Department of Data Analysis and Mathematical Modelling, Ghent University, Coupure links 653, 9000 Ghent, Belgium"
+  - index: 3
+    name: "Department of Biological, Geological and Environmental Sciences, University of Bologna, Via Irnerio 42, 40126 Bologna, Italy"
+  - index: 4
+    name: "Department of Life Health and Environmental Sciences, University of L’Aquila, Via Vetoio 1, 67100 Coppito, Italy"
+  - index: 5
+    name: "Biodiversity Knowledge Integration Center, School of Life Sciences, Arizona State University, Tempe, AZ 852281, USA"
+  - index: 6
+    name: "Research Centre for Ecological Change, Organismal and Evolutionary Biology Research Programme, University of Helsinki, Viikinkaari 1, 00790 Helsinki, Finland"
+  - index: 7
+    name: "Copernicus Institute of Sustainable Development, Utrecht University, Princetonlaan 8a, 3584 CB Utrecht, The Netherlands"
+  - index: 8
+    name: "Department of Mathematical Sciences, Stellenbosch University, Stellenbosch Central, Stellenbosch, South Africa"
 europepmc: PPR931521
 openalex: W4403806251
 git: https://github.com/wlangera/gcube-bcubed-hack

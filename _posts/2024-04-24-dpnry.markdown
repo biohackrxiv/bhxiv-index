@@ -7,11 +7,24 @@ doi: 10.37044/osf.io/dpnry
 authors:
   - name: François Belleau
     orcid: 0000-0002-9816-1093
+    affiliation: 1
   - name: Deepak Unni
     orcid: 0000-0002-3583-7340
+    affiliation: 2
   - name: Liisa Lado-Villar
+    affiliation: 3
   - name: Gos Micklem
     orcid: 0000-0002-6883-6168
+    affiliation: 4
+affiliations:
+  - index: 1
+    name: "Kibio Science"
+  - index: 2
+    name: "SIB Swiss Institute of Bioinformatics, Switzerland"
+  - index: 3
+    name: "CSC – IT Center For Science, Finland"
+  - index: 4
+    name: "Department of Genetics, University of Cambridge"
 europepmc: PPR843117
 openalex: W4395072973
 wikidata: Q137242577

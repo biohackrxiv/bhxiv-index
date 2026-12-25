@@ -7,12 +7,27 @@ doi: 10.37044/osf.io/auhzg_v1
 authors:
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 1
   - name: Jerven Bolleman
     orcid: 0000-0002-7449-1266
+    affiliation: 2
   - name: Ruben Taelman
     orcid: 0000-0001-5118-256X
+    affiliation: 3
   - name: Thomas Pellissier Tanon
     orcid: 0000-0002-0620-6486
+    affiliation: 4
+affiliations:
+  - index: 1
+    name: "Amsterdam UMC"
+  - index: 2
+    name: "SIB Swiss Institute of Bioinformatics"
+    ror: "002n09z45"
+  - index: 3
+    name: "IDLab, Ghent University – imec"
+    ror: "00cv9y106"
+  - index: 4
+    name: "Independent"
 europepmc: PPR1253144
 wikidata: Q140288058
 git: https://github.com/andrawaag/oviedo-goblin-hackathon26

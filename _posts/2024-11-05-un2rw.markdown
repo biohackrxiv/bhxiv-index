@@ -8,41 +8,88 @@ wikidata: Q131007824
 authors:
   - name: Marvin Martens
     orcid: 0000-0003-2230-0840
+    affiliation: 1
   - name: Iseult Lynch
     orcid: 0000-0003-4250-4584
+    affiliation: 2
   - name: Thomas Exner
     orcid: 0000-0002-1849-5246
+    affiliation: 3
   - name: Rob Stierum
     orcid: 0000-0002-4409-1974
+    affiliation: 4
   - name: Penny Nymark
     orcid: 0000-0002-3435-7775
+    affiliation: 5
   - name: Dominik Martinát
     orcid: 0000-0001-6611-7883
+    affiliation: 6
   - name: Javier Millán Acosta
     orcid: 0000-0002-4166-7093
+    affiliation: 1
   - name: Ulrike Wittig
     orcid: 0000-0002-9077-5664
+    affiliation: 7
   - name: Clemens Wittwehr
     orcid: 0000-0003-2760-7702
+    affiliation: 8
   - name: Meike Bünger
     orcid: 0009-0002-7664-0058
+    affiliation: 9
   - name: Tooba Abbassi-Daloii
     orcid: 0000-0002-4904-3269
+    affiliation: 1
   - name: Gerhard Burger
     orcid: 0000-0003-1062-5576
+    affiliation: 10
   - name: Uday Killi
     orcid: 0000-0001-6267-7541
+    affiliation: 11, 12
   - name: Jente Houweling
     orcid: 0009-0005-3680-0645
+    affiliation: 1, 13
   - name: Riju Roy Chowdhury
     orcid: 0009-0002-4110-241X
+    affiliation: 14
   - name: Tamara Danilyuk
     orcid: 0000-0001-6125-6147
+    affiliation: 10
   - name: Lucy Sinke
     orcid: 0000-0002-9209-1266
+    affiliation: 10
   - name: Ozan Çınar
   - name: Egon Willighagen
     orcid: 0000-0001-7542-0286
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "Dept of Translational Genomics, NUTRIM, FHML, Maastricht University, Maastricht, NL"
+  - index: 2
+    name: "University of Birmingham, Birmingham, UK"
+  - index: 3
+    name: "Seven Past Nine GmbH, Schopfheim, DE"
+  - index: 4
+    name: "The&nbsp;Netherlands&nbsp;Organisation for Applied Scientific Research. Risk Analysis for Prevention, Innovation & Development, Utrecht, NL"
+  - index: 5
+    name: "Institute of Environmental Medicine, Karolinska Institutet, Stockholm, SE"
+  - index: 6
+    name: "Department of Physical Chemistry, Palacký University Olomouc, CZ"
+  - index: 7
+    name: "Heidelberg Institute for Theoretical Studies, Heidelberg, DE"
+  - index: 8
+    name: "European Commission, Joint Research Centre (JRC), Ispra, IT"
+  - index: 9
+    name: "Stichting Health-RI, Utrecht, NL"
+  - index: 10
+    name: "Leiden Academic Centre for Drug Research (LACDR), Leiden University, Leiden, NL"
+  - index: 11
+    name: "University of Eastern Finland, FI"
+  - index: 12
+    name: "University of South Bohemia, CZ"
+  - index: 13
+    name: "RIVM, Bilthoven, NL"
+  - index: 14
+    name: "IUF – Leibniz Research Institute for Environmental Medicine, Düsseldorf, DE"
 europepmc: PPR935824
 wikidata: Q131007824
 openalex: W4404079407

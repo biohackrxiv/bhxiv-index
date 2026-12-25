@@ -8,20 +8,41 @@ europepmc: PPR1127977
 authors:
   - name: Dimitris Panouris
     orcid: 0009-0005-2282-2982
+    affiliation: 1
   - name: Harshita Gupta
     orcid: 0009-0000-1141-3116
+    affiliation: 1
   - name: Vincent Emonet
     orcid: 0000-0002-1501-1082
+    affiliation: 2
   - name: Jacobo Miranda
     orcid: 0009-0005-0673-021X
+    affiliation: 3
   - name: Phil Reed
     orcid: 0000-0002-4479-715X
+    affiliation: 4
   - name: Jerven Bollman
     orcid: 0000-0002-7449-1266
+    affiliation: 2
   - name: Finn Bacall
     orcid: 0000-0002-0048-3300
+    affiliation: 4
   - name: Geert van Geest
     orcid: 0000-0002-1561-078X
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "SciLifeLab, Sweden"
+    ror: "04ev03g22"
+  - index: 2
+    name: "SIB Swiss Institute of Bioinformatics, Switzerland"
+    ror: "002n09z45"
+  - index: 3
+    name: "EMBL Heidelberg, Germany"
+    ror: "03mstc592"
+  - index: 4
+    name: "University of Manchester, UK"
+    ror: "027m9bs27"
 openalex: W4416811125
 git: https://github.com/elixir-europe-training/ELIXIR-TrP-KG-training-metadata
 description: "Training metadata in the life‑science community is increasingly standardized through Bioschemas, yet remains fragmented and under‑utilized."

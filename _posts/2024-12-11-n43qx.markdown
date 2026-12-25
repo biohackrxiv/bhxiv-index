@@ -7,12 +7,23 @@ doi: 10.37044/osf.io/n43qx
 authors:
   - name: David Steinberg
     orcid: 0000-0001-6683-2270
+    affiliation: 1
   - name: Wasin Poncheewin
     orcid: 0000-0003-2267-6872
+    affiliation: 3
   - name: Hirokazu Chiba
     orcid: 0000-0003-4062-8903
+    affiliation: 2
   - name: Susumu Goto
     orcid: 0000-0003-2989-8486
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "University of California, Santa Cruz Genomics Institute, 1156 High St Santa Cruz, CA 95064"
+  - index: 2
+    name: "Database Center for Life Science (DBCLS), Joint Support-Center for Data Science Research, Research Organization of Information and Systems, Chiba 277-0871, Japan"
+  - index: 3
+    name: "National Center for Genetic Engineering and Biotechnology (BIOTEC), National Science and Technology Development Agency (NSTDA), Khlong Luang 10120, Thailand"
 europepmc: PPR952821
 wikidata: Q136482099
 openalex: W4405219447

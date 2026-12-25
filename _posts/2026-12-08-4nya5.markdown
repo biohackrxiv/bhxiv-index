@@ -7,27 +7,65 @@ doi: 10.37044/osf.io/4nya5_v1
 authors:
   - name: Elena Del Pup
     orcid: 0000-0002-9472-918X
+    affiliation: 1
   - name: Niccolò Bianchi
     orcid: 0009-0000-4202-7154
+    affiliation: 2
   - name: Martin Engst
     orcid: 0009-0004-5043-1420
+    affiliation: 3, 4
   - name: Anastasiia Okhtienko
     orcid: 0009-0003-5886-811X
+    affiliation: 5
   - name: Anshika Chowdhary
+    affiliation: 6
   - name: Liese van Ommeren
+    affiliation: 1
   - name: Sajal Paudyal
+    affiliation: 7
   - name: Sebastian Beier
     orcid: 0000-0002-2177-8781
+    affiliation: 8
   - name: Marvin Martens
     orcid: 0000-0003-2230-0840
+    affiliation: 7
   - name: Kumar Saurabh Singh
     orcid: 0000-0001-8352-5897
+    affiliation: 7
   - name: Denise Slenter
     orcid: 0000-0001-8449-1318
+    affiliation: 7
   - name: Justin J. J. van der Hooft
     orcid: 0000-0002-9340-5511
+    affiliation: 1
   - name: Marnix H. Medema
     orcid: 0000-0002-2191-2821
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "Wageningen University & Research, Wageningen, NL"
+    ror: "04qw24q55"
+  - index: 2
+    name: "SR-Tiget, Milan, IT"
+    ror: "036jn4298"
+  - index: 3
+    name: "Institute of Organic Chemistry and Biochemistry of the Czech Academy of Sciences, Prague, Czech Republic"
+    ror: "04nfjn472"
+  - index: 4
+    name: "University of Chemistry and Technology Prague, Prague, Czech Republic"
+    ror: "05ggn0a85"
+  - index: 5
+    name: "Technical University of Munich (TUM), Munich, DE"
+    ror: "02kkvpp62"
+  - index: 6
+    name: "Leibniz Institute for Plant Biochemistry (IPB), Halle, DE"
+    ror: "01mzk5576"
+  - index: 7
+    name: "Maastricht University, Maastricht, NL"
+    ror: "02jz4aj89"
+  - index: 8
+    name: "Institute of Bio- and Geosciences (IBG-4 Bioinformatics), Bioeconomy Science Center (BioSC), CEPLAS, Forschungszentrum Jülich GmbH, 52425 Jülich, DE"
+    ror: "02nv7yv05"
 description: "Plant specialized metabolites are a major source of innovative pharmaceuticals, novel foods, and biobased natural products."
 git: https://github.com/pathway-lod/developing-open-standards
 image: /assets/images/figures/4nya5_v1/ontology_coverage.png

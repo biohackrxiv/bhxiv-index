@@ -8,32 +8,65 @@ wikidata: Q124366794
 authors:
   - name: Sebastian Beier
     orcid: 0000-0002-2177-8781
+    affiliation: 1
   - name: Timo Mühlhaus
     orcid: 0000-0003-3925-6778
+    affiliation: 2
   - name: Cyril Pommier
     orcid: 0000-0002-9040-8733
+    affiliation: 3
   - name: Stuart Owen
     orcid: 0000-0003-2130-0865
+    affiliation: 4
   - name: Dominik Brilhaus
     orcid: 0000-0001-9021-3197
+    affiliation: 5
   - name: Heinrich Lukas Weil
     orcid: 0000-0003-1945-6342
+    affiliation: 2
   - name: Florian Wetzels
     orcid: 0000-0002-5526-7138
+    affiliation: 2
   - name: Gavin Chait
     orcid: 0000-0003-3733-6299
+    affiliation: 6
   - name: Daniel Arend
     orcid: 0000-0002-2455-5938
+    affiliation: 7
   - name: Manuel Feser
     orcid: 0000-0001-6546-1818
+    affiliation: 7
   - name: Gajendra Doniparthi
     orcid: 0009-0005-5417-2275
+    affiliation: 2
   - name: Jonathan Bauer
     orcid: 0000-0002-5624-2055
+    affiliation: 8
   - name: Sveinung Gundersen
     orcid: 0000-0001-9888-7954
+    affiliation: 9
   - name: Pável Vázquez
     orcid: 0000-0003-0471-9517
+    affiliation: 9
+affiliations:
+  - index: 1
+    name: "Institute of Bio- and Geosciences (IBG-4 Bioinformatics), Bioeconomy Science Center (BioSC), CEPLAS, Forschungszentrum Jülich GmbH, 52425 Jülich, Germany"
+  - index: 2
+    name: "RPTU Kaiserslautern-Landau, Germany"
+  - index: 3
+    name: "Université Paris-Saclay, INRAE, URGI, France"
+  - index: 4
+    name: "Department of Computer Science, The University of Manchester, United Kingdom"
+  - index: 5
+    name: "Cluster of Excellence on Plant Sciences (CEPLAS) / Heinrich-Heine-University Düsseldorf, Germany"
+  - index: 6
+    name: "Whythawk, Marseille, France"
+  - index: 7
+    name: "Leibniz Institute for Plant Genetics and Crop Plant Research (IPK) Gatersleben, Germany"
+  - index: 8
+    name: "Computer Center, University of Freiburg, Freiburg im Breisgau, Germany"
+  - index: 9
+    name: "Centre for Bioinformatics, University of Oslo, Oslo, Norway"
 europepmc: PPR782164
 openalex: W4390572613
 git: https://github.com/sebeier/bhe23_project14

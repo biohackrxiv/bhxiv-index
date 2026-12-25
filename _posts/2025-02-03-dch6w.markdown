@@ -8,10 +8,18 @@ wikidata: Q131938290
 authors:
   - name: Phil Reed
     orcid: 0000-0002-4479-715X
+    affiliation: 1
   - name: Helena Schnitzer
     orcid: 0000-0002-6382-9452
+    affiliation: 2
   - name: Nick Juty
     orcid: 0000-0002-2036-8350
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "The University of Manchester, UK"
+  - index: 2
+    name: "Forschungszentrum Jülich, DE"
 europepmc: PPR973986
 git: https://github.com/PhilReedData/bioschemas-for-mortals
 description: "We report here on the progress of project #10: \"Bioschemas for Mortals\" from BioHackathon Europe 2024."

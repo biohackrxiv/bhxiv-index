@@ -8,26 +8,56 @@ wikidata: Q125470379
 authors:
   - name: Leonid Kostrykin
     orcid: 0000-0003-1323-3762
+    affiliation: 1, 2
   - name: Tatiana Woller
     orcid: 0000-0002-6958-6498
+    affiliation: 3
   - name: Matúš Kalaš
     orcid: 0000-0002-1509-4981
+    affiliation: 4
   - name: Bugra Özdemir
     orcid: 0000-0001-9823-0581
+    affiliation: 5
   - name: Rafael Andrade Buono
     orcid: 0000-0002-6675-3836
+    affiliation: 3
   - name: Yi Sun
     orcid: 0000-0002-7636-0200
+    affiliation: 6
   - name: Anup Kumar
     orcid: 0000-0002-2068-4695
+    affiliation: 7
   - name: Nadia Goué
     orcid: 0000-0003-2750-1473
+    affiliation: 8
   - name: Björn Grüning
     orcid: 0000-0002-3079-6586
+    affiliation: 7
   - name: Beatriz Serrano-Solano
     orcid: 0000-0002-5862-6132
+    affiliation: 5
   - name: Anne Fouilloux
     orcid: 0000-0002-1784-2920
+    affiliation: 9
+affiliations:
+  - index: 1
+    name: "Biomedical Computer Vision Group, Heidelberg University, BioQuant, IPMB, 69120 Heidelberg, Germany"
+  - index: 2
+    name: "ELIXIR Germany, Institute of Bio- and Geosciences (IBG-5) – Computational Metagenomics, Forschungszentrum Jülich GmbH, 52425 Jülich, Germany"
+  - index: 3
+    name: "Vlaams Instituut voor Biotechnologie, Datacore, Technologiepark-Zwijnaarde 75, 9052 Gent; ELIXIR Belgium"
+  - index: 4
+    name: "ELIXIR Norway, and Department of Informatics, University of Bergen, Norway"
+  - index: 5
+    name: "Euro-BioImaging ERIC Bio-Hub, European Molecular Biology Laboratory (EMBL) Heidelberg, Meyerhofstraße 1, 69117 Heidelberg, Germany"
+  - index: 6
+    name: "European Molecular Biology Laboratory (EMBL) Heidelberg, Meyerhofstraße 1, 69117 Heidelberg, Germany"
+  - index: 7
+    name: "Department of Computer Science, University of Freiburg, Georges-Köhler-Allee 106, 79110 Freiburg, Germany"
+  - index: 8
+    name: "Université Clermont Auvergne, AuBi platform, F-63000 Clermont-Ferrand, France"
+  - index: 9
+    name: "Simula Research Laboratory, Oslo, Norway"
 europepmc: PPR834477
 openalex: W4394565948
 git: https://github.com/beatrizserrano/bh2023-preprint

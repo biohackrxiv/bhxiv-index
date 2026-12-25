@@ -7,32 +7,71 @@ doi: 10.37044/osf.io/zah28_v3
 authors:
   - name: Eli Chadwick
     orcid: 0000-0002-0035-6475
+    affiliation: 1
   - name: Matthijs Brouwer
     orcid: 0000-0001-8183-0484
+    affiliation: 2
   - name: Kevin Schneider
     orcid: 0000-0002-2198-5262
+    affiliation: 3
   - name: Daniel Arend
     orcid: 0000-0002-2455-5938
+    affiliation: 4
   - name: Finn Bacall
     orcid: 0000-0002-0048-3300
+    affiliation: 1
   - name: Etienne Bardet
     orcid: 0009-0006-6288-4173
+    affiliation: 5
   - name: Sebastian Beier
     orcid: 0000-0002-2177-8781
+    affiliation: 6
   - name: Dominik Brilhaus
     orcid: 0000-0001-9021-3197
+    affiliation: 7
   - name: Xiaoming Hu
     orcid: 0000-0002-8318-3222
+    affiliation: 8
   - name: Emma Le Roy Pardonche
     orcid: 0009-0006-3181-0059
+    affiliation: 5
   - name: Timo Mühlhaus
     orcid: 0000-0003-3925-6778
+    affiliation: 3
   - name: Stuart Owen
     orcid: 0000-0003-2130-0865
+    affiliation: 1
   - name: Cyril Pommier
     orcid: 0000-0002-9040-8733
+    affiliation: 5
   - name: Heinrich Lukas Weil
     orcid: 0000-0003-1945-6342
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "Department of Computer Science, The University of Manchester, United Kingdom"
+    ror: "027m9bs27"
+  - index: 2
+    name: "Department of Plant Breeding, Wageningen University & Research, Netherlands"
+    ror: "04qw24q55"
+  - index: 3
+    name: "Computational Systems Biology, Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau, Germany"
+    ror: "01qrts582"
+  - index: 4
+    name: "Leibniz Institute for Plant Genetics and Crop Plant Research (IPK) Gatersleben, Germany"
+    ror: "02skbsp27"
+  - index: 5
+    name: "Université Paris-Saclay, INRAE, URGI, France"
+    ror: "003vg9w96"
+  - index: 6
+    name: "Institute of Bio- and Geosciences (IBG-4 Bioinformatics), Bioeconomy Science Center (BioSC), CEPLAS, Forschungszentrum Jülich GmbH, 52425 Jülich, Germany"
+    ror: "02nv7yv05"
+  - index: 7
+    name: "Cluster of Excellence on Plant Sciences (CEPLAS) / Heinrich-Heine-University Düsseldorf, Germany"
+    ror: "034waa237"
+  - index: 8
+    name: "Scientific Databases and Visualization, Heidelberg Institute for Theoretical Studies, 69118 Heidelberg, Germany"
+    ror: "01f7bcy98"
 wikidata: Q137438732
 europepmc: PPR1278118
 git: https://github.com/sebeier/bhe25_project28

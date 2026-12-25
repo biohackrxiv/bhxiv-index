@@ -7,13 +7,29 @@ doi: 10.37044/osf.io/4f763_v1
 authors:
   - name: David Steinberg
     orcid: 0000-0001-6683-2270
+    affiliation: 1
   - name: Maxat Kulmanov
     orcid: 0000-0003-1710-1820
+    affiliation: 3
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 4
   - name: Hirokazu Chiba
     orcid: 0000-0003-4062-8903
+    affiliation: 5
   - name: Dorothy Ellis
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Camber"
+  - index: 2
+    name: "RIKEN Center for Integrative Medical Sciences, Laboratory for Integrative Genomics"
+  - index: 3
+    name: "King Abdullah University of Science and Technology"
+  - index: 4
+    name: "Leiden University Medical Center"
+  - index: 5
+    name: "Database Center for Life Science"
 europepmc: PPR1106117
 openalex: W4415386487
 git: https://github.com/biohackathon-japan/BH25-on2vec

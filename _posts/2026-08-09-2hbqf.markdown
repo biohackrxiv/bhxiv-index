@@ -7,12 +7,25 @@ doi: 10.37044/osf.io/2hbqf_v1
 authors:
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 1
   - name: Toshiaki Katayama
     orcid: 0000-0003-2391-0384
+    affiliation: 2
   - name: Jose Emilio Labra-Gayo
     orcid: 0000-0001-8907-5348
+    affiliation: 3
   - name: Claude Nanjo
     orcid: 0009-0002-1208-8858
+    affiliation: 4
+affiliations:
+  - index: 1
+    name: "Leiden University Medical Center, The Netherlands"
+  - index: 2
+    name: "Database Center for Life Science, Japan"
+  - index: 3
+    name: "WESO Lab - University of Oviedo, Spain"
+  - index: 4
+    name: "University of Utah, USA"
 europepmc: PPR1294512
 openalex: W7202031147
 git: https://github.com/NuriaQueralt/BH25-variant-annotation-rdf

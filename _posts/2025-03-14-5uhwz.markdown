@@ -8,88 +8,244 @@ europepmc: PPR989591
 authors:
   - name: Joel Lüthi
     orcid: 0000-0003-3023-170X
+    affiliation: 1
   - name: Marvin Albert
     orcid: 0000-0003-2536-2545
+    affiliation: 2
   - name: Liviu Anita
     orcid: 0000-0001-8808-6395
+    affiliation: 3
   - name: Kola Babalola
     orcid: 0000-0003-1384-8433
+    affiliation: 3
   - name: Davis Bennett
     orcid: 0000-0001-7579-2848
+    affiliation: 4
   - name: John A. Bogovic
     orcid: 0000-0002-4829-9457
+    affiliation: 5
   - name: Lorenzo Cerrone
     orcid: 0000-0001-7337-2313
+    affiliation: 1
   - name: Rémy Dornier
     orcid: 0009-0006-1381-4582
+    affiliation: 6
   - name: Jan Eglinger
     orcid: 0000-0001-7234-1435
+    affiliation: 7
   - name: Vera Galinova
     orcid: 0009-0001-0166-0399
+    affiliation: 8
   - name: Reto Gerber
     orcid: 0000-0001-5414-8906
+    affiliation: 9
   - name: Oane Gros
     orcid: 0000-0003-2459-9858
+    affiliation: 10
   - name: Stefan Hahmann
     orcid: 0000-0002-8145-7090
+    affiliation: 11
   - name: Max Hess
     orcid: 0000-0001-9528-4445
+    affiliation: 9
   - name: Ruth Hornbachner
     orcid: 0000-0003-4912-3725
+    affiliation: 9
   - name: Dmytro Horyslavets
     orcid: 0000-0002-6780-0235
+    affiliation: 12, 13
   - name: Rachael Huxford
     orcid: 0009-0009-2686-5022
+    affiliation: 14
   - name: Daniel Krentzel
     orcid: 0000-0002-6234-7259
+    affiliation: 15
   - name: Tong LI
     orcid: 0000-0002-8240-4476
+    affiliation: 16
   - name: Luca Marconato
     orcid: 0000-0003-3198-1326
+    affiliation: 17, 18
   - name: Matthew McCormick
     orcid: 0000-0001-9475-3756
+    affiliation: 19
   - name: Franziska Moos
     orcid: 0000-0002-1852-983X
+    affiliation: 7
   - name: Filip Mroz
     orcid: 0009-0002-7021-5325
+    affiliation: 20
   - name: Bugra Özdemir
     orcid: 0000-0001-9823-0581
+    affiliation: 21
   - name: Benjamin Pavie
     orcid: 0000-0002-0249-3844
+    affiliation: 22
   - name: Eric Perlman
     orcid: 0000-0001-5542-1302
+    affiliation: 23
   - name: Maximilian Schulz
     orcid: 0009-0006-3710-6492
+    affiliation: 24
   - name: Leonardo Schwarz
     orcid: 0009-0003-1828-6924
+    affiliation: 25, 26
   - name: Hannes M. Spitz
     orcid: 0009-0003-0010-1995
+    affiliation: 27
   - name: David Stansby
     orcid: 0000-0002-1365-1908
+    affiliation: 28, 29
   - name: Fabio Steffen
     orcid: 0000-0001-8795-2212
+    affiliation: 30
   - name: Szymon Stoma
     orcid: 0000-0001-5127-8553
+    affiliation: 20, 31
   - name: Flurin Sturzenegger
     orcid: 0009-0000-1306-6605
+    affiliation: 32
   - name: Wouter-Michiel Vierdag
     orcid: 0000-0003-1666-5421
+    affiliation: 17, 33
   - name: Jonas Windhager
     orcid: 0000-0002-2111-5291
+    affiliation: 34
   - name: Kevin Yamauchi
     orcid: 0000-0002-7818-1388
+    affiliation: 35, 26
   - name: Igor Zubarev
     orcid: 0009-0008-6705-0949
+    affiliation: 8
   - name: Josh Moore
     orcid: 0000-0003-4028-811X
+    affiliation: 36, 37
   - name: Norman Rzepka
     orcid: 0000-0002-8168-7929
+    affiliation: 27
   - name: Christian Tischer
     orcid: 0000-0003-4105-1990
+    affiliation: 38
   - name: Vladimir Ulman
     orcid: 0000-0002-4270-7982
+    affiliation: 39, 40
   - name: Virginie Uhlmann
     orcid: 0000-0002-2859-9241
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "BioVisionCenter, University of Zurich, Zurich 8057, Switzerland"
+    ror: "02crff812"
+  - index: 2
+    name: "Image Analysis Hub, Institut Pasteur, Université Paris Cité, 75015 Paris, France"
+    ror: "0495fxg12"
+  - index: 3
+    name: "BioImage Archive, EMBL-EBI, Hinxton, UK"
+    ror: "02catss52"
+  - index: 4
+    name: "Independent, Würzburg, Germany"
+  - index: 5
+    name: "HHMI Janelia, Ashburn VA, USA"
+    ror: "013sk6x84"
+  - index: 6
+    name: "Bioimaging and Optics Platform (PT-BIOP), EPFL, Lausanne, Switzerland"
+    ror: "02s376052"
+  - index: 7
+    name: "Friedrich Miescher Institute for Biomedical Research (FMI), Basel, Switzerland"
+    ror: "01bmjkv45"
+  - index: 8
+    name: "Fondazione Human Technopole, Milan, Italy"
+    ror: "029gmnc79"
+  - index: 9
+    name: "Department of Molecular Life Sciences, University of Zurich, Zurich 8057, Switzerland"
+    ror: "02crff812"
+  - index: 10
+    name: "European Molecular Biology Laboratory, Cell Biology and Biophysics Unit, Heidelberg, Germany"
+    ror: "03mstc592"
+  - index: 11
+    name: "ScaDS.AI (Center for Scalable Data Analytics and Artificial Intelligence) Dresden/Leipzig"
+    ror: "01t4ttr56"
+  - index: 12
+    name: "Institute of Molecular Biology and Genetics of NASU, Ukraine"
+    ror: "01rqyr540"
+  - index: 13
+    name: "Kyiv Academic University"
+    ror: "02vrpj575"
+  - index: 14
+    name: "Minnesota Supercomputing Institute, University of Minnesota, Minneapolis, MN, USA"
+    ror: "017zqws13"
+  - index: 15
+    name: "Imaging and Modeling Unit, Institut Pasteur, Paris, France"
+    ror: "0495fxg12"
+  - index: 16
+    name: "Wellcome Sanger Institute"
+    ror: "05cy4wa09"
+  - index: 17
+    name: "European Molecular Biology Laboratory (EMBL), Genome Biology Unit, Heidelberg, Germany"
+    ror: "03mstc592"
+  - index: 18
+    name: "Division of Computational Genomics and System Genetics, German Cancer Research Center (DKFZ)"
+    ror: "04cdgtt98"
+  - index: 19
+    name: "Insight Software Consortium, North Carolina, USA"
+  - index: 20
+    name: "Histopixel, Poland"
+  - index: 21
+    name: "Euro-BioImaging, European Molecular Biology Laboratory (EMBL), Heidelberg, Germany"
+    ror: "03mstc592"
+  - index: 22
+    name: "VIB Bio Imaging Core, Gent 9052, Leuven 3000, Belgium"
+    ror: "05yn67m85"
+  - index: 23
+    name: "Yikes LLC, Baltimore, MD"
+  - index: 24
+    name: "Institute of Human Biology (IHB), Roche Pharma Research and Early Development, Roche Innovation Center Basel, Basel, Switzerland"
+    ror: "00by1q217"
+  - index: 25
+    name: "Functional Genomics Center Zurich, ETH Zurich | UZH"
+  - index: 26
+    name: "Swiss Institute of Bioinformatics"
+    ror: "002n09z45"
+  - index: 27
+    name: "scalable minds GmbH, Potsdam, Germany"
+  - index: 28
+    name: "Department of Mechanical Engineering, University College London, London, United Kingdom"
+    ror: "02jx3x895"
+  - index: 29
+    name: "Advanced Research Computing Centre, University College London, United Kingdom"
+    ror: "02jx3x895"
+  - index: 30
+    name: "University Children’s Hospital Zurich"
+    ror: "035vb3h42"
+  - index: 31
+    name: "ScopeM, ETH Zurich, Switzerland"
+    ror: "05a28rw58"
+  - index: 32
+    name: "Center for Microscopy and Image Analysis, University of Zurich, Zurich 8057, Switzerland"
+    ror: "02crff812"
+  - index: 33
+    name: "Heidelberg University, Faculty of Biosciences, Heidelberg, Germany"
+    ror: "04rcqnp59"
+  - index: 34
+    name: "SciLifeLab BioImage Informatics Unit, Department of Information Technology, Uppsala University, Uppsala, Sweden"
+    ror: "04ev03g22"
+  - index: 35
+    name: "Department of Biosystems Science and Engineering, ETH Zurich"
+    ror: "05a28rw58"
+  - index: 36
+    name: "Open Microscopy Environment (OME)"
+  - index: 37
+    name: "German BioImaging e.V., Germany"
+    ror: "05tpnw772"
+  - index: 38
+    name: "Data Science Centre, EMBL Heidelberg"
+    ror: "03mstc592"
+  - index: 39
+    name: "Central European Institute of Technology, Masaryk University, Brno, Czech Republic"
+    ror: "009nz6031"
+  - index: 40
+    name: "IT4Innovations VSB – Technical University of Ostrava, Ostrava, Czech Republic"
+    ror: "05x8mcb75"
 wikidata: Q136768514
 git: https://github.com/jluethi/2024-ome-ngff-workflows-hackathon
 image: /assets/images/figures/5uhwz_v2/figure1.png

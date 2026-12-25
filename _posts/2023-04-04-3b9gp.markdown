@@ -7,19 +7,42 @@ doi: 10.37044/osf.io/3b9gp
 authors:
   - name: Ginger Tsueng
     orcid: 0000-0001-9536-9115
+    affiliation: 1
   - name: Sahar Frika
+    affiliation: 2
   - name: Alasdair J. G. Gray
     orcid: 0000-0002-5711-4872
+    affiliation: 3
   - name: Marcos Casado Barbero
     orcid: 0000-0002-7747-6256
+    affiliation: 4
   - name: Alban Gaignard
     orcid: 0000-0002-3597-8557
+    affiliation: 2
   - name: Ivan Mičetić
     orcid: 0000-0003-1691-8425
+    affiliation: 5
   - name: Leyla Jael Castro
     orcid: 0000-0003-3986-0510
+    affiliation: 6
   - name: Nick Juty
     orcid: 0000-0002-2036-8350
+    affiliation: 7
+affiliations:
+  - index: 1
+    name: "The Scripps Research institute"
+  - index: 2
+    name: "Centre national de la recherche scientifique"
+  - index: 3
+    name: "Heriot-Watt University/TPXImpact"
+  - index: 4
+    name: "EMBL-EBI"
+  - index: 5
+    name: "University of Padua"
+  - index: 6
+    name: "ZB MED Information Centre for Life Sciences"
+  - index: 7
+    name: "University of Machester"
 europepmc: PPR640898
 openalex: W4362544143
 git: https://github.com/gtsueng/biohackathon_project5_report

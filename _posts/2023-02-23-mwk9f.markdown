@@ -8,20 +8,44 @@ wikidata: Q117715424
 authors:
   - name: Flora D'Anna
     orcid: 0000-0003-4665-6673
+    affiliation: 1
   - name: Zahra Waheed
     orcid: 0000-0002-7224-5280
+    affiliation: 2
   - name: Anliat Mohamed
     orcid: 0000-0002-1105-8262
+    affiliation: 3
   - name: Dipayan Gupta
     orcid: 0000-0001-8753-7369
+    affiliation: 4
   - name: Pedram A Keyvani
+    affiliation: 5
   - name: Rafael Andrade Buono
     orcid: 0000-0002-6675-3836
+    affiliation: 1
   - name: Sara El-Gebali
     orcid: 0000-0003-1378-5495
+    affiliation: 7
   - name: Sveinung Gundersen
     orcid: 0000-0001-9888-7954
+    affiliation: 6
   - name: Vahid Kiani
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "VIB-UGent Center for Plant Systems Biology, Ghent, Belgium"
+  - index: 2
+    name: "European Nucleotide Archive, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire, CB10 1SD, United Kingdom"
+  - index: 3
+    name: "CNRS, Institut Français de Bioinformatique, IFB-core, UAR 3601, Evry, France"
+  - index: 4
+    name: "Biosamples, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridgeshire, CB10 1SD, United Kingdom"
+  - index: 5
+    name: "University of Bergen (Computational Biology Unit), Datablokk 5th Floor, Thormøhlensgate 55 N-5008 Bergen, Bergen, Norway"
+  - index: 6
+    name: "Centre for Bioinformatics, University of Oslo, Boks 1072 Blindern, NO-0316 OSLO, Norway"
+  - index: 7
+    name: "Department of Immunology, Genetics and Pathology, SciLifeLab Data Centre, SciLifeLab, Tomtebodavägen 23, 171 65 Solna, Sweden"
 europepmc: PPR620985
 openalex: W4321601154
 git: https://github.com/elixir-europe/biohackathon-projects-2022/tree/main/27

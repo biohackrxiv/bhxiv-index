@@ -7,38 +7,82 @@ doi: 10.37044/osf.io/etp3g_v1
 authors:
   - name: Eva Martin del Pico
     orcid: 0000-0001-8324-2897
+    affiliation: 1
   - name: Fotis E. Psomopoulos
     orcid: 0000-0002-0222-4273
+    affiliation: 2
   - name: Laura Portell-Silva
     orcid: 0000-0003-0390-3208
+    affiliation: 1
   - name: Renato Alves
     orcid: 0000-0002-7212-0234
+    affiliation: 3
   - name: Sebastien Moretti
     orcid: 0000-0003-3947-488X
+    affiliation: 4
   - name: Shoaib Sufi
     orcid: 0000-0001-6390-2616
+    affiliation: 5
   - name: Adel Kamel Eddine Bouhraoua
     orcid: 0000-0001-9531-6339
+    affiliation: 6
   - name: David Steinberg
     orcid: 0000-0001-6683-2270
+    affiliation: 7
   - name: Gavin Farrell
     orcid: 0000-0001-5166-8551
+    affiliation: 8
   - name: Maria Tsontaki
     orcid: 0009-0003-8414-6241
+    affiliation: 9
   - name: Rafael Andrade Buono
     orcid: 0000-0002-6675-3836
+    affiliation: 9
   - name: Sebastian Beier
     orcid: 0000-0002-2177-8781
+    affiliation: 10
   - name: Daniel Garijo
     orcid: 0000-0003-0454-7145
+    affiliation: 11
   - name: José María Fernández
     orcid: 0000-0002-4806-5140
+    affiliation: 1
   - name: Mariia Steeghs-Turchina
     orcid: 0000-0002-0852-4752
+    affiliation: 12
   - name: Mihail Anton
     orcid: 0000-0002-7753-9042
+    affiliation: 13
   - name: Magnus Palmblad
     orcid: 0000-0002-5865-8994
+    affiliation: 12
+affiliations:
+  - index: 1
+    name: "Barcelona Supercomputing Center"
+  - index: 2
+    name: "Aristotle University of Thessaloniki"
+  - index: 3
+    name: "European Molecular Biology Laboratory (EMBL)"
+  - index: 4
+    name: "SIB Swiss Institute of Bioinformatics"
+  - index: 5
+    name: "University of Manchester"
+  - index: 6
+    name: "University of Padova"
+  - index: 7
+    name: "University of California, Santa Cruz"
+  - index: 8
+    name: "European Bioinformatics Institute"
+  - index: 9
+    name: "Vlaams Instituut voor Biotechnologie"
+  - index: 10
+    name: "Forschungszentrum Jülich"
+  - index: 11
+    name: "Universidad Politécnica de Madrid"
+  - index: 12
+    name: "Leiden University Medical Center (LUMC)"
+  - index: 13
+    name: "ELIXIR Hub, Chalmers University of Technology"
 europepmc: PPR1051834
 openalex: W4412472427
 git: https://github.com/EvaMart/bh24-project5-report

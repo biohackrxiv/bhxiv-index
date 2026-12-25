@@ -7,12 +7,23 @@ doi: 10.37044/osf.io/p87z6_v1
 authors:
   - name: Vijay Subramoniam
     orcid: 0009-0000-1394-2513
+    affiliation: 1
   - name: Yasunori Yamamoto
     orcid: 0000-0002-6943-6887
+    affiliation: 2
   - name: Takatomo Fujisawa
     orcid: 0000-0001-8978-3344
+    affiliation: 2
   - name: Evan Bolton
     orcid: 0000-0002-5959-6190
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "EMBL-EBI"
+  - index: 2
+    name: "BioData Science Initiative (BSI), NIG"
+  - index: 3
+    name: "National Center for Biotechnology Information, USA"
 europepmc: PPR1323240
 openalex: W7213774049
 git: https://github.com/biohackathon-japan/BH26-database-identifiers

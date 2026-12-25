@@ -7,12 +7,26 @@ doi: 10.37044/osf.io/dqm3j_v1
 authors:
   - name: Russell Y. Neches
     orcid: 0000-0002-2055-8381
+    affiliation: 1
   - name: Shuichi Kawashima
     orcid: 0000-0001-7883-3756
+    affiliation: 2
   - name: Toshiaki Katayama
     orcid: 0000-0003-2391-0384
+    affiliation: 2
   - name: Gos Micklem
     orcid: 0000-0002-6883-6168
+    affiliation: 3, 2
+affiliations:
+  - index: 1
+    name: "Institute for Chemical Research, Kyoto University, Kyoto, Japan"
+    ror: "02kpeqv85"
+  - index: 2
+    name: "National Institute of Genetics, Chiba, Japan"
+    ror: "018q2r417"
+  - index: 3
+    name: "Department of Genetics, University of Cambridge, Cambridge, UK"
+    ror: "013meh722"
 europepmc: PPR1322360
 wikidata: Q141500170
 openalex: W7213559782

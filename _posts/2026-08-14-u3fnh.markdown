@@ -7,26 +7,67 @@ doi: 10.37044/osf.io/u3fnh_v2
 authors:
   - name: Meike Bünger
     orcid: 0009-0002-7664-0058
+    affiliation: 1
   - name: Ola Spjuth
     orcid: 0000-0002-8083-2864
+    affiliation: 2, 3
   - name: Nikita Churikov
     orcid: 0009-0001-5548-0561
+    affiliation: 4
   - name: Jonne Rietdijk
     orcid: 0000-0003-3799-6684
+    affiliation: 2, 3
   - name: Jente Houweling
     orcid: 0009-0005-3680-0645
+    affiliation: 5, 6
   - name: Wolmar Nyberg Åkerström
     orcid: 0000-0002-3890-6620
+    affiliation: 3, 7
   - name: Ogunleye Adeolu
     orcid: 0000-0001-6763-4807
+    affiliation: 8
   - name: Penny Nymark
     orcid: 0000-0002-3435-7775
+    affiliation: 9
   - name: Petru Niga
     orcid: 0000-0003-0195-3850
+    affiliation: 10
   - name: Cleo Tebby
     orcid: 0000-0003-3470-157X
+    affiliation: 11
   - name: Egon Willighagen
     orcid: 0000-0001-7542-0286
+    affiliation: 6
+affiliations:
+  - index: 1
+    name: "Stichting Health-RI, Utrecht, The Netherlands"
+  - index: 2
+    name: "Dept of Pharmaceutical Biosciences, Uppsala University, Uppsala, Sweden"
+    ror: "048a87296"
+  - index: 3
+    name: "Science for Life Laboratory, Uppsala, Sweden"
+    ror: "04ev03g22"
+  - index: 4
+    name: "Dept of Immunology, Genetics and Pathology, Uppsala University, Uppsala, Sweden"
+    ror: "048a87296"
+  - index: 5
+    name: "RIVM, Bilthoven, The Netherlands"
+  - index: 6
+    name: "Dept of Translational Genomics, Maastricht University, Maastricht, The Netherlands"
+    ror: "02jz4aj89"
+  - index: 7
+    name: "National Bioinformatics Infrastructure Sweden, Sweden"
+    ror: "00enajs79"
+  - index: 8
+    name: "Dept of Organismal Biology, Uppsala University, Uppsala, Sweden"
+    ror: "048a87296"
+  - index: 9
+    name: "Institute of Environmental Health, Karolinska Institutet, Stockholm, Sweden"
+    ror: "056d84691"
+  - index: 10
+    name: "Chemical Processes and Pharmaceutical Development, RISE Research Institute of Sweden, Sweden"
+  - index: 11
+    name: "New approaches and models for human health and environmental safety unit, Ineris, Verneuil-en-Halatte, France"
 europepmc: PPR1361333
 git: https://github.com/TGX-UM/INTOXICOM_Workshop_3
 image: /assets/images/figures/u3fnh_v1/SciLifeLabServe.png

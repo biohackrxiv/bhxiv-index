@@ -7,11 +7,20 @@ doi: 10.37044/osf.io/spf3q
 authors:
   - name: Naoya Oec
     orcid: 0000-0002-7491-4994
+    affiliation: 1
   - name: Tetsuya Hirota
+    affiliation: 1
   - name: Ryo Nozu
     orcid: 0000-0002-1099-3152
+    affiliation: 2
   - name: Hidemasa Bono
     orcid: 0000-0003-4413-0651
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Dogrun Inc, Shizuoka, Japan"
+  - index: 2
+    name: "Graduate School of Integrated Sciences for Life, Hiroshima University, Hiroshima, Japan"
 europepmc: PPR748445
 openalex: W4388205473
 git: https://github.com/bonohu/BH23.9report

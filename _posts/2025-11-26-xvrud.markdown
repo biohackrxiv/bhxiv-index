@@ -9,16 +9,39 @@ wikidata: Q137164507
 authors:
   - name: Adrián Díaz
     orcid: 0000-0003-0165-1318
+    affiliation: 1, 2
   - name: Natalia Tichshenko
     orcid: 0000-0001-7914-0759
+    affiliation: 3, 4, 5
   - name: Mahfouz Shehu
     orcid: 0009-0002-9470-0368
+    affiliation: 6
   - name: Elyse Cheng
     orcid: 0009-0007-6402-9709
+    affiliation: 8
   - name: Yusuf Shehu
     orcid: 0009-0009-3732-7051
+    affiliation: 7
   - name: Pathmanaban Ramasamy
     orcid: 0000-0003-4039-5230
+    affiliation: 1, 2, 3, 4, 5
+affiliations:
+  - index: 1
+    name: "Interuniversity Institute of Bioinformatics in Brussels, VUB/ULB, Brussels 1050, Belgium"
+  - index: 2
+    name: "Structural Biology Brussels, Vrije Universiteit Brussel, Brussels 1050, Belgium"
+  - index: 3
+    name: "Department of Biomolecular Medicine, Ghent University, Ghent 9000, Belgium"
+  - index: 4
+    name: "VIB-UGent Center for Medical Biotechnology, VIB, Ghent 9000,Belgium"
+  - index: 5
+    name: "VIB Structural Biology Research Centre, Brussels 1050, Belgium"
+  - index: 6
+    name: "EMBL-EBI, Wellcome Genome Campus, Hinxton, Cambridgeshire, CB10 1SD, United Kingdom"
+  - index: 7
+    name: "Computer Science department, Ahmadu Bello University, Community Market, Zaria 810211, Kaduna, Nigeria"
+  - index: 8
+    name: "St Hilda's College, University of Oxford, Cowley Place, Oxford, OX4 1DY, United Kingdom"
 openalex: W7106732968
 git: https://github.com/Bio2Byte/biohackathon-eu-2025-group-22
 image: /assets/images/figures/xvrud_v1/poster.jpg

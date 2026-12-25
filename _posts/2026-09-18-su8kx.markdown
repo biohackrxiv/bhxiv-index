@@ -7,8 +7,15 @@ doi: 10.37044/osf.io/su8kx_v1
 authors:
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 1
   - name: Daniel Puthawala
     orcid: 0000-0002-1823-7124
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Leiden University Medical Center, The Netherlands"
+  - index: 2
+    name: "Nationwide Children's Hospital, USA"
 europepmc: PPR1322359
 wikidata: Q141499970
 git: https://github.com/biohackathon-japan/BH26-variants-clintrials

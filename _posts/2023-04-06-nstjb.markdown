@@ -7,19 +7,36 @@ doi: 10.37044/osf.io/nstjb
 authors:
   - name: Johan Viklund
     orcid: 0000-0003-1984-8522
+    affiliation: 1
   - name: Stefan Negru
     orcid: 0000-0002-6544-5022
+    affiliation: 2
   - name: Silva Bahena
     orcid: 0000-0002-2734-0449
+    affiliation: 3
   - name: Dimitrios Bampalikis
     orcid: 0000-0002-2078-3079
+    affiliation: 1
   - name: Joshua Baskaran
+    affiliation: 4
   - name: Marcos Casado Barbero
     orcid: 0000-0002-7747-6256
+    affiliation: 3
   - name: Betül Eren Keskin
     orcid: 0000-0003-2439-2558
+    affiliation: 1
   - name: Shreyas Shivakumara
     orcid: 0009-0006-8443-9839
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "National Bioinformatics Infrastructure Sweden (NBIS), Uppsala University, SciLifeLab, ICM - Department of Cell and Molecular Biology, Uppsala, Sweden."
+  - index: 2
+    name: "CSC – IT CENTER FOR SCIENCE, Espoo, Finland"
+  - index: 3
+    name: "European Molecular Biology Laboratory - European Bioinformatics Institute (EMBL-EBI), Hinxton CB10 1SD, UK."
+  - index: 4
+    name: "ELIXIR Norway, Department for Informatics, University of Olso, Olso, Norway"
 europepmc: PPR642149
 openalex: W4362672922
 git: https://github.com/neicnordic/sda-dashboard

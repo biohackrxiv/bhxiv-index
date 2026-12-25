@@ -8,30 +8,72 @@ wikidata: Q124400147
 authors:
   - name: Daniel Arend
     orcid: 0000-0002-2455-5938
+    affiliation: 1
   - name: Alessio Del Conte
     orcid: 0000-0002-8052-3519
+    affiliation: 2
   - name: Manuel Feser
     orcid: 0000-0001-6546-1818
+    affiliation: 1
   - name: Yojana Gadiya
     orcid: 0000-0002-7683-0452
+    affiliation: 3, 4
   - name: Alban Gaignard
     orcid: 0000-0002-3597-8557
+    affiliation: 5
   - name: Leyla Jael Castro
     orcid: 0000-0003-3986-0510
+    affiliation: 6
   - name: Ivan Mičetić
     orcid: 0000-0003-1691-8425
+    affiliation: 2
   - name: Sebastien Moretti
     orcid: 0000-0003-3947-488X
+    affiliation: 7, 8
   - name: Steffen Neumann
     orcid: 0000-0002-7899-7192
+    affiliation: 9, 10
   - name: Noura Rayya
     orcid: 0009-0001-5998-5030
+    affiliation: 11
   - name: Ginger Tsueng
     orcid: 0000-0001-9536-9115
+    affiliation: 12
   - name: Egon Willighagen
     orcid: 0000-0001-7542-0286
+    affiliation: 13
   - name: Ulrike Wittig
     orcid: 0000-0002-9077-5664
+    affiliation: 14
+affiliations:
+  - index: 1
+    name: "Leibniz Institute for Plant Genetics and Crop Plant Research (IPK) Gatersleben, Germany"
+  - index: 2
+    name: "Department of Biomedical Sciences, University of Padua"
+  - index: 3
+    name: "Fraunhofer Institute for Translational Medicine and Pharmacology, Germany"
+  - index: 4
+    name: "Bonn-Aachen International Center for Information Technology (B-IT), University of Bonn, 53113 Bonn, Germany"
+  - index: 5
+    name: "University of Nantes, CNRS, INSERM, l’institut du thorax, F-44000 Nantes, France"
+  - index: 6
+    name: "ZB MED Information Centre for Life Sciences"
+  - index: 7
+    name: "SIB Swiss Institute of Bioinformatics, Vital-IT group, Lausanne"
+  - index: 8
+    name: "Department of Ecology and Evolution, University of Lausanne"
+  - index: 9
+    name: "Leibniz Institute of Plant Biochemistry (IPB)"
+  - index: 10
+    name: "German Centre for Integrative Biodiversity Research (iDiv) Halle-Jena-Leipzig"
+  - index: 11
+    name: "Friedrich-Schiller-Universität (FSU) Jena, Germany"
+  - index: 12
+    name: "The Scripps Research Institute"
+  - index: 13
+    name: "Department of Bioinformatics - BiGCaT, NUTRIM, Maastricht University"
+  - index: 14
+    name: "Heidelberg Institute for Theoretical Studies, Heidelberg, Germany"
 europepmc: PPR799206
 openalex: W4391400112
 git: https://github.com/arendd/biohackathon-projects-2023

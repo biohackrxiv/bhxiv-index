@@ -8,12 +8,23 @@ wikidata: Q131538082
 authors:
   - name: Daniel Fernández Álvarez
     orcid: 0000-0002-8666-7660
+    affiliation: 1
   - name: Yasunori Yamamoto
     orcid: 0000-0002-6943-6887
+    affiliation: 2
   - name: Jose Emilio Labra-Gayo
     orcid: 0000-0001-8907-5348
+    affiliation: 1
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "Weso Research Group, University of Oviedo, Spain."
+  - index: 2
+    name: "Database Center for Life Science (DBCLS), ROIS-DS, Kashiwa, Chiba, Japan"
+  - index: 3
+    name: "Department of Medical Informatics, University of Amsterdam, The Netherlands."
 europepmc: PPR952822
 openalex: W4405219441
 git: https://github.com/biohackathon-japan/bh24-getting-shapes-from-large-rdf-inputs

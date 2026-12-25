@@ -7,8 +7,20 @@ doi: 10.37044/osf.io/9jau6_v1
 authors:
   - name: Nishad Thalhath
     orcid: 0000-0001-9845-9714
+    affiliation: 1
   - name: Kozo Nishida
     orcid: 0000-0001-8501-7319
+    affiliation: 2, 3
+affiliations:
+  - index: 1
+    name: "RIKEN Center for Integrative Medical Sciences, Yokohama, Japan"
+    ror: "04mb6s476"
+  - index: 2
+    name: "RIKEN Center for Biosystems Dynamics Research, Kobe, Japan"
+    ror: "023rffy11"
+  - index: 3
+    name: "Tokyo University of Agriculture and Technology, Koganei, Japan"
+    ror: "00qg0kr10"
 europepmc: PPR1093478
 openalex: W4414620886
 git: https://github.com/biohackathon-japan/BH25-srake

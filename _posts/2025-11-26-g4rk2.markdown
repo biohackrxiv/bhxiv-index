@@ -8,105 +8,225 @@ europepmc: PPR1126462
 authors:
   - name: Mina P. Peyton
     orcid: 0000-0002-0250-1429
+    affiliation: 1
   - name: Cheng-Han Chung
     orcid: 0000-0003-3722-2101
+    affiliation: 2
   - name: Samarpan Mohanty
     orcid: 0009-0001-1309-7425
+    affiliation: 3
   - name: Van Q. Truong
     orcid: 0000-0002-5485-1818
+    affiliation: 4
   - name: Andrew Scouten
     orcid: 0009-0004-6418-7158
+    affiliation: 5
   - name: Sangeeta Shukla
     orcid: 0000-0002-3727-9602
+    affiliation: 6
   - name: Chantera Lazard
     orcid: 0009-0006-1367-3812
+    affiliation: 7
   - name: Daniall Masood
     orcid: 0000-0001-7441-1628
+    affiliation: 8
   - name: John D. Murphy
     orcid: 0000-0002-7714-9976
+    affiliation: 9
   - name: Anne Ketter
+    affiliation: 10
   - name: Taha Mohseni Ahooyi
     orcid: 0000-0003-0262-6413
+    affiliation: 6
   - name: Viren R. Amin
+    affiliation: 11
   - name: Arshi Arora
     orcid: 0000-0002-4040-1787
+    affiliation: 12
   - name: J. Allen Baron
     orcid: 0000-0002-0593-3569
+    affiliation: 13
   - name: Fateema Bazzi
     orcid: 0009-0002-8160-4262
+    affiliation: 14
   - name: Arun Bondali
+    affiliation: 15
   - name: Nishat Anjum Bristy
     orcid: 0000-0002-8649-7390
+    affiliation: 16
   - name: E. Kathleen Carter
     orcid: 0000-0002-5083-0614
+    affiliation: 2
   - name: Yibei Chen
     orcid: 0000-0003-2882-0900
+    affiliation: 17
   - name: Jean-Paul Courneya
     orcid: 0000-0001-9014-649X
+    affiliation: 18
   - name: Camille Daniels
     orcid: 0000-0002-5227-5394
+    affiliation: 19
   - name: Marcin J. Domagalski
     orcid: 0000-0002-2579-9133
+    affiliation: 20
   - name: Victor Felix
     orcid: 0000-0002-9773-0629
+    affiliation: 13
   - name: Vivien W. Ho
     orcid: 0000-0002-2992-0252
+    affiliation: 21
   - name: Michelle Holko
     orcid: 0000-0001-9325-4082
+    affiliation: 10
   - name: Toshiaki Katayama
     orcid: 0000-0003-2391-0384
+    affiliation: 22
   - name: Yaphet Kebede
     orcid: 0000-0002-5046-0246
+    affiliation: 2
   - name: Mariia Kim
     orcid: 0009-0002-5733-1495
+    affiliation: 8
   - name: Raghavendra Kini
+    affiliation: 15
   - name: Carmen Lidia Diaz Soria
     orcid: 0000-0003-1793-1074
+    affiliation: 21
   - name: Anurag Limdi
     orcid: 0000-0002-4891-8254
+    affiliation: 21
   - name: Shakuntala Mitra
     orcid: 0000-0003-4014-903X
+    affiliation: 23
   - name: Evan Molinelli
     orcid: 0009-0001-3821-2549
+    affiliation: 24
   - name: Evan Morris
     orcid: 0009-0006-1496-2771
+    affiliation: 2
   - name: Aymen Maqsood Mulbagal
     orcid: 0009-0006-5874-4338
+    affiliation: 25
   - name: Bijan Paul
     orcid: 0000-0003-3685-6575
+    affiliation: 26
   - name: Seeta Ramaraju Pericherla
     orcid: 0009-0008-6462-8688
+    affiliation: 27
   - name: Kara Quaid
     orcid: 0000-0002-4725-322X
+    affiliation: 28
   - name: Radu Robotin
     orcid: 0009-0007-0201-4368
+    affiliation: 29
   - name: Polina Rusina
     orcid: 0000-0001-7917-3120
+    affiliation: 21
   - name: Irene Lopez Santiago
     orcid: 0000-0002-2417-7324
+    affiliation: 21
   - name: Ben Stear
     orcid: 0000-0003-2972-0354
+    affiliation: 6
   - name: Karthick Subramanian
     orcid: 0000-0001-7879-1832
+    affiliation: 27
   - name: Shilpa Sundar
     orcid: 0000-0003-4097-3395
+    affiliation: 30
   - name: Likhitha Surapaneni
     orcid: 0000-0002-0575-7673
+    affiliation: 27
   - name: Deanne M. Taylor
     orcid: 0000-0002-3302-4610
+    affiliation: 31
   - name: Simone Weyand
     orcid: 0000-0002-7965-0895
+    affiliation: 27
   - name: Benjamin Wingfield
     orcid: 0000-0002-2913-0779
+    affiliation: 27
   - name: Christine Withers
     orcid: 0009-0005-5428-7822
+    affiliation: 21
   - name: David Yu Yuan
     orcid: 0000-0003-1075-1628
+    affiliation: 27
   - name: Emily Richardson
+    affiliation: 32
   - name: Beryl Rabindran
     orcid: 0000-0002-2937-7798
+    affiliation: 32
   - name: Ben Busby
     orcid: 0000-0001-5267-4988
+    affiliation: 33
+affiliations:
+  - index: 1
+    name: "Bioinformatics and Computational Biosciences Branch,OCICB,NIAID,NIH,Bethesda,MD,USA"
+  - index: 2
+    name: "Renaissance Computing Institute,University of North Carolina-Chapel Hill,Chapel Hill,NC,USA"
+  - index: 3
+    name: "University of Nebraska-Lincoln,Lincoln,NE,USA"
+  - index: 4
+    name: "Institute for Biomedical Informatics,University of Pennsylvania,Philadelphia,PA,USA"
+  - index: 5
+    name: "Texas State University,San Marcos,TX,USA"
+  - index: 6
+    name: "Department of Biomedical and Health Informatics,Children’s Hospital of Philadelphia,Philadelphia,PA,USA"
+  - index: 7
+    name: "Northeastern University Boston,Boston,MA,USA"
+  - index: 8
+    name: "The George Washington University, Washington,DC,USA"
+  - index: 9
+    name: "EPAM Systems, Newtown,PA,USA"
+  - index: 10
+    name: "Computercraft Corporation,Washington DC,USA"
+  - index: 11
+    name: "BioSkryb Genomics,Durham,NC,USA"
+  - index: 12
+    name: "Volastra Therapeutics,New York,NY,USA"
+  - index: 13
+    name: "Institute for Genome Sciences,University of Maryland School of Medicine,Baltimore,MD,USA"
+  - index: 14
+    name: "Independent Researcher,Ann Arbor,MI,USA"
+  - index: 15
+    name: "Astrazeneca,Gaithersburg,MD,USA"
+  - index: 16
+    name: "Carnegie Mellon University,Pittsburgh,PA,USA"
+  - index: 17
+    name: "McGovern Institute for Brain Research,Massachusetts Institute of Technology,Cambridge,MA,USA"
+  - index: 18
+    name: "Center for Vaccine Development and Global Health,University of Maryland School of Medicine,Baltimore,MD,USA"
+  - index: 19
+    name: "Medical Device Innovation Consortium,Arlington,VA,USA"
+  - index: 20
+    name: "ICF International,Reston,VA,USA"
+  - index: 21
+    name: "Open Targets,European Molecular Biology Laboratory,EBI,Hinxton,UK"
+  - index: 22
+    name: "Database Center for Life Science,Japan"
+  - index: 23
+    name: "Johns Hopkins University,Baltimore,MD,USA"
+  - index: 24
+    name: "Chan Zuckerberg Initiative,Redwood City,CA,USA"
+  - index: 25
+    name: "Northeastern University,Boston,MA,USA"
+  - index: 26
+    name: "School of Computing,University of Nebraska-Lincoln,Lincoln,NE,USA"
+  - index: 27
+    name: "European Molecular Biology Laboratory,EBI,Wellcome Genome Campus,Hinxton,CB10 1SD,UK"
+  - index: 28
+    name: "Children’s Tumor Foundation,New York,NY,USA"
+  - index: 29
+    name: "CloudR Solutions,North Potomac,MD,USA"
+  - index: 30
+    name: "Carolina Health Informatics Program,University of North Carolina at Chapel Hill,NC,USA"
+  - index: 31
+    name: "Department of Biomedical and Health Informatics,Children’s Hospital of Philadelphia,University of Pennsylvania Perelman Medical School,Philadelphia,PA,USA"
+  - index: 32
+    name: "Amazon Web Services,Arlington,VA,USA"
+  - index: 33
+    name: "NVIDIA,CA,USA"
 openalex: W4416696036
 git: https://github.com/mppeyton/NVIDIA_AWS_ODP_Hackathon_Manuscript
 description: "Knowledge graphs (KGs) and large language models (LLMs) are increasingly applied in biomedical research; however, LLMs' tendency to hallucinate and lack of…"

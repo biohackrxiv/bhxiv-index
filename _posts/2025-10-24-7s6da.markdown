@@ -7,18 +7,46 @@ doi: 10.37044/osf.io/7s6da_v1
 authors:
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 1
   - name: Yasunori Yamamoto
     orcid: 0000-0002-6943-6887
+    affiliation: 2
   - name: Robert Hoehndorf
     orcid: 0000-0001-8149-5890
+    affiliation: 4
   - name: David Steinberg
     orcid: 0000-0001-6683-2270
+    affiliation: 5
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 6
   - name: Julie Koblitz
+    affiliation: 7
   - name: Takeru Nakazato
     orcid: 0000-0002-0706-2867
+    affiliation: 3
   - name: Shuya Ikeda
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Micelio, Ekeren, BE"
+  - index: 2
+    name: "Database Center for Life Science: Kashiwa, Chiba, JP"
+    ror: "044rwnt51"
+  - index: 3
+    name: "Biological Resource Center, NITE (NBRC), National Institute of Technology and Evaluation (NITE)"
+    ror: "044jdke57"
+  - index: 4
+    name: "Computer, Electrical and Mathematical Sciences & Engineering Division, King Abdullah University of Science and Technology, 4700 KAUST, 23955 Thuwal, Saudi Arabia"
+    ror: "01q3tbs38"
+  - index: 5
+    name: "Camber"
+  - index: 6
+    name: "Leiden University Medical Center: Leiden, NL"
+    ror: "05xvt9f17"
+  - index: 7
+    name: "Leibniz Institute DSMZ – German Collection of Microorganisms and Cell Cultures: Braunschweig, DE"
+    ror: "02tyer376"
 wikidata: Q136644078
 europepmc: PPR1107629
 git: https://github.com/biohackathon-japan/BH25-wikiblitz

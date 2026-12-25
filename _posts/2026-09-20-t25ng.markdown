@@ -7,24 +7,48 @@ doi: 10.37044/osf.io/t25ng_v2
 authors:
   - name: Akira R Kinjo
     orcid: 0000-0002-4006-8208
+    affiliation: 1
   - name: Kozo Nishida
     orcid: 0000-0001-8501-7319
+    affiliation: 2
   - name: Shuichi Kawashima
     orcid: 0000-0001-7883-3756
+    affiliation: 3
   - name: Yuki Moriya
     orcid: 0000-0001-8195-5893
+    affiliation: 3
   - name: Takatomo Fujisawa
     orcid: 0000-0001-8978-3344
+    affiliation: 4
   - name: Yasuhiro Tanizawa
     orcid: 0000-0002-6294-3309
+    affiliation: 4
   - name: Priscilla Joanne
+    affiliation: 5
   - name: Yoko Okabeppu
+    affiliation: 6
   - name: Shuya Ikeda
     orcid: 0000-0002-1357-5159
+    affiliation: 3
   - name: Toyofumi Fujiwara
     orcid: 0000-0002-0170-9172
+    affiliation: 3
   - name: Yasunori Yamamoto
     orcid: 0000-0002-6943-6887
+    affiliation: 3
+affiliations:
+  - index: 1
+    name: "Anima Machina G.K., Osaka, Japan"
+  - index: 2
+    name: "RIKEN Center for Biosystems Dynamics Research, Kobe, Japan"
+  - index: 3
+    name: "Database Division for Life Science, BioData Science Initiative (BSI), National Institute of Genetics, Research Organization of Information and Systems, Chiba, Japan"
+  - index: 4
+    name: "Bioinformation and DDBJ Center, National Institute of Genetics, Research Organization of Information and Systems, Mishima, Japan"
+  - index: 5
+    name: "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo, Japan"
+  - index: 6
+    name: "OKBP, Inc., Yokohama, Japan"
 wikidata: Q141507845
 europepmc: PPR1326048
 openalex: W7213773590

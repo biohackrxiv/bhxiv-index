@@ -8,12 +8,26 @@ doi: 10.37044/osf.io/qd5sz_v1
 authors:
   - name: Ryo Mameda
     orcid: 0009-0007-5830-6482
+    affiliation: 1
   - name: Hyeokjin Kwon
     orcid: 0000-0003-1088-0446
+    affiliation: 2
   - name: Pitiporn Noisagul
     orcid: 0000-0001-5351-9998
+    affiliation: 3
   - name: Sora Yonezawa
     orcid: 0009-0004-1874-3117
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "Hiroshima University"
+    ror: "03t78wx29"
+  - index: 2
+    name: "University of Potsdam"
+    ror: "03bnmw459"
+  - index: 3
+    name: "Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM), Faculty of Medicine, Chiang Mai University, Chiang Mai, Thailand"
+    ror: "05m2fqn25"
 wikidata: Q136434653
 europepmc: PPR1093479
 openalex: W4414620899

@@ -7,75 +7,167 @@ doi: 10.37044/osf.io/uf7d3
 authors:
   - name: Benjamin Rombaut
     orcid: 0000-0002-4022-715X
+    affiliation: 1, 2, 3
   - name: Lotte Pollaris
     orcid: 0000-0002-0262-0540
+    affiliation: 1, 2, 3
   - name: Chananchida Sang-aram
+    affiliation: 1, 2, 3
   - name: Michiel Ver Cruysse
+    affiliation: 1, 3
   - name: Robrecht Cannoodt
     orcid: 0000-0003-3641-729X
+    affiliation: 5, 1, 2
   - name: Frank Vernaillen
+    affiliation: 4
   - name: Arne Defauw
+    affiliation: 4
   - name: Julien Mortier
+    affiliation: 4
   - name: Mayar Ali
+    affiliation: 18, 19
   - name: Kresimir Bestak
     orcid: 0009-0009-8245-9846
+    affiliation: 6
   - name: Quentin Blampey
     orcid: 0000-0002-3836-2889
+    affiliation: 16
   - name: Michele Bortolomeazzi
     orcid: 0000-0001-5805-5774
+    affiliation: 10
   - name: Paula V M Cauhy
     orcid: 0000-0003-1004-3656
+    affiliation: 26
   - name: Miraj Cetin
     orcid: 0009-0001-7711-0211
+    affiliation: 14
   - name: Daniel Dimitrov
     orcid: 0000-0002-5197-2112
+    affiliation: 6
   - name: Francesca Drummer
+    affiliation: 18, 20
   - name: Lorenzo Giordani
     orcid: 0000-0002-3417-2965
+    affiliation: 24
   - name: Aroj Hada
     orcid: 0000-0002-0691-1214
+    affiliation: 6, 7
   - name: Luuk Harbers
     orcid: 0000-0003-3910-6497
+    affiliation: 8
   - name: Migual A. Ibarra-Arellano
     orcid: 0000-0001-8411-4854
+    affiliation: 6
   - name: Paul Kiessling
     orcid: 0000-0002-9794-9532
+    affiliation: 11
   - name: Laurens Lehner
     orcid: 0000-0001-7690-7168
+    affiliation: 18
   - name: Susmita Mandal
     orcid: 0000-0003-2248-7860
+    affiliation: 23
   - name: Benedetta Manzato
     orcid: 0009-0008-8369-2327
+    affiliation: 21
   - name: Luca Marconato
     orcid: 0000-0003-3198-1326
+    affiliation: 13
   - name: Claudio Novella-Rausell
     orcid: 0000-0002-7383-6090
+    affiliation: 21
   - name: Anastasiia Okhtienko
     orcid: 0009-0003-5886-811X
+    affiliation: 17
   - name: Giovanni Palla
     orcid: 0000-0002-8004-4462
+    affiliation: 18
   - name: Daryna Pikulska
     orcid: 0009-0005-1638-0268
+    affiliation: 11
   - name: Carlos Ariel Pulido-Vicuna
     orcid: 0000-0001-5049-6997
+    affiliation: 22, 8
   - name: Guillaume Sacchetti
     orcid: 0000-0002-8779-352X
+    affiliation: 22, 8
   - name: Alexander Sudy
     orcid: 0000-0002-7338-4119
+    affiliation: 12
   - name: Lotte Van de Vreken
     orcid: 0009-0000-9283-4720
+    affiliation: 15
   - name: Wouter-Michiel Vierdag
     orcid: 0000-0003-1666-5421
+    affiliation: 13
   - name: Vladislav Vlasov
     orcid: 0009-0005-9514-4860
+    affiliation: 9
   - name: Sai Nirmayi Yasa
     orcid: 0009-0003-6319-9803
+    affiliation: 5
   - name: Estella Yixing Dong
     orcid: 0009-0003-5115-5686
+    affiliation: 25
   - name: Ruth Seurinck
     orcid: 0000-0002-6636-7572
+    affiliation: 1, 2, 3
   - name: Yvan Saeys
     orcid: 0000-0002-0415-1506
+    affiliation: 1, 2, 3
+affiliations:
+  - index: 1
+    name: "Data Mining and Modelling for Biomedicine, VIB-UGent Center for Inflammation Research, Ghent, Belgium"
+  - index: 2
+    name: "Department of Applied Mathematics, Computer Science and Statistics, Ghent University, Ghent, Belgium"
+  - index: 3
+    name: "VIB Center for AI and Computational Biology, Ghent, Belgium"
+  - index: 4
+    name: "VIB Spatial Catalyst"
+  - index: 5
+    name: "Data Intuitive, Lebbeke, Belgium"
+  - index: 6
+    name: "Institute for Computational Biomedicine, Faculty of Medicine, Heidelberg University Hospital, Heidelberg, Germany"
+  - index: 7
+    name: "AI-Health Innovation Cluster, Heidelberg, Germany"
+  - index: 8
+    name: "VIB-KU Leuven Center for Cancer Biology, Leuven, Belgium"
+  - index: 9
+    name: "Brain and Systems Immunology Lab, Brussels Center for Immunology, Vrije Universiteit Brussel"
+  - index: 10
+    name: "ScOpen Lab, German Cancer Research Center (DKFZ), Heidelberg, Germany"
+  - index: 11
+    name: "RWTH Aachen, University Hospital"
+  - index: 12
+    name: "Center of Digital Health, Berlin Institute of Health at Charité – Universitätsmedizin Berlin, Germany"
+  - index: 13
+    name: "European Molecular Biology Laboratorium, Heidelberg, Germany"
+  - index: 14
+    name: "Systems Immunology and Single-Cell Biology, German Cancer Research Center (DKFZ), Heidelberg, Germany"
+  - index: 15
+    name: "VIB-UGent Center for Plant Systems Biology, Ghent, Belgium"
+  - index: 16
+    name: "MICS Laboratory, CentraleSupélec, Paris-Saclay University, Paris, France"
+  - index: 17
+    name: "Institute of Virology, Technical University of Munich, Munich, Germany"
+  - index: 18
+    name: "Institute of Computational Biology, Helmholtz Munich, Neuherberg, Germany"
+  - index: 19
+    name: "Institute for Tissue Engineering and Regenerative Medicine, Helmholtz Munich, Neuherberg, Germany"
+  - index: 20
+    name: "Institute for Stroke and Dementia Research, Klinikum Der Universität München, Ludwig-Maximilians-Universität, Munich, Germany"
+  - index: 21
+    name: "Department of Human Genetics, Leiden University Medical Center, Leiden 2333ZC, The Netherlands"
+  - index: 22
+    name: "Laboratory for Molecular Cancer Biology, Center for Cancer Biology, VIB, Leuven, Belgium; Department of Oncology, KU Leuven, Leuven, Belgium."
+  - index: 23
+    name: "Institute of Pathology at Charité – Universitätsmedizin Berlin, Germany"
+  - index: 24
+    name: "Sorbonne Université, INSERM UMRS 974, Association Institut de Myologie, Centre de Recherche en Myologie, 75013 Paris, France."
+  - index: 25
+    name: "Biomedical Data Science Center, Lausanne University Hospital; University of Lausanne, Lausanne, Switzerland."
+  - index: 26
+    name: "UK Dementia Research Institute, University College London, WC1E 6BT, London, UK"
 europepmc: PPR873047
 openalex: W4400014055
 git: https://github.com/saeyslab/VIB_Hackathon_June_2024

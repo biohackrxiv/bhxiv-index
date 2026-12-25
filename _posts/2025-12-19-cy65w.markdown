@@ -7,40 +7,90 @@ doi: 10.37044/osf.io/cy65w_v1
 authors:
   - name: Gabriel Schneider
     orcid: 0000-0001-6573-3115
+    affiliation: 1
   - name: Patrick König
     orcid: 0000-0002-8948-6793
+    affiliation: 3
   - name: Cyril Pommier
     orcid: 0000-0002-9040-8733
+    affiliation: 2, 11
   - name: Carissa Robyn BLEKER
     orcid: 0000-0003-1617-7145
+    affiliation: 4
   - name: Pedro Miguel Barros
     orcid: 0000-0001-5626-0619
+    affiliation: 5
   - name: Filippo Bergeretti
     orcid: 0000-0002-6863-5577
+    affiliation: 5
   - name: Ana Usié
     orcid: 0000-0002-3364-9434
+    affiliation: 6, 7
   - name: Daniel Arend
     orcid: 0000-0002-2455-5938
+    affiliation: 3
   - name: Sebastian Beier
     orcid: 0000-0002-2177-8781
+    affiliation: 12
   - name: Marco Brandizi
     orcid: 0000-0002-5427-2496
+    affiliation: 8
   - name: Dominik Brilhaus
     orcid: 0000-0001-9021-3197
+    affiliation: 13
   - name: Manuel Feser
     orcid: 0000-0001-6546-1818
+    affiliation: 3
   - name: Jonas Grieb
     orcid: 0000-0002-8876-1722
+    affiliation: 10
   - name: Daniel Martini
     orcid: 0000-0002-6953-4524
+    affiliation: 9
   - name: Cristina Martins Rodrigues
     orcid: 0000-0002-4849-1537
+    affiliation: 15
   - name: Dennis Psaroudakis
     orcid: 0000-0002-7521-798X
+    affiliation: 3
   - name: Nils Reinosch
+    affiliation: 9
   - name: Jascha Jung
+    affiliation: 9
   - name: Heinrich Lukas Weil
     orcid: 0000-0003-1945-6342
+    affiliation: 14
+affiliations:
+  - index: 1
+    name: "ZB MED - Information Centre for Life Sciences"
+  - index: 2
+    name: "Université Paris-Saclay, INRAE, URGI, Versailles, France"
+  - index: 3
+    name: "Leibniz Institute for Plant Genetics and Crop Plant Research (IPK) Gatersleben, Germany"
+  - index: 4
+    name: "Department of Biotechnology and Systems Biology, National Institute of Biology, Ljubljana, Slovenia"
+  - index: 5
+    name: "Instituto de Tecnologia Química e Biológica António Xavier, Universidade Nova de Lisboa (ITQB NOVA), Oeiras, Portugal"
+  - index: 6
+    name: "Centro de Biotecnologia Agrícola e Agro-alimentar do Alentejo (CEBAL), Beja, Portugal"
+  - index: 7
+    name: "MED–Instituto Mediterrâneo para a Agricultura, Ambiente e Desenvolvimento & CHANGE–Global Change and Sustainability Institute, Évora, Portugal"
+  - index: 8
+    name: "Rothamstead Research"
+  - index: 9
+    name: "Kuratorium für Technik und Bauwesen in der Landwirtschaft e.V. (KTBL)"
+  - index: 10
+    name: "Senckenberg Society for Nature Research"
+  - index: 11
+    name: "Université Paris-Saclay, INRAE, BioinfOmics, Plant Bioinformatics Facility, Versailles, France"
+  - index: 12
+    name: "Forschungszentrum Jülich GmbH"
+  - index: 13
+    name: "Cluster of Excellence on Plant Sciences (CEPLAS), Faculty of Mathematics and Natural Science, Heinrich Heine University, Düsseldorf, Germany"
+  - index: 14
+    name: "RPTU Kaiserslautern-Landau, Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau, Technische Universität Kaiserslautern"
+  - index: 15
+    name: "Albert-Ludwigs-Universität Freiburg"
 wikidata: Q137476500
 europepmc: PPR1136244
 openalex: W4417502429

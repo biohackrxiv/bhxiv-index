@@ -8,12 +8,23 @@ wikidata: Q116757212
 authors:
   - name: Alexander Rogers
     orcid: 0000-0002-4283-6135
+    affiliation: 1
   - name: Bérénice Batut
     orcid: 0000-0001-9852-1987
+    affiliation: 2
   - name: Virginie Grosboillot
     orcid: 0000-0002-8249-7182
+    affiliation: 3
   - name: Martin Beracochea
     orcid: 0000-0003-3472-3736
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "EMBL-EBI"
+  - index: 2
+    name: "Albert-Ludwigs-Universität Freiburg"
+  - index: 3
+    name: "ETH Zurich"
 europepmc: PPR615442
 openalex: W4319984956
 git: https://github.com/EBI-Metagenomics/mgnify-biohackeu22-report

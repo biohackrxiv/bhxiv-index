@@ -7,8 +7,15 @@ doi: 10.37044/osf.io/p85m9
 authors:
   - name: David Markham
     orcid: 0000-0001-7765-369X
+    affiliation: 1
   - name: James Alastair McLaughlin
     orcid: 0000-0002-8361-2795
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Newcastle University, Newcastle-upon-Tyne, UK"
+  - index: 2
+    name: "EMBL-EBI, Hinxton, Cambridge, UK"
 europepmc: PPR570729
 openalex: W4308842190
 git: https://github.com/DavidCMarkham/bhxiv-cwld

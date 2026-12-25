@@ -7,8 +7,15 @@ doi: 10.37044/osf.io/36g4c_v3
 authors:
   - name: Julia Koblitz
     orcid: 0000-0002-7260-2129
+    affiliation: 1
   - name: Akira R Kinjo
     orcid: 0000-0002-4006-8208
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "OSIRIS Solutions GmbH, Helmstedt, Germany"
+  - index: 2
+    name: "Anima Machina G.K., Osaka, Japan"
 europepmc: PPR1322361
 wikidata: Q141500200
 git: https://github.com/biohackathon-japan/BH26-OSIRIS-MCP

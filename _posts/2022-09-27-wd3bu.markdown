@@ -7,8 +7,13 @@ doi: 10.37044/osf.io/wd3bu
 authors:
   - name: Takayuki Suzuki
     orcid: 0000-0003-4481-9109
+    affiliation: 1
   - name: Hidemasa Bono
     orcid: 0000-0003-4413-0651
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "Hiroshima University, Japan"
 europepmc: PPR551382
 openalex: W4297294294
 git: https://github.com/szktkyk/BH22report

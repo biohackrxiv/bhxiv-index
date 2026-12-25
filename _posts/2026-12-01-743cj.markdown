@@ -7,8 +7,17 @@ doi: 10.37044/osf.io/743cj_v1
 authors:
   - name: Jerven Bolleman
     orcid: 0000-0002-7449-1266
+    affiliation: 1
   - name: Nishad Thalhath
     orcid: 0000-0001-9845-9714
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Swiss-Prot group, SIB Swiss Institute of Bioinformatics, Geneva, Switzerland"
+    ror: "002n09z45"
+  - index: 2
+    name: "RIKEN Center for Integrative Medical Sciences, Yokohama, Kanagawa 230-0045, Japan"
+    ror: "01sjwvz98"
 description: "SPARQL is a query language used to query linked data, RDF and ontologies by users and LLMs. Some projects cannot afford to maintain such infrastructure and…"
 git: https://github.com/JervenBolleman/oxigraph-cloudflare-webworker
 openalex: W7241943552

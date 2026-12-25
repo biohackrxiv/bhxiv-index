@@ -7,12 +7,27 @@ doi: 10.37044/osf.io/dfwm9_v1
 authors:
   - name: Dominik Lux
     orcid: 0000-0002-7490-8260
+    affiliation: 1, 2, 3, 4
   - name: Daniel Wibberg
     orcid: 0000-0002-1331-4311
+    affiliation: 5
   - name: Martin Eisenacher
     orcid: 0000-0003-2687-7444
+    affiliation: 1, 2, 3, 4
   - name: Karin Schork
     orcid: 0000-0003-3756-4347
+    affiliation: 1, 2, 3, 4
+affiliations:
+  - index: 1
+    name: "Ruhr University Bochum, Medical Faculty, Medizinisches Proteom-Center, Bochum, Germany"
+  - index: 2
+    name: "Ruhr University Bochum, Medical Faculty, Center for Protein Diagnostics (PRODI), Medical Proteome Analysis, Bochum, Germany"
+  - index: 3
+    name: "Ruhr University Bochum, Medical Faculty, Core Unit Bioinformatics \\- CUBiMed.RUB, Bochum, Germany"
+  - index: 4
+    name: "Ruhr University Bochum, Medical Faculty, BioInfra.Prot, de.NBI \\- German Network for Bioinformatics Infrastructure, Bochum, Germany"
+  - index: 5
+    name: "Forschungszentrum Jülich GmbH, ELIXIR Germany Administration Office, Computational Metagenomics, IBG-5, Bielefeld, Germany"
 europepmc: PPR1295228
 openalex: W7202140061
 git: https://github.com/mpc-bioinformatics/biohackGermany25_gamification

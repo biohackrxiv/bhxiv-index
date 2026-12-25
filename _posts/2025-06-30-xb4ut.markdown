@@ -7,36 +7,86 @@ doi: 10.37044/osf.io/xb4ut_v1
 authors:
   - name: Rutger Aldo Vos
     orcid: 0000-0001-9254-7318
+    affiliation: 1, 2
   - name: Kessy Abarenkov
+    affiliation: 3
   - name: Jireh Agda
+    affiliation: 4
   - name: Josh Agda
+    affiliation: 4
   - name: Ruud Altenburg
+    affiliation: 1
   - name: Sarah J. Bourlat
+    affiliation: 5
   - name: Tom Brown
     orcid: 0000-0001-8293-4816
+    affiliation: 6, 7
   - name: Eli Chadwick
+    affiliation: 8
   - name: Pierre-Etienne Cholley
+    affiliation: 1
   - name: Fabian Deister
+    affiliation: 9
   - name: Dick Groenenberg
+    affiliation: 1
   - name: Sharif islam
     orcid: 0000-0001-8050-0299
+    affiliation: 1
   - name: Nick Juty
+    affiliation: 8
   - name: Vishnukumar Balavenkataraman Kadhirvelu
+    affiliation: 10
   - name: Maria Kamouyiaros
+    affiliation: 11
   - name: Douglas Lowe
     orcid: 0000-0002-1248-3594
+    affiliation: 8
   - name: Hana Merchant
+    affiliation: 11
   - name: Joana Pauperio
+    affiliation: 10
   - name: Benjamin Wills Price
     orcid: 0000-0001-5497-4087
+    affiliation: 11
   - name: Sujeevan Ratnasingham
+    affiliation: 4
   - name: Stian Soiland-Reyes
     orcid: 0000-0001-9842-9718
+    affiliation: 8
   - name: Giorgia Staffoni
+    affiliation: 12
   - name: Catherine Wei
+    affiliation: 4
   - name: Oliver White
+    affiliation: 11
   - name: dimitris Koureas
     orcid: 0000-0002-4842-6487
+    affiliation: 1
+affiliations:
+  - index: 1
+    name: "Naturalis Biodiversity Center, Leiden, The Netherlands"
+  - index: 2
+    name: "Institute of Biology Leiden, Leiden University, Leiden, The Netherlands"
+  - index: 3
+    name: "Natural History Museum, University of Tartu, Tartu, Estonia"
+  - index: 4
+    name: "Centre for Biodiversity Genomics, Guelph, Canada"
+  - index: 5
+    name: "Leibniz Institute for the Analysis of Biodiversity Change, Museum Koenig, Bonn, Germany"
+  - index: 6
+    name: "Leibniz Institute for Zoo and Wildlife Research, Berlin, Germany"
+  - index: 7
+    name: "Berlin Center for Genomics in Biodiversity Research, Berlin, Germany"
+  - index: 8
+    name: "The University of Manchester, Manchester, UK"
+  - index: 9
+    name: "Zoologische Staatssammlung München, Munich, Germany"
+  - index: 10
+    name: "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, UK"
+  - index: 11
+    name: "Natural History Museum, London, UK"
+  - index: 12
+    name: "Università degli Studi di Firenze, Florence, Italy"
 europepmc: PPR1044435
 git: https://github.com/bge-barcoding/BGE-Barcoding-Hackathon-Report
 description: "The 2024 BGE Barcoding Hackathon, hosted by the Biodiversity Genomics Europe (BGE) project in Leiden, Netherlands, focused on advancing digital…"

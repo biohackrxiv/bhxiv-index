@@ -8,8 +8,15 @@ wikidata: Q123601043
 authors:
   - name: Egon Willighagen
     orcid: 0000-0001-7542-0286
+    affiliation: 1
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Dept of Bioinformatics - BiGCaT, NUTRIM, FHML, Maastricht University"
+  - index: 2
+    name: "Micelio BV"
 europepmc: PPR758095
 openalex: W4388599401
 git: https://github.com/egonw/biohackathon-europe-wikidata

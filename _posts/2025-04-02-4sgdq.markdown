@@ -9,29 +9,63 @@ wikidata: Q133880215
 authors:
   - name: Jerven Bolleman
     orcid: 0000-0002-7449-1266
+    affiliation: 1
   - name: Leyla Jael Castro
     orcid: 0000-0003-3986-0510
+    affiliation: 2
   - name: Alban Gaignard
     orcid: 0000-0002-3597-8557
+    affiliation: 3
   - name: Agoritsa Kalampaliki
     orcid: 0009-0005-9948-2242
+    affiliation: 4
   - name: Matúš Kalaš
     orcid: 0000-0002-1509-4981
+    affiliation: 5
   - name: Edwin Jun Kiat Ong
     orcid: 0009-0009-8910-444X
+    affiliation: 6
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 7
   - name: Nelson Quiñones
     orcid: 0000-0002-5037-0443
+    affiliation: 2
   - name: Rohitha Ravinder
     orcid: 0009-0004-4484-6283
+    affiliation: 2
   - name: Dhwani Solanki
     orcid: 0009-0004-1529-0095
+    affiliation: 2
   - name: David Steinberg
     orcid: 0000-0001-6683-2270
+    affiliation: 8
   - name: Claus Weiland
+    affiliation: 9
   - name: Daphne Wijnbergen
     orcid: 0000-0002-7449-6657
+    affiliation: 7
+affiliations:
+  - index: 1
+    name: "Swiss Institute of Bioinformatics Geneva"
+    ror: "00xmqmx64"
+  - index: 2
+    name: "ZB MED Information Centre for Life Sciences, Cologne, Germany"
+    ror: "0259fwx54"
+  - index: 3
+    name: "Nantes Université, CNRS, INSERM, l’institut du thorax, F-44000 Nantes, France"
+  - index: 4
+    name: "Biomedical Sciences Research Center “Alexander Fleming”, Vari, Greece"
+  - index: 5
+    name: "University of Bergen, Norway, and ELIXIR Norway"
+  - index: 6
+    name: "Queen’s University of Belfast"
+  - index: 7
+    name: "Leiden University Medical Center"
+  - index: 8
+    name: "University of California, Santa Cruz"
+  - index: 9
+    name: "Senckenberg Society for Nature Research"
 openalex: W4409084738
 git: https://github.com/zbmed-semtec/bheu24-cm4mlds
 image: /assets/images/figures/4sgdq_v1/figure4.png

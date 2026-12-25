@@ -7,20 +7,43 @@ doi: 10.37044/osf.io/jazsb_v1
 authors:
   - name: Núria Queralt-Rosinach
     orcid: 0000-0003-0169-8159
+    affiliation: 1
   - name: Alexander Jonathan Kellmann
     orcid: 0000-0001-6108-5552
+    affiliation: 2
   - name: Alexandrina Bodrug-Schepers
     orcid: 0009-0006-3873-102X
+    affiliation: 3
   - name: Alban Gaignard
     orcid: 0000-0002-3597-8557
+    affiliation: 3
   - name: Elias Crum
     orcid: 0009-0005-3991-754X
+    affiliation: 4
   - name: Pierre Larmande
     orcid: 0000-0002-2923-9790
+    affiliation: 5
   - name: Andra Waagmeester
     orcid: 0000-0001-9773-4008
+    affiliation: 6
   - name: Jerven Bolleman
     orcid: 0000-0002-7449-1266
+    affiliation: 7
+affiliations:
+  - index: 1
+    name: "Leiden University Medical Center, The Netherlands"
+  - index: 2
+    name: "University Medical Center Groningen, The Netherlands"
+  - index: 3
+    name: "Nantes Université, France"
+  - index: 4
+    name: "Universiteit Gent, Belgium"
+  - index: 5
+    name: "Institut de Recherche pour le Développement, France"
+  - index: 6
+    name: "Amsterdam University Medical Center, The Netherlands"
+  - index: 7
+    name: "Swiss Institute of Bioinformatics, Switzerland"
 europepmc: PPR1294513
 git: https://github.com/NuriaQueralt/SWAT4HCLS-BH25-variant-representation-in-rdf
 image: /assets/images/figures/jazsb_v1/swat4ls_bh25_mapping.png

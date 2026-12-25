@@ -6,23 +6,49 @@ tags: BH26JP
 doi: 10.37044/osf.io/kxqb7_v1
 authors:
   - name: Naoya Yoshikuwa
+    affiliation: 1
   - name: Hirokazu Chiba
     orcid: 0000-0003-4062-8903
+    affiliation: 2
   - name: Teppei Okazaki
+    affiliation: 3
   - name: Jaemoon Shin
     orcid: 0000-0001-5859-601X
+    affiliation: 2
   - name: Eisuke Dohi
     orcid: 0000-0002-5365-4900
+    affiliation: 4
   - name: Hiroyuki Mishima
     orcid: 0000-0001-5050-2509
+    affiliation: 5
   - name: Atsuko Yamaguchi
+    affiliation: 3
   - name: Tzung-Chien Hsieh
     orcid: 0000-0003-3828-4419
+    affiliation: 6
   - name: Orion Buske
     orcid: 0000-0002-9064-092X
+    affiliation: 7
   - name: Susumu Goto
+    affiliation: 1, 2
   - name: Toyofumi Fujiwara
     orcid: 0000-0002-0170-9172
+    affiliation: 2
+affiliations:
+  - index: 1
+    name: "Department of Computational Biology and Medical Sciences, Graduate School of Frontier Sciences, The University of Tokyo"
+  - index: 2
+    name: "Database Division for Life Science (DBCLS), BioData Science Initiative (BSI), National Institute of Genetics (NIG), Research Organization of Information and Systems (ROIS)"
+  - index: 3
+    name: "Information and Data Sciences, Graduate School of Information and Data Sciences, Tokyo City University"
+  - index: 4
+    name: "National Institute of Neuroscience, National Center of Neurology and Psychiatry (NCNP)"
+  - index: 5
+    name: "Atomic Bomb Disease Institute, Nagasaki University"
+  - index: 6
+    name: "Institute for Genomic Statistics and Bioinformatics, University Hospital Bonn"
+  - index: 7
+    name: "PhenoTips, Toronto, Ontario, Canada"
 openalex: W7222907300
 europepmc: PPR1343807
 git: https://github.com/708san/biohackathon-2026-zebraseek-paper

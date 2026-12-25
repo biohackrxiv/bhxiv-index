@@ -7,20 +7,39 @@ doi: 10.37044/osf.io/tsxby_v1
 authors:
   - name: Diana Chiang
     orcid: 0000-0002-5857-1477
+    affiliation: 1
   - name: Pavankumar Videm
     orcid: 0000-0002-5192-126X
+    affiliation: 1
   - name: David Lopez Tabernero
     orcid: 0000-0002-9541-3961
+    affiliation: 1
   - name: Maarten W. Paul
     orcid: 0000-0002-7990-6010
+    affiliation: 2
   - name: Alireza Heidari
     orcid: 0000-0003-0315-4403
+    affiliation: 1
   - name: Martin Etzrodt
     orcid: 0000-0003-1928-3904
+    affiliation: 3
   - name: Beatriz Serrano-Solano
     orcid: 0000-0002-5862-6132
+    affiliation: 4
   - name: Leonid Kostrykin
     orcid: 0000-0003-1323-3762
+    affiliation: 5
+affiliations:
+  - index: 1
+    name: "Department of Computer Science, University of Freiburg, Freiburg, Germany"
+  - index: 2
+    name: "NL-BioImaging, Leiden University, Leiden, the Netherlands"
+  - index: 3
+    name: "ISCC Foundation"
+  - index: 4
+    name: "Euro-BioImaging ERIC Bio-Hub, European Molecular Biology Laboratory (EMBL), Heidelberg, Germany"
+  - index: 5
+    name: "Biomedical Computer Vision Group, Heidelberg University, BioQuant, Heidelberg, ELIXIR Germany"
 wikidata: Q138849430
 europepmc: PPR1172368
 openalex: W7144298364

@@ -8,16 +8,33 @@ wikidata: Q123236250
 authors:
   - name: Sebastien Moretti
     orcid: 0000-0003-3947-488X
+    affiliation: 1
   - name: Kenneth Hoste
     orcid: 0000-0001-8034-648X
+    affiliation: 2
   - name: Alan O’Cais
     orcid: 0000-0002-8254-8752
+    affiliation: 3
   - name: Jurij Pečar
     orcid: 0000-0002-6096-3808
+    affiliation: 4
   - name: Elisabeth Ortega
     orcid: 0000-0001-5410-5375
+    affiliation: 5
   - name: Anthony Fullam
     orcid: 0000-0002-0884-8124
+    affiliation: 4
+affiliations:
+  - index: 1
+    name: "Vital-IT group, SIB Swiss Institute of Bioinformatics, Lausanne, CH"
+  - index: 2
+    name: "Dept of Information and Communication Technology, Ghent University, Ghent, BE"
+  - index: 3
+    name: "Centre Européen de Calcul Atomique et Moléculaire (CECAM), EPFL, Lausanne, CH"
+  - index: 4
+    name: "EMBL, Heidelberg, DE"
+  - index: 5
+    name: "HPCNow! Barcelona, Barcelona, ES"
 europepmc: PPR609406
 openalex: W4318321055
 git: https://github.com/smoretti/biohackrxiv-publication-template
