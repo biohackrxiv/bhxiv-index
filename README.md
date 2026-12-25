@@ -34,7 +34,7 @@ preprints on OSF the logical order is:
       They do not depend on each other.
    2. Then `make createQuickstatements` writes the statements that are missing in Wikidata.
 7. **Reports.** `make openalexReport` and `make europepmcReport` write the feedback for OpenAlex
-   and Europe PMC.
+   and Europe PMC, and `make affiliationsReport` the feedback about the affiliations.
 8. **Check the website** locally with `make serve`.
 
 ## Order of the commands for Zenodo preprints
@@ -578,6 +578,20 @@ python3 scripts/updateAffiliations.py --dry-run --json dsgnw_v1
 ```
 
 The [API](https://index.biohackrxiv.org/api/) gives each author their affiliations.
+
+`scripts/affiliationsReport.py` compares the affiliations in the posts with the PDFs in
+`cache/pdfs/`, and the names with the ROR identifiers next to them with the
+[ROR registry](https://ror.org) (kept in `cache/ror/`). It writes `feedback/affiliations.md`, shown
+on the website as `/feedback/affiliations.html`: affiliations that differ, authors without
+affiliation, ROR identifiers that may be of another organization, notes and markup in the list of
+affiliations, and affiliations that no author has. The findings must be checked by hand; no post is
+changed. The report is only written when all posts are checked, and leaves out unlisted posts.
+
+```shell
+make affiliationsReport
+make affiliationsReport ARGS="--no-ror"
+python3 scripts/affiliationsReport.py 8qeh5_v1
+```
 
 ### Short description of a preprint
 

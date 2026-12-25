@@ -61,10 +61,13 @@ checkAuthors:
 updateAffiliations:
 	python3 scripts/updateAffiliations.py $(ARGS)
 
+affiliationsReport:
+	python3 scripts/affiliationsReport.py $(ARGS)
+
 findMissingSpaces:
 	python3 scripts/findMissingSpaces.py $(ARGS)
 
 makeMissingSpacesPatch:
 	python3 scripts/makeMissingSpacesPatch.py $(ARGS)
 
-.PHONY: serve updateFromZenodo updateFromOSF updateOpenAlex openalexReport europepmcReport updateEuropePMC updateWikidata createQuickstatements doiQuickstatements cachePdfs extractPdfMetadata updateGit findMarkdown findFigures checkPdfFigures exportFigures setImage setDescription checkAuthors updateAffiliations findMissingSpaces makeMissingSpacesPatch
+.PHONY: serve updateFromZenodo updateFromOSF updateOpenAlex openalexReport europepmcReport updateEuropePMC updateWikidata createQuickstatements doiQuickstatements cachePdfs extractPdfMetadata updateGit findMarkdown findFigures checkPdfFigures exportFigures setImage setDescription checkAuthors updateAffiliations affiliationsReport findMissingSpaces makeMissingSpacesPatch
