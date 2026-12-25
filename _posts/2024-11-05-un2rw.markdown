@@ -58,6 +58,7 @@ authors:
     orcid: 0000-0002-9209-1266
     affiliation: 10
   - name: Ozan Çınar
+    affiliation: 1
   - name: Egon Willighagen
     orcid: 0000-0001-7542-0286
     affiliation: 1
