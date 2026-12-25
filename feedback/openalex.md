@@ -1,6 +1,6 @@
 # BioHackrXiv preprints in OpenAlex: possible problems
 
-Generated on 2026-12-19 by `make openalexReport` in the [BioHackrXiv index](https://index.biohackrxiv.org), from the OpenAlex works with a location in the source [BioHackrXiv (OSF Preprints)](https://openalex.org/sources/S4306402587). The index lists 180 preprints; OpenAlex has 187 works with a location in this source.
+Generated on 2026-12-25 by `make openalexReport` in the [BioHackrXiv index](https://index.biohackrxiv.org), from the OpenAlex works with a location in the source [BioHackrXiv (OSF Preprints)](https://openalex.org/sources/S4306402587). The index lists 181 preprints; OpenAlex has 189 works with a location in this source.
 
 BioHackrXiv preprints are hosted by OSF. Each version of a preprint has its own DOI (`10.37044/osf.io/<id>_v1`, `_v2`, ...), and there is also a DOI without version suffix (`10.37044/osf.io/<id>`). All versions of one preprint are the same work.
 
@@ -30,7 +30,7 @@ All versions of a preprint (and its DOI without version suffix, or its OSF page)
 
 * Preprint: "The 2026 Baylor College of Medicine Structural Variant Hackathon" (BioHackrXiv preprint z6pmg, DOI [10.37044/osf.io/z6pmg_v1](https://doi.org/10.37044/osf.io/z6pmg_v1); https://index.biohackrxiv.org/2026/12/03/z6pmg.html)
   * [W7242484427](https://openalex.org/works/W7242484427) (type `preprint`, DOI 10.37044/osf.io/z6pmg_v1, 2026-12-03): "The 2026 Baylor College of Medicine Structural Variant Hackathon"; locations: https://doi.org/10.37044/osf.io/z6pmg_v1
-  * [W7242535422](https://openalex.org/works/W7242535422) (type `preprint`, DOI 10.37044/osf.io/z6pmg, 2026-12-03): "The 2026 Baylor College of Medicine Structural Variant Hackathon"; locations: https://doi.org/10.37044/osf.io/z6pmg, https://doi.org/10.5281/zenodo.24857446, https://doi.org/10.5281/zenodo.24857447, https://doi.org/10.5281/zenodo.24860039, https://doi.org/10.5281/zenodo.24860040, https://osf.io/z6pmg
+  * [W7242535422](https://openalex.org/works/W7242535422) (type `preprint`, DOI 10.37044/osf.io/z6pmg, 2026-12-03): "The 2026 Baylor College of Medicine Structural Variant Hackathon"; locations: https://doi.org/10.37044/osf.io/z6pmg, https://doi.org/10.5281/zenodo.24857446, https://doi.org/10.5281/zenodo.24857447, https://doi.org/10.5281/zenodo.24860039, https://osf.io/z6pmg
 
 * Preprint: "Evaluating and Securing AI Workflows for Sensitive Data" (BioHackrXiv preprint z38p5, DOI [10.37044/osf.io/z38p5_v1](https://doi.org/10.37044/osf.io/z38p5_v1); https://index.biohackrxiv.org/2026/12/07/z38p5.html)
   * [W7247707693](https://openalex.org/works/W7247707693) (type `preprint`, DOI 10.37044/osf.io/z38p5_v1, 2026-12-07): "Evaluating and Securing AI Workflows for Sensitive Data"; locations: https://doi.org/10.37044/osf.io/z38p5_v1
@@ -43,6 +43,10 @@ All versions of a preprint (and its DOI without version suffix, or its OSF page)
 * Preprint: "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services" (BioHackrXiv preprint 7g24f, DOI [10.37044/osf.io/7g24f_v1](https://doi.org/10.37044/osf.io/7g24f_v1); https://index.biohackrxiv.org/2026/12/16/7g24f.html)
   * [W7252542218](https://openalex.org/works/W7252542218) (type `preprint`, DOI 10.37044/osf.io/7g24f_v1, 2026-12-16): "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"; locations: https://doi.org/10.37044/osf.io/7g24f_v1
   * [W7252553352](https://openalex.org/works/W7252553352) (type `preprint`, DOI 10.37044/osf.io/7g24f, 2026-12-16): "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"; locations: https://doi.org/10.37044/osf.io/7g24f, https://osf.io/7g24f
+
+* Preprint: "The Inaugural Nordic Biomedical Federated Learning Hackathon" (BioHackrXiv preprint ahmxr, DOI [10.37044/osf.io/ahmxr_v1](https://doi.org/10.37044/osf.io/ahmxr_v1); https://index.biohackrxiv.org/2026/12/21/ahmxr.html)
+  * [W7253864635](https://openalex.org/works/W7253864635) (type `preprint`, DOI 10.37044/osf.io/ahmxr, 2026-12-21): "The Inaugural Nordic Biomedical Federated Learning Hackathon"; locations: https://doi.org/10.37044/osf.io/ahmxr, https://osf.io/ahmxr
+  * [W7253885916](https://openalex.org/works/W7253885916) (type `preprint`, DOI 10.37044/osf.io/ahmxr_v1, 2026-12-21): "The Inaugural Nordic Biomedical Federated Learning Hackathon"; locations: https://doi.org/10.37044/osf.io/ahmxr_v1
 
 ## Works with a title that differs from the preprint
 

@@ -1,6 +1,6 @@
 # BioHackrXiv preprints in Europe PMC: possible problems
 
-Generated on 2026-12-19 by `make europepmcReport` in the [BioHackrXiv index](https://index.biohackrxiv.org), from the Europe PMC records found with the query `PUBLISHER:"BioHackrXiv"`. The index lists 180 preprints; Europe PMC has 212 records for this query.
+Generated on 2026-12-25 by `make europepmcReport` in the [BioHackrXiv index](https://index.biohackrxiv.org), from the Europe PMC records found with the query `PUBLISHER:"BioHackrXiv"`. The index lists 181 preprints; Europe PMC has 214 records for this query.
 
 BioHackrXiv preprints are hosted by OSF. Each version of a preprint has its own DOI (`10.37044/osf.io/<id>_v1`, `_v2`, ...), and there is also a DOI without version suffix (`10.37044/osf.io/<id>`) that resolves to the latest version. Older preprints (before 2025) only have the DOI without suffix.
 
@@ -133,6 +133,10 @@ These records have the DOI without version suffix. That DOI resolves to the late
 * Preprint: "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services" (BioHackrXiv preprint 7g24f, DOI [10.37044/osf.io/7g24f_v1](https://doi.org/10.37044/osf.io/7g24f_v1); https://index.biohackrxiv.org/2026/12/16/7g24f.html)
   * Without suffix: [PPR1395465](https://europepmc.org/article/PPR/PPR1395465) (DOI 10.37044/osf.io/7g24f, first published 2026-12-16): "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"
   * Version: [PPR1395466](https://europepmc.org/article/PPR/PPR1395466) (DOI 10.37044/osf.io/7g24f_v1, first published 2026-12-16): "BioHackEU26 report: Expanding the ELIXIR TES Network with Life-Science Services"
+
+* Preprint: "The Inaugural Nordic Biomedical Federated Learning Hackathon" (BioHackrXiv preprint ahmxr, DOI [10.37044/osf.io/ahmxr_v1](https://doi.org/10.37044/osf.io/ahmxr_v1); https://index.biohackrxiv.org/2026/12/21/ahmxr.html)
+  * Without suffix: [PPR1399880](https://europepmc.org/article/PPR/PPR1399880) (DOI 10.37044/osf.io/ahmxr, first published 2026-12-21): "The Inaugural Nordic Biomedical Federated Learning Hackathon"
+  * Version: [PPR1399881](https://europepmc.org/article/PPR/PPR1399881) (DOI 10.37044/osf.io/ahmxr_v1, first published 2026-12-21): "The Inaugural Nordic Biomedical Federated Learning Hackathon"
 
 ## Versions not in Europe PMC
 
