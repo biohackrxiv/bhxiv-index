@@ -28,6 +28,7 @@ preprints on OSF the logical order is:
    5. `make checkPdfFigures` only repeats the check against the PDF, without fetching anything.
 5. **Authors.** `make checkAuthors` compares the authors with the PDF and `paper.md`, and adds
    missing ORCIDs.
+   Then `make updateAffiliations` adds the affiliations from `paper.md`.
 6. **Identifiers from other databases.** It takes days to weeks before new preprints are in them.
    1. `make updateOpenAlex`, `make updateEuropePMC` and `make updateWikidata` add the identifiers.
       They do not depend on each other.
@@ -53,7 +54,7 @@ Support for preprints on Zenodo is not complete yet. For now, the logical order 
    come from the copy of the source repository in the Zenodo record (the `~contrib/` folder), and
    only from the record of the latest version.
    1. `make findMarkdown`, 2. `make findFigures`, 3. `make exportFigures`, 4. `make setImage`.
-5. **Authors.** `make checkAuthors`, as for OSF preprints.
+5. **Authors.** `make checkAuthors` and `make updateAffiliations`, as for OSF preprints.
 6. **Check the website** locally with `make serve`.
 
 The other commands do not work for Zenodo posts yet:
@@ -542,6 +543,41 @@ make checkAuthors ARGS="--dry-run"
 make checkAuthors ARGS="--no-markdown jh3m7_v1"
 make checkAuthors ARGS="--update-changed 8qdse"
 ```
+
+### Affiliations of the authors
+
+`scripts/updateAffiliations.py` adds the affiliations of the authors to the posts, from the
+`authors:` and `affiliations:` in the YAML header of the Markdown source (`paper.md`), when
+`findMarkdown.py` found it. The posts use the same form and numbers as `paper.md`:
+
+```yaml
+authors:
+  - name: Egon Willighagen
+    orcid: 0000-0001-7542-0286
+    affiliation: 12
+affiliations:
+  - index: 12
+    name: "Dept of Translational Genomics, NUTRIM, FHML, Maastricht University, Maastricht, The Netherlands"
+    ror: "02jz4aj89"
+```
+
+The `affiliation:` value of an author can be written with or without square brackets
+(`affiliation: 12` or `affiliation: [12]`), as a comma-separated list (`affiliation: 12, 13`), or
+as a list with one number per line; all forms are read the same.
+
+Authors are matched on the name, then on the ORCID, and then on the family name and first initial;
+the order does not matter. An author that cannot be matched gets no affiliation and is reported, as
+are authors without affiliation, numbers that are not in the list, and ROR identifiers that are not
+valid. Whether a ROR identifier belongs to the name next to it is not checked. A post that already
+has other affiliations is only reported, unless `--update-changed` is given.
+
+```shell
+make updateAffiliations
+make updateAffiliations ARGS="--dry-run dsgnw_v1"
+python3 scripts/updateAffiliations.py --dry-run --json dsgnw_v1
+```
+
+The [API](https://index.biohackrxiv.org/api/) gives each author their affiliations.
 
 ### Short description of a preprint
 

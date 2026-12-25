@@ -40,7 +40,8 @@ new version of the preprint is posted. Besides the fields of the list, it has:
 
 * `html_url`, `doi_url` and `pdf_url`: the page on this website, the DOI as a link, and the PDF
 * `description`: a short summary of the abstract
-* `authors`: a list with the `name` and, when known, the `orcid` of each author
+* `authors`: a list with the `name` and, when known, the `orcid` and `affiliations` of each author;
+  an affiliation has a `name` and, when known, a `ror` ([ROR](https://ror.org/) identifier)
 * `tags`: the tags of the preprint, such as the BioHackathon
 * `relations`: works that the preprint cites, each with a `doi` and a `type` (`cites`, or a
   [CiTO](https://sparontologies.github.io/cito/current/cito.html) property such as `usesMethodIn`)

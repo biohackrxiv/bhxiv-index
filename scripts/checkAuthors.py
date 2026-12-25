@@ -298,7 +298,8 @@ def markdown_authors(text):
 # --- authors in the post -----------------------------------------------------------------------
 
 def post_authors(lines):
-    """(first line, end line, [{'name', 'orcid', 'raw_orcid'}]) of the top-level `authors:`."""
+    """(first line, end line, [{'name', 'orcid', 'raw_orcid', 'extra'}]) of the top-level
+    `authors:`; `extra` has the other lines of an author, such as `affiliation:`."""
     end = lines.index('---', 1)
     start = next((i for i in range(1, end) if lines[i] == 'authors:'), None)
     if start is None:
@@ -308,10 +309,13 @@ def post_authors(lines):
         item = re.match(r'^  - name:\s*(.*)$', lines[stop])
         orcid = re.match(r'^    orcid:\s*(.*)$', lines[stop])
         if item:
-            authors.append({'name': unquote(item.group(1)), 'orcid': None, 'raw_orcid': None})
+            authors.append({'name': unquote(item.group(1)), 'orcid': None, 'raw_orcid': None,
+                            'extra': []})
         elif orcid and authors:
             authors[-1]['raw_orcid'] = orcid.group(1).strip()
             authors[-1]['orcid'] = clean_orcid(orcid.group(1))
+        elif authors:
+            authors[-1]['extra'].append(lines[stop])
         stop += 1
     return start, stop, authors
 
@@ -325,6 +329,7 @@ def author_lines(authors):
         lines.append('  - name: ' + name)
         if author.get('orcid'):
             lines.append('    orcid: ' + author['orcid'])
+        lines += author.get('extra', [])
     return lines
 
 
@@ -507,7 +512,8 @@ def check_post(path, metadata_folder, pdf_folder, use_markdown, update_changed, 
                           new[by_pdf[j]]['orcid'] if j in by_pdf else None]
             orcid = next((c for c in candidates if c and orcid_checksum_ok(c)), None)
             name = from_markdown[j]['name'] if same_length else author['name']
-            replaced.append({'name': name, 'orcid': orcid})
+            replaced.append({'name': name, 'orcid': orcid,
+                             'extra': in_post[by_pdf[j]]['extra'] if j in by_pdf else []})
         new = replaced
     else:
         for author, old in zip(new, in_post):

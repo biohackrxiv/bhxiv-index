@@ -84,7 +84,7 @@ module BioHackrXivApi
         'doi_url' => "https://doi.org/#{doi}",
         'pdf_url' => "https://osf.io/download/#{osf_id}/",
         'description' => data['description'],
-        'authors' => Array(data['authors']).map { |author| author_json(author) },
+        'authors' => authors_with_affiliations(data),
         'tags' => tags.reject { |tag| tag.include?(':') },
         'relations' => relations(tags),
         'molecules' => tags.filter_map { |tag| tag.split(':', 2)[1] if tag.start_with?('inchikey:') },
@@ -112,10 +112,26 @@ module BioHackrXivApi
       value.respond_to?(:strftime) ? value.strftime('%Y-%m-%d') : value.to_s[0, 10]
     end
 
-    def author_json(author)
+    def authors_with_affiliations(data)
+      affiliations = Array(data['affiliations']).select { |a| a.is_a?(Hash) }
+                                                .to_h { |a| [a['index'].to_s, affiliation_json(a)] }
+      Array(data['authors']).map { |author| author_json(author, affiliations) }
+    end
+
+    # Each author gets their own affiliations in full, so there are no numbers to look up.
+    def author_json(author, affiliations)
       return { 'name' => author.to_s } unless author.is_a?(Hash)
       json = { 'name' => author['name'].to_s }
       json['orcid'] = author['orcid'].to_s if author['orcid']
+      own = Array(author['affiliation']).flat_map { |index| index.to_s.split(',') }.map(&:strip)
+      own = own.filter_map { |index| affiliations[index] }
+      json['affiliations'] = own unless own.empty?
+      json
+    end
+
+    def affiliation_json(affiliation)
+      json = { 'name' => affiliation['name'].to_s }
+      json['ror'] = "https://ror.org/#{affiliation['ror']}" if affiliation['ror']
       json
     end
 
