@@ -138,7 +138,11 @@ def front_matter(text):
                 block.append(lines[i].strip())
                 i += 1
             value = ' '.join(b for b in block if b)
-        elif value[:1] == '"' and value[-1:] == '"' and len(value) > 1:
+        elif value:  # a value that continues on the next lines
+            while i < len(lines) and lines[i].startswith((' ', '\t')) and lines[i].strip():
+                value += ' ' + lines[i].strip()
+                i += 1
+        if value[:1] == '"' and value[-1:] == '"' and len(value) > 1:
             value = value[1:-1].replace('\\"', '"')
         elif value[:1] == "'" and value[-1:] == "'" and len(value) > 1:
             value = value[1:-1].replace("\'\'", "'")
