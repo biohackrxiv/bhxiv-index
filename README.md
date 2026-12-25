@@ -35,6 +35,9 @@ preprints on OSF the logical order is:
    2. Then `make createQuickstatements` writes the statements that are missing in Wikidata.
 7. **Reports.** `make openalexReport` and `make europepmcReport` write the feedback for OpenAlex
    and Europe PMC, and `make affiliationsReport` the feedback about the affiliations.
+   `make feedbackReports` writes these and the reports of `make checkAuthors` and
+   `make findMissingSpaces` in one go, without changing the posts. It takes no `ARGS`, and needs
+   the PDFs of `make cachePdfs`.
 8. **Check the website** locally with `make serve`.
 
 ## Order of the commands for Zenodo preprints
